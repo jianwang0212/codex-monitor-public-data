@@ -1,0 +1,11 @@
+.DS_Store
+*.sqlite
+*.db
+*.db-journal
+*.log
+*.pid
+.env
+.env.*
+node_modules/
+__pycache__/
+

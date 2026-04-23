@@ -1,0 +1,98 @@
+{
+  "version": 1,
+  "source": "local-html-dashboard",
+  "syncedAt": "2026-04-23T02:15:50.432Z",
+  "machine": {
+    "id": "macbookpro",
+    "name": "MacBookPro",
+    "label": "本地 MacBookPro"
+  },
+  "summary": {
+    "activeAgents": 5,
+    "todayTokens": 34198948,
+    "weekTokens": 616653149,
+    "totalTokens": 624488917,
+    "estimatedCostUsd": 293.13595065,
+    "cpu": 89.47322362089922,
+    "memoryBytes": 4886937600
+  },
+  "agents": [
+    {
+      "agentId": "cfaf884556a73bfb",
+      "processName": "codex",
+      "status": "running",
+      "sessionId": "019dad4b-3dcd-74f2-b95f-15d0387d1f41",
+      "sessionTitle": null,
+      "workspaceLabel": null,
+      "cpu": 1.0771976341015703,
+      "memoryBytes": 3036151808,
+      "confidence": "high"
+    },
+    {
+      "agentId": "e2d4dbf92614a5e3",
+      "processName": "SkyComputerUseClient",
+      "status": "idle",
+      "sessionId": null,
+      "sessionTitle": null,
+      "workspaceLabel": "1.0.755",
+      "cpu": 0.6271604938271604,
+      "memoryBytes": 20758528,
+      "confidence": "low"
+    },
+    {
+      "agentId": "18c5bd0a878eaf69",
+      "processName": "SkyComputerUseClient",
+      "status": "idle",
+      "sessionId": null,
+      "sessionTitle": null,
+      "workspaceLabel": "1.0.755",
+      "cpu": 0.6112956810631229,
+      "memoryBytes": 28442624,
+      "confidence": "low"
+    },
+    {
+      "agentId": "50b59c425ce7574b",
+      "processName": "SkyComputerUseService",
+      "status": "idle",
+      "sessionId": null,
+      "sessionTitle": null,
+      "workspaceLabel": "/",
+      "cpu": 0.33333333333333337,
+      "memoryBytes": 103202816,
+      "confidence": "low"
+    },
+    {
+      "agentId": "880be3d7322db60b",
+      "processName": "SkyComputerUseClient",
+      "status": "idle",
+      "sessionId": null,
+      "sessionTitle": null,
+      "workspaceLabel": "1.0.755",
+      "cpu": 0.40926706554256187,
+      "memoryBytes": 32702464,
+      "confidence": "low"
+    }
+  ],
+  "models": [
+    {
+      "model": "gpt-5.4",
+      "totalTokens": 620975962,
+      "inputTokens": 618241526,
+      "outputTokens": 2734436,
+      "costUSD": 290.83779499999997
+    },
+    {
+      "model": "gpt-5.3-codex",
+      "totalTokens": 3512955,
+      "inputTokens": 3470723,
+      "outputTokens": 42232,
+      "costUSD": 2.29815565
+    }
+  ],
+  "health": {
+    "parser": "ok",
+    "processWatcher": "ok",
+    "logWatcher": "ok"
+  },
+  "receivedAt": "2026-04-23T02:15:51.391Z"
+}

@@ -1,0 +1,7014 @@
+[
+  {
+    "timestamp": "2026-04-22T02:58:12.679Z",
+    "cpu": 0,
+    "memoryBytes": 0,
+    "totalTokens": 0,
+    "todayTokens": 0,
+    "activeAgents": 0,
+    "estimatedCostUsd": 0,
+    "agents": [
+      {
+        "agentId": "4ef9a3616a0b01b1",
+        "processName": "codex.exe",
+        "status": "running",
+        "sessionId": "019db20e-daaa-70a3-b558-a4478d7c0ead",
+        "sessionTitle": "win-搭建codex监控后台",
+        "workspaceLabel": "CodeXProject",
+        "cpu": 2.3499999999999996,
+        "memoryBytes": 185200640,
+        "confidence": null
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-04-22T02:58:19.473Z",
+    "cpu": 0,
+    "memoryBytes": 0,
+    "totalTokens": 0,
+    "todayTokens": 0,
+    "activeAgents": 0,
+    "estimatedCostUsd": 0,
+    "agents": [
+      {
+        "agentId": "4ef9a3616a0b01b1",
+        "processName": "codex.exe",
+        "status": "running",
+        "sessionId": "019db20e-daaa-70a3-b558-a4478d7c0ead",
+        "sessionTitle": "win-搭建codex监控后台",
+        "workspaceLabel": "CodeXProject",
+        "cpu": 7.283333333333333,
+        "memoryBytes": 183017472,
+        "confidence": null
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-04-22T02:59:16.813Z",
+    "cpu": 0,
+    "memoryBytes": 0,
+    "totalTokens": 0,
+    "todayTokens": 0,
+    "activeAgents": 0,
+    "estimatedCostUsd": 0,
+    "agents": [
+      {
+        "agentId": "4ef9a3616a0b01b1",
+        "processName": "codex.exe",
+        "status": "running",
+        "sessionId": "019db20e-daaa-70a3-b558-a4478d7c0ead",
+        "sessionTitle": "win-搭建codex监控后台",
+        "workspaceLabel": "CodeXProject",
+        "cpu": 0.8,
+        "memoryBytes": 181780480,
+        "confidence": null
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-04-22T03:00:09.607Z",
+    "cpu": 0,
+    "memoryBytes": 0,
+    "totalTokens": 0,
+    "todayTokens": 0,
+    "activeAgents": 0,
+    "estimatedCostUsd": 0,
+    "agents": [
+      {
+        "agentId": "4ef9a3616a0b01b1",
+        "processName": "codex.exe",
+        "status": "running",
+        "sessionId": "019db20e-daaa-70a3-b558-a4478d7c0ead",
+        "sessionTitle": "win-搭建codex监控后台",
+        "workspaceLabel": "CodeXProject",
+        "cpu": 1.0333333333333332,
+        "memoryBytes": 184270848,
+        "confidence": null
+      },
+      {
+        "agentId": "b9025806312664b9",
+        "processName": "powershell.exe",
+        "status": "idle",
+        "sessionId": null,
+        "sessionTitle": null,
+        "workspaceLabel": null,
+        "cpu": 0,
+        "memoryBytes": 0,
+        "confidence": null
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-04-22T03:00:24.536Z",
+    "cpu": 0,
+    "memoryBytes": 0,
+    "totalTokens": 0,
+    "todayTokens": 0,
+    "activeAgents": 0,
+    "estimatedCostUsd": 0,
+    "agents": [
+      {
+        "agentId": "4ef9a3616a0b01b1",
+        "processName": "codex.exe",
+        "status": "running",
+        "sessionId": "019db20e-daaa-70a3-b558-a4478d7c0ead",
+        "sessionTitle": "win-搭建codex监控后台",
+        "workspaceLabel": "CodeXProject",
+        "cpu": 1.8333333333333333,
+        "memoryBytes": 195108864,
+        "confidence": null
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-04-22T03:01:37.041Z",
+    "cpu": 68.74,
+    "memoryBytes": 1473466368,
+    "totalTokens": 333577734,
+    "todayTokens": 333577734,
+    "activeAgents": 1,
+    "estimatedCostUsd": 145.46434750000003,
+    "agents": [
+      {
+        "agentId": "b26705b79e8232c7",
+        "processName": "codex.exe",
+        "status": "running",
+        "sessionId": "019db20e-daaa-70a3-b558-a4478d7c0ead",
+        "sessionTitle": "win-搭建codex监控后台",
+        "workspaceLabel": "CodeXProject",
+        "cpu": 0.32,
+        "memoryBytes": 185077760,
+        "confidence": "medium"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-04-22T03:05:13.590Z",
+    "cpu": 12.250000000000002,
+    "memoryBytes": 1391931392,
+    "totalTokens": 334216603,
+    "todayTokens": 334216603,
+    "activeAgents": 0,
+    "estimatedCostUsd": 145.666701,
+    "agents": []
+  },
+  {
+    "timestamp": "2026-04-22T03:10:13.361Z",
+    "cpu": 100.3,
+    "memoryBytes": 1428824064,
+    "totalTokens": 336048920,
+    "todayTokens": 336048920,
+    "activeAgents": 1,
+    "estimatedCostUsd": 146.6493465,
+    "agents": [
+      {
+        "agentId": "4ef9a3616a0b01b1",
+        "processName": "codex.exe",
+        "status": "running",
+        "sessionId": "019db20e-daaa-70a3-b558-a4478d7c0ead",
+        "sessionTitle": "win-搭建codex监控后台",
+        "workspaceLabel": "CodeXProject",
+        "cpu": 6.88,
+        "memoryBytes": 181362688,
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-04-22T03:15:11.899Z",
+    "cpu": 16.28,
+    "memoryBytes": 1408864256,
+    "totalTokens": 337699065,
+    "todayTokens": 337699065,
+    "activeAgents": 0,
+    "estimatedCostUsd": 147.1314175,
+    "agents": []
+  },
+  {
+    "timestamp": "2026-04-22T03:20:11.993Z",
+    "cpu": 3.12,
+    "memoryBytes": 1376845824,
+    "totalTokens": 338980089,
+    "todayTokens": 338980089,
+    "activeAgents": 1,
+    "estimatedCostUsd": 147.590577,
+    "agents": [
+      {
+        "agentId": "4ef9a3616a0b01b1",
+        "processName": "codex.exe",
+        "status": "idle",
+        "sessionId": "019db20e-daaa-70a3-b558-a4478d7c0ead",
+        "sessionTitle": "win-搭建codex监控后台",
+        "workspaceLabel": "CodeXProject",
+        "cpu": 0.3,
+        "memoryBytes": 162844672,
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-04-22T03:25:11.663Z",
+    "cpu": 12.483333333333334,
+    "memoryBytes": 1237336064,
+    "totalTokens": 339572664,
+    "todayTokens": 339572664,
+    "activeAgents": 0,
+    "estimatedCostUsd": 147.75941,
+    "agents": []
+  },
+  {
+    "timestamp": "2026-04-22T03:30:11.593Z",
+    "cpu": 10.416666666666666,
+    "memoryBytes": 1211367424,
+    "totalTokens": 339572664,
+    "todayTokens": 339572664,
+    "activeAgents": 0,
+    "estimatedCostUsd": 147.75941,
+    "agents": []
+  },
+  {
+    "timestamp": "2026-04-22T03:35:11.678Z",
+    "cpu": 2.6166666666666663,
+    "memoryBytes": 1229873152,
+    "totalTokens": 340170440,
+    "todayTokens": 340170440,
+    "activeAgents": 0,
+    "estimatedCostUsd": 147.931988,
+    "agents": []
+  },
+  {
+    "timestamp": "2026-04-22T03:40:11.614Z",
+    "cpu": 15.633333333333333,
+    "memoryBytes": 1206583296,
+    "totalTokens": 340170440,
+    "todayTokens": 340170440,
+    "activeAgents": 0,
+    "estimatedCostUsd": 147.931988,
+    "agents": []
+  },
+  {
+    "timestamp": "2026-04-22T03:45:11.544Z",
+    "cpu": 7.2666666666666675,
+    "memoryBytes": 1235935232,
+    "totalTokens": 340773315,
+    "todayTokens": 340773315,
+    "activeAgents": 0,
+    "estimatedCostUsd": 148.10983700000003,
+    "agents": []
+  },
+  {
+    "timestamp": "2026-04-22T03:50:11.885Z",
+    "cpu": 9.059999999999999,
+    "memoryBytes": 1301893120,
+    "totalTokens": 340773315,
+    "todayTokens": 340773315,
+    "activeAgents": 1,
+    "estimatedCostUsd": 148.10983700000003,
+    "agents": [
+      {
+        "agentId": "e6b0072a25ef1183",
+        "processName": "codex.exe",
+        "status": "running",
+        "sessionId": "019db03d-b973-7c72-bc01-c6e5dac13c30",
+        "sessionTitle": "trader",
+        "workspaceLabel": "CodeXTrader",
+        "cpu": 0,
+        "memoryBytes": 150282240,
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-04-22T03:55:11.951Z",
+    "cpu": 20.64,
+    "memoryBytes": 1221386240,
+    "totalTokens": 341380911,
+    "todayTokens": 341380911,
+    "activeAgents": 1,
+    "estimatedCostUsd": 148.28713199999999,
+    "agents": [
+      {
+        "agentId": "e6b0072a25ef1183",
+        "processName": "codex.exe",
+        "status": "idle",
+        "sessionId": "019db03d-b973-7c72-bc01-c6e5dac13c30",
+        "sessionTitle": "trader",
+        "workspaceLabel": "CodeXTrader",
+        "cpu": 0,
+        "memoryBytes": 153726976,
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-04-22T04:00:13.720Z",
+    "cpu": 7.283333333333333,
+    "memoryBytes": 1213620224,
+    "totalTokens": 341380911,
+    "todayTokens": 341380911,
+    "activeAgents": 0,
+    "estimatedCostUsd": 148.28713199999999,
+    "agents": []
+  },
+  {
+    "timestamp": "2026-04-22T04:05:11.725Z",
+    "cpu": 9.899999999999999,
+    "memoryBytes": 1269219328,
+    "totalTokens": 341994781,
+    "todayTokens": 613870,
+    "activeAgents": 1,
+    "estimatedCostUsd": 148.90275799999998,
+    "agents": [
+      {
+        "agentId": "e6b0072a25ef1183",
+        "processName": "codex.exe",
+        "status": "idle",
+        "sessionId": "019db03d-b973-7c72-bc01-c6e5dac13c30",
+        "sessionTitle": "trader",
+        "workspaceLabel": "CodeXTrader",
+        "cpu": 0,
+        "memoryBytes": 154775552,
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-04-22T04:10:11.627Z",
+    "cpu": 12.466666666666667,
+    "memoryBytes": 1218973696,
+    "totalTokens": 341994781,
+    "todayTokens": 613870,
+    "activeAgents": 0,
+    "estimatedCostUsd": 148.90275799999998,
+    "agents": []
+  },
+  {
+    "timestamp": "2026-04-22T04:15:11.590Z",
+    "cpu": 4.683333333333334,
+    "memoryBytes": 1270018048,
+    "totalTokens": 342614142,
+    "todayTokens": 1233231,
+    "activeAgents": 1,
+    "estimatedCostUsd": 149.08256949999998,
+    "agents": [
+      {
+        "agentId": "e6b0072a25ef1183",
+        "processName": "codex.exe",
+        "status": "running",
+        "sessionId": "019db03d-b973-7c72-bc01-c6e5dac13c30",
+        "sessionTitle": "trader",
+        "workspaceLabel": "CodeXTrader",
+        "cpu": 0.25,
+        "memoryBytes": 155566080,
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-04-22T04:20:11.894Z",
+    "cpu": 17.5,
+    "memoryBytes": 1220861952,
+    "totalTokens": 342614142,
+    "todayTokens": 1233231,
+    "activeAgents": 0,
+    "estimatedCostUsd": 149.08256949999998,
+    "agents": []
+  },
+  {
+    "timestamp": "2026-04-22T04:25:11.950Z",
+    "cpu": 15.660000000000002,
+    "memoryBytes": 1261920256,
+    "totalTokens": 343236717,
+    "todayTokens": 1855806,
+    "activeAgents": 1,
+    "estimatedCostUsd": 149.71318649999998,
+    "agents": [
+      {
+        "agentId": "e6b0072a25ef1183",
+        "processName": "codex.exe",
+        "status": "running",
+        "sessionId": "019db03d-b973-7c72-bc01-c6e5dac13c30",
+        "sessionTitle": "trader",
+        "workspaceLabel": "CodeXTrader",
+        "cpu": 0.3,
+        "memoryBytes": 156336128,
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-04-22T04:30:11.876Z",
+    "cpu": 4.06,
+    "memoryBytes": 1223815168,
+    "totalTokens": 343236717,
+    "todayTokens": 1855806,
+    "activeAgents": 0,
+    "estimatedCostUsd": 149.71318649999998,
+    "agents": []
+  },
+  {
+    "timestamp": "2026-04-22T04:35:11.833Z",
+    "cpu": 128.36666666666665,
+    "memoryBytes": 1546010624,
+    "totalTokens": 343236717,
+    "todayTokens": 1855806,
+    "activeAgents": 1,
+    "estimatedCostUsd": 149.71318649999998,
+    "agents": [
+      {
+        "agentId": "e6b0072a25ef1183",
+        "processName": "codex.exe",
+        "status": "running",
+        "sessionId": "019db03d-b973-7c72-bc01-c6e5dac13c30",
+        "sessionTitle": "trader",
+        "workspaceLabel": "CodeXTrader",
+        "cpu": 15.633333333333333,
+        "memoryBytes": 161177600,
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-04-22T04:40:11.781Z",
+    "cpu": 6.86,
+    "memoryBytes": 1230086144,
+    "totalTokens": 343863673,
+    "todayTokens": 2482762,
+    "activeAgents": 0,
+    "estimatedCostUsd": 150.34410899999997,
+    "agents": []
+  },
+  {
+    "timestamp": "2026-04-22T04:45:11.761Z",
+    "cpu": 15.040000000000001,
+    "memoryBytes": 1237344256,
+    "totalTokens": 343863673,
+    "todayTokens": 2482762,
+    "activeAgents": 0,
+    "estimatedCostUsd": 150.34410899999997,
+    "agents": []
+  },
+  {
+    "timestamp": "2026-04-22T04:50:12.038Z",
+    "cpu": 15.02,
+    "memoryBytes": 1320951808,
+    "totalTokens": 344495292,
+    "todayTokens": 3114381,
+    "activeAgents": 1,
+    "estimatedCostUsd": 150.52587999999997,
+    "agents": [
+      {
+        "agentId": "e6b0072a25ef1183",
+        "processName": "codex.exe",
+        "status": "running",
+        "sessionId": "019db03d-b973-7c72-bc01-c6e5dac13c30",
+        "sessionTitle": "trader",
+        "workspaceLabel": "CodeXTrader",
+        "cpu": 0,
+        "memoryBytes": 154370048,
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-04-22T04:55:12.155Z",
+    "cpu": 3.7399999999999993,
+    "memoryBytes": 1219719168,
+    "totalTokens": 344495292,
+    "todayTokens": 3114381,
+    "activeAgents": 0,
+    "estimatedCostUsd": 150.52587999999997,
+    "agents": []
+  },
+  {
+    "timestamp": "2026-04-22T05:00:12.026Z",
+    "cpu": 12.200000000000001,
+    "memoryBytes": 1249198080,
+    "totalTokens": 345131581,
+    "todayTokens": 3750670,
+    "activeAgents": 0,
+    "estimatedCostUsd": 150.705502,
+    "agents": []
+  },
+  {
+    "timestamp": "2026-04-22T05:05:11.741Z",
+    "cpu": 9.883333333333333,
+    "memoryBytes": 1282183168,
+    "totalTokens": 345131581,
+    "todayTokens": 3750670,
+    "activeAgents": 0,
+    "estimatedCostUsd": 150.705502,
+    "agents": []
+  },
+  {
+    "timestamp": "2026-04-22T05:10:11.915Z",
+    "cpu": 5,
+    "memoryBytes": 1238810624,
+    "totalTokens": 345772893,
+    "todayTokens": 4391982,
+    "activeAgents": 0,
+    "estimatedCostUsd": 150.8875995,
+    "agents": []
+  },
+  {
+    "timestamp": "2026-04-22T05:15:11.752Z",
+    "cpu": 21.580000000000002,
+    "memoryBytes": 1245343744,
+    "totalTokens": 345772893,
+    "todayTokens": 4391982,
+    "activeAgents": 0,
+    "estimatedCostUsd": 150.8875995,
+    "agents": []
+  },
+  {
+    "timestamp": "2026-04-22T05:20:12.226Z",
+    "cpu": 10.639999999999999,
+    "memoryBytes": 1266515968,
+    "totalTokens": 346412029,
+    "todayTokens": 5031118,
+    "activeAgents": 1,
+    "estimatedCostUsd": 151.23379749999998,
+    "agents": [
+      {
+        "agentId": "e6b0072a25ef1183",
+        "processName": "codex.exe",
+        "status": "idle",
+        "sessionId": "019db03d-b973-7c72-bc01-c6e5dac13c30",
+        "sessionTitle": "trader",
+        "workspaceLabel": "CodeXTrader",
+        "cpu": 0,
+        "memoryBytes": 159322112,
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-04-22T05:25:12.213Z",
+    "cpu": 8.7,
+    "memoryBytes": 1245323264,
+    "totalTokens": 346412029,
+    "todayTokens": 5031118,
+    "activeAgents": 0,
+    "estimatedCostUsd": 151.23379749999998,
+    "agents": []
+  },
+  {
+    "timestamp": "2026-04-22T05:30:13.174Z",
+    "cpu": 12.84,
+    "memoryBytes": 1272836096,
+    "totalTokens": 346625146,
+    "todayTokens": 5244235,
+    "activeAgents": 1,
+    "estimatedCostUsd": 151.314451,
+    "agents": [
+      {
+        "agentId": "e6b0072a25ef1183",
+        "processName": "codex.exe",
+        "status": "running",
+        "sessionId": "019db03d-b973-7c72-bc01-c6e5dac13c30",
+        "sessionTitle": "trader",
+        "workspaceLabel": "CodeXTrader",
+        "cpu": 0,
+        "memoryBytes": 160821248,
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-04-22T05:35:12.046Z",
+    "cpu": 4.02,
+    "memoryBytes": 1239470080,
+    "totalTokens": 346625146,
+    "todayTokens": 5244235,
+    "activeAgents": 0,
+    "estimatedCostUsd": 151.314451,
+    "agents": []
+  },
+  {
+    "timestamp": "2026-04-22T05:40:12.168Z",
+    "cpu": 15.92,
+    "memoryBytes": 1257902080,
+    "totalTokens": 346842297,
+    "todayTokens": 5461386,
+    "activeAgents": 1,
+    "estimatedCostUsd": 151.39290849999998,
+    "agents": [
+      {
+        "agentId": "e6b0072a25ef1183",
+        "processName": "codex.exe",
+        "status": "running",
+        "sessionId": "019db03d-b973-7c72-bc01-c6e5dac13c30",
+        "sessionTitle": "trader",
+        "workspaceLabel": "CodeXTrader",
+        "cpu": 0.3,
+        "memoryBytes": 158744576,
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-04-22T05:45:12.049Z",
+    "cpu": 13.44,
+    "memoryBytes": 1229799424,
+    "totalTokens": 346842297,
+    "todayTokens": 5461386,
+    "activeAgents": 0,
+    "estimatedCostUsd": 151.39290849999998,
+    "agents": []
+  },
+  {
+    "timestamp": "2026-04-22T05:50:16.743Z",
+    "cpu": 175.26666666666665,
+    "memoryBytes": 1510477824,
+    "totalTokens": 346842297,
+    "todayTokens": 5461386,
+    "activeAgents": 1,
+    "estimatedCostUsd": 151.39290849999998,
+    "agents": [
+      {
+        "agentId": "e6b0072a25ef1183",
+        "processName": "codex.exe",
+        "status": "running",
+        "sessionId": "019db03d-b973-7c72-bc01-c6e5dac13c30",
+        "sessionTitle": "trader",
+        "workspaceLabel": "CodeXTrader",
+        "cpu": 5.483333333333333,
+        "memoryBytes": 167714816,
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-04-22T05:55:11.998Z",
+    "cpu": 16.880000000000003,
+    "memoryBytes": 1245634560,
+    "totalTokens": 347064458,
+    "todayTokens": 5683547,
+    "activeAgents": 0,
+    "estimatedCostUsd": 151.47049099999998,
+    "agents": []
+  },
+  {
+    "timestamp": "2026-04-22T06:00:17.130Z",
+    "cpu": 6.880000000000001,
+    "memoryBytes": 1252700160,
+    "totalTokens": 347064458,
+    "todayTokens": 5683547,
+    "activeAgents": 0,
+    "estimatedCostUsd": 151.47049099999998,
+    "agents": []
+  },
+  {
+    "timestamp": "2026-04-22T06:05:12.197Z",
+    "cpu": 5.64,
+    "memoryBytes": 1284128768,
+    "totalTokens": 347291521,
+    "todayTokens": 5910610,
+    "activeAgents": 0,
+    "estimatedCostUsd": 151.70007199999998,
+    "agents": []
+  },
+  {
+    "timestamp": "2026-04-22T06:10:12.150Z",
+    "cpu": 19.38,
+    "memoryBytes": 1247342592,
+    "totalTokens": 347291521,
+    "todayTokens": 5910610,
+    "activeAgents": 0,
+    "estimatedCostUsd": 151.70007199999998,
+    "agents": []
+  },
+  {
+    "timestamp": "2026-04-22T06:15:12.284Z",
+    "cpu": 8.76,
+    "memoryBytes": 1261834240,
+    "totalTokens": 347523369,
+    "todayTokens": 6142458,
+    "activeAgents": 0,
+    "estimatedCostUsd": 151.782177,
+    "agents": []
+  },
+  {
+    "timestamp": "2026-04-22T06:20:12.294Z",
+    "cpu": 6.879999999999999,
+    "memoryBytes": 1265549312,
+    "totalTokens": 347523369,
+    "todayTokens": 6142458,
+    "activeAgents": 0,
+    "estimatedCostUsd": 151.782177,
+    "agents": []
+  },
+  {
+    "timestamp": "2026-04-22T06:25:12.547Z",
+    "cpu": 15.399999999999999,
+    "memoryBytes": 1249259520,
+    "totalTokens": 347760291,
+    "todayTokens": 6379380,
+    "activeAgents": 0,
+    "estimatedCostUsd": 151.86347899999998,
+    "agents": []
+  },
+  {
+    "timestamp": "2026-04-22T06:30:12.778Z",
+    "cpu": 7.479999999999999,
+    "memoryBytes": 1259712512,
+    "totalTokens": 347760291,
+    "todayTokens": 6379380,
+    "activeAgents": 0,
+    "estimatedCostUsd": 151.86347899999998,
+    "agents": []
+  },
+  {
+    "timestamp": "2026-04-22T06:35:12.193Z",
+    "cpu": 11.88,
+    "memoryBytes": 1268133888,
+    "totalTokens": 348002243,
+    "todayTokens": 6621332,
+    "activeAgents": 0,
+    "estimatedCostUsd": 151.9496175,
+    "agents": []
+  },
+  {
+    "timestamp": "2026-04-22T06:40:12.312Z",
+    "cpu": 17.48,
+    "memoryBytes": 1263378432,
+    "totalTokens": 348002243,
+    "todayTokens": 6621332,
+    "activeAgents": 0,
+    "estimatedCostUsd": 151.9496175,
+    "agents": []
+  },
+  {
+    "timestamp": "2026-04-22T06:45:12.418Z",
+    "cpu": 2.6,
+    "memoryBytes": 1262968832,
+    "totalTokens": 348249345,
+    "todayTokens": 6868434,
+    "activeAgents": 1,
+    "estimatedCostUsd": 152.038436,
+    "agents": [
+      {
+        "agentId": "e6b0072a25ef1183",
+        "processName": "codex.exe",
+        "status": "idle",
+        "sessionId": "019db03d-b973-7c72-bc01-c6e5dac13c30",
+        "sessionTitle": "trader",
+        "workspaceLabel": "CodeXTrader",
+        "cpu": 0,
+        "memoryBytes": 159178752,
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-04-22T06:50:12.279Z",
+    "cpu": 19.06,
+    "memoryBytes": 1344684032,
+    "totalTokens": 348249345,
+    "todayTokens": 6868434,
+    "activeAgents": 1,
+    "estimatedCostUsd": 152.038436,
+    "agents": [
+      {
+        "agentId": "e6b0072a25ef1183",
+        "processName": "codex.exe",
+        "status": "running",
+        "sessionId": "019db03d-b973-7c72-bc01-c6e5dac13c30",
+        "sessionTitle": "trader",
+        "workspaceLabel": "CodeXTrader",
+        "cpu": 0,
+        "memoryBytes": 166240256,
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-04-22T06:55:12.292Z",
+    "cpu": 9.98,
+    "memoryBytes": 1279422464,
+    "totalTokens": 348501337,
+    "todayTokens": 7120426,
+    "activeAgents": 1,
+    "estimatedCostUsd": 152.1272225,
+    "agents": [
+      {
+        "agentId": "e6b0072a25ef1183",
+        "processName": "codex.exe",
+        "status": "idle",
+        "sessionId": "019db03d-b973-7c72-bc01-c6e5dac13c30",
+        "sessionTitle": "trader",
+        "workspaceLabel": "CodeXTrader",
+        "cpu": 0,
+        "memoryBytes": 159719424,
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-04-22T07:00:13.272Z",
+    "cpu": 4.34,
+    "memoryBytes": 1288003584,
+    "totalTokens": 348501337,
+    "todayTokens": 7120426,
+    "activeAgents": 0,
+    "estimatedCostUsd": 152.1272225,
+    "agents": []
+  },
+  {
+    "timestamp": "2026-04-22T07:05:12.661Z",
+    "cpu": 15.116666666666667,
+    "memoryBytes": 1329688576,
+    "totalTokens": 348758048,
+    "todayTokens": 7377137,
+    "activeAgents": 1,
+    "estimatedCostUsd": 152.21653849999998,
+    "agents": [
+      {
+        "agentId": "e6b0072a25ef1183",
+        "processName": "codex.exe",
+        "status": "running",
+        "sessionId": "019db03d-b973-7c72-bc01-c6e5dac13c30",
+        "sessionTitle": "trader",
+        "workspaceLabel": "CodeXTrader",
+        "cpu": 0,
+        "memoryBytes": 159416320,
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-04-22T07:10:12.325Z",
+    "cpu": 8.44,
+    "memoryBytes": 1284759552,
+    "totalTokens": 348758048,
+    "todayTokens": 7377137,
+    "activeAgents": 0,
+    "estimatedCostUsd": 152.21653849999998,
+    "agents": []
+  },
+  {
+    "timestamp": "2026-04-22T07:15:12.609Z",
+    "cpu": 10.9,
+    "memoryBytes": 1312366592,
+    "totalTokens": 349019552,
+    "todayTokens": 7638641,
+    "activeAgents": 1,
+    "estimatedCostUsd": 152.3063555,
+    "agents": [
+      {
+        "agentId": "e6b0072a25ef1183",
+        "processName": "codex.exe",
+        "status": "running",
+        "sessionId": "019db03d-b973-7c72-bc01-c6e5dac13c30",
+        "sessionTitle": "trader",
+        "workspaceLabel": "CodeXTrader",
+        "cpu": 0,
+        "memoryBytes": 158273536,
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-04-22T07:25:12.464Z",
+    "cpu": 50.53333333333333,
+    "memoryBytes": 1502986240,
+    "totalTokens": 349019552,
+    "todayTokens": 7638641,
+    "activeAgents": 1,
+    "estimatedCostUsd": 152.3063555,
+    "agents": [
+      {
+        "agentId": "e6b0072a25ef1183",
+        "processName": "codex.exe",
+        "status": "running",
+        "sessionId": "019db03d-b973-7c72-bc01-c6e5dac13c30",
+        "sessionTitle": "trader",
+        "workspaceLabel": "CodeXTrader",
+        "cpu": 12.25,
+        "memoryBytes": 182272000,
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-04-22T07:30:12.047Z",
+    "cpu": 16.880000000000003,
+    "memoryBytes": 1269035008,
+    "totalTokens": 349285969,
+    "todayTokens": 7905058,
+    "activeAgents": 0,
+    "estimatedCostUsd": 152.393792,
+    "agents": []
+  },
+  {
+    "timestamp": "2026-04-22T07:35:12.161Z",
+    "cpu": 13.12,
+    "memoryBytes": 1267720192,
+    "totalTokens": 349285969,
+    "todayTokens": 7905058,
+    "activeAgents": 0,
+    "estimatedCostUsd": 152.393792,
+    "agents": []
+  },
+  {
+    "timestamp": "2026-04-22T07:40:12.159Z",
+    "cpu": 6.9,
+    "memoryBytes": 1275744256,
+    "totalTokens": 349557344,
+    "todayTokens": 8176433,
+    "activeAgents": 0,
+    "estimatedCostUsd": 152.48240399999997,
+    "agents": []
+  },
+  {
+    "timestamp": "2026-04-22T07:45:12.453Z",
+    "cpu": 15.6,
+    "memoryBytes": 1263054848,
+    "totalTokens": 349557344,
+    "todayTokens": 8176433,
+    "activeAgents": 0,
+    "estimatedCostUsd": 152.48240399999997,
+    "agents": []
+  },
+  {
+    "timestamp": "2026-04-22T07:50:12.610Z",
+    "cpu": 14.083333333333334,
+    "memoryBytes": 1346453504,
+    "totalTokens": 349833782,
+    "todayTokens": 8452871,
+    "activeAgents": 1,
+    "estimatedCostUsd": 152.57309149999998,
+    "agents": [
+      {
+        "agentId": "e6b0072a25ef1183",
+        "processName": "codex.exe",
+        "status": "running",
+        "sessionId": "019db03d-b973-7c72-bc01-c6e5dac13c30",
+        "sessionTitle": "trader",
+        "workspaceLabel": "CodeXTrader",
+        "cpu": 0.5333333333333333,
+        "memoryBytes": 167292928,
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-04-22T07:55:12.465Z",
+    "cpu": 5.449999999999999,
+    "memoryBytes": 1261199360,
+    "totalTokens": 349833782,
+    "todayTokens": 8452871,
+    "activeAgents": 0,
+    "estimatedCostUsd": 152.57309149999998,
+    "agents": []
+  },
+  {
+    "timestamp": "2026-04-22T08:00:13.400Z",
+    "cpu": 16.560000000000002,
+    "memoryBytes": 1278636032,
+    "totalTokens": 350115383,
+    "todayTokens": 8734472,
+    "activeAgents": 0,
+    "estimatedCostUsd": 152.669873,
+    "agents": []
+  },
+  {
+    "timestamp": "2026-04-22T08:05:12.630Z",
+    "cpu": 5.433333333333334,
+    "memoryBytes": 1281601536,
+    "totalTokens": 350115383,
+    "todayTokens": 8734472,
+    "activeAgents": 0,
+    "estimatedCostUsd": 152.669873,
+    "agents": []
+  },
+  {
+    "timestamp": "2026-04-22T08:10:12.445Z",
+    "cpu": 14.333333333333334,
+    "memoryBytes": 1269338112,
+    "totalTokens": 350402081,
+    "todayTokens": 9021170,
+    "activeAgents": 0,
+    "estimatedCostUsd": 152.76827699999998,
+    "agents": []
+  },
+  {
+    "timestamp": "2026-04-22T08:15:12.750Z",
+    "cpu": 12,
+    "memoryBytes": 1255477248,
+    "totalTokens": 350402081,
+    "todayTokens": 9021170,
+    "activeAgents": 0,
+    "estimatedCostUsd": 152.76827699999998,
+    "agents": []
+  },
+  {
+    "timestamp": "2026-04-22T08:20:13.072Z",
+    "cpu": 4.1,
+    "memoryBytes": 1270939648,
+    "totalTokens": 350693601,
+    "todayTokens": 9312690,
+    "activeAgents": 0,
+    "estimatedCostUsd": 152.86641649999999,
+    "agents": []
+  },
+  {
+    "timestamp": "2026-04-22T08:25:12.674Z",
+    "cpu": 13.783333333333335,
+    "memoryBytes": 1249914880,
+    "totalTokens": 350693601,
+    "todayTokens": 9312690,
+    "activeAgents": 0,
+    "estimatedCostUsd": 152.86641649999999,
+    "agents": []
+  },
+  {
+    "timestamp": "2026-04-22T08:30:13.381Z",
+    "cpu": 15.32,
+    "memoryBytes": 1294176256,
+    "totalTokens": 350989860,
+    "todayTokens": 9608949,
+    "activeAgents": 1,
+    "estimatedCostUsd": 152.96486,
+    "agents": [
+      {
+        "agentId": "e6b0072a25ef1183",
+        "processName": "codex.exe",
+        "status": "idle",
+        "sessionId": "019db03d-b973-7c72-bc01-c6e5dac13c30",
+        "sessionTitle": "trader",
+        "workspaceLabel": "CodeXTrader",
+        "cpu": 0.64,
+        "memoryBytes": 161222656,
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-04-22T08:35:12.275Z",
+    "cpu": 7.52,
+    "memoryBytes": 1260609536,
+    "totalTokens": 350989860,
+    "todayTokens": 9608949,
+    "activeAgents": 0,
+    "estimatedCostUsd": 152.96486,
+    "agents": []
+  },
+  {
+    "timestamp": "2026-04-22T08:40:12.353Z",
+    "cpu": 18.119999999999997,
+    "memoryBytes": 1277276160,
+    "totalTokens": 351291250,
+    "todayTokens": 9910339,
+    "activeAgents": 1,
+    "estimatedCostUsd": 153.06319349999998,
+    "agents": [
+      {
+        "agentId": "e6b0072a25ef1183",
+        "processName": "codex.exe",
+        "status": "idle",
+        "sessionId": "019db03d-b973-7c72-bc01-c6e5dac13c30",
+        "sessionTitle": "trader",
+        "workspaceLabel": "CodeXTrader",
+        "cpu": 0.32,
+        "memoryBytes": 160579584,
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-04-22T08:45:13.224Z",
+    "cpu": 10.280000000000001,
+    "memoryBytes": 1251475456,
+    "totalTokens": 351291250,
+    "todayTokens": 9910339,
+    "activeAgents": 0,
+    "estimatedCostUsd": 153.06319349999998,
+    "agents": []
+  },
+  {
+    "timestamp": "2026-04-22T08:50:13.114Z",
+    "cpu": 5.039999999999999,
+    "memoryBytes": 1456177152,
+    "totalTokens": 351597563,
+    "todayTokens": 10216652,
+    "activeAgents": 1,
+    "estimatedCostUsd": 153.16475799999998,
+    "agents": [
+      {
+        "agentId": "e6b0072a25ef1183",
+        "processName": "codex.exe",
+        "status": "running",
+        "sessionId": "019db03d-b973-7c72-bc01-c6e5dac13c30",
+        "sessionTitle": "trader",
+        "workspaceLabel": "CodeXTrader",
+        "cpu": 0,
+        "memoryBytes": 168628224,
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-04-22T08:55:12.272Z",
+    "cpu": 17.8,
+    "memoryBytes": 1266561024,
+    "totalTokens": 351597563,
+    "todayTokens": 10216652,
+    "activeAgents": 0,
+    "estimatedCostUsd": 153.16475799999998,
+    "agents": []
+  },
+  {
+    "timestamp": "2026-04-22T09:00:13.219Z",
+    "cpu": 8.76,
+    "memoryBytes": 1392861184,
+    "totalTokens": 351908785,
+    "todayTokens": 10527874,
+    "activeAgents": 1,
+    "estimatedCostUsd": 153.268114,
+    "agents": [
+      {
+        "agentId": "e6b0072a25ef1183",
+        "processName": "codex.exe",
+        "status": "running",
+        "sessionId": "019db03d-b973-7c72-bc01-c6e5dac13c30",
+        "sessionTitle": "trader",
+        "workspaceLabel": "CodeXTrader",
+        "cpu": 0.9600000000000001,
+        "memoryBytes": 161599488,
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-04-22T09:05:12.930Z",
+    "cpu": 9.08,
+    "memoryBytes": 1293164544,
+    "totalTokens": 351908785,
+    "todayTokens": 10527874,
+    "activeAgents": 0,
+    "estimatedCostUsd": 153.268114,
+    "agents": []
+  },
+  {
+    "timestamp": "2026-04-22T09:10:12.564Z",
+    "cpu": 26.299999999999997,
+    "memoryBytes": 1421426688,
+    "totalTokens": 351908785,
+    "todayTokens": 10527874,
+    "activeAgents": 0,
+    "estimatedCostUsd": 153.268114,
+    "agents": []
+  },
+  {
+    "timestamp": "2026-04-22T09:15:12.547Z",
+    "cpu": 5.183333333333334,
+    "memoryBytes": 1290584064,
+    "totalTokens": 352225000,
+    "todayTokens": 10844089,
+    "activeAgents": 0,
+    "estimatedCostUsd": 153.372808,
+    "agents": []
+  },
+  {
+    "timestamp": "2026-04-22T09:20:13.377Z",
+    "cpu": 14.700000000000001,
+    "memoryBytes": 1294610432,
+    "totalTokens": 352225000,
+    "todayTokens": 10844089,
+    "activeAgents": 0,
+    "estimatedCostUsd": 153.372808,
+    "agents": []
+  },
+  {
+    "timestamp": "2026-04-22T09:25:12.618Z",
+    "cpu": 11.466666666666665,
+    "memoryBytes": 1283252224,
+    "totalTokens": 352546182,
+    "todayTokens": 11165271,
+    "activeAgents": 0,
+    "estimatedCostUsd": 153.4786375,
+    "agents": []
+  },
+  {
+    "timestamp": "2026-04-22T09:30:12.195Z",
+    "cpu": 9.38,
+    "memoryBytes": 1274355712,
+    "totalTokens": 352546182,
+    "todayTokens": 11165271,
+    "activeAgents": 0,
+    "estimatedCostUsd": 153.4786375,
+    "agents": []
+  },
+  {
+    "timestamp": "2026-04-22T09:35:12.360Z",
+    "cpu": 19.060000000000002,
+    "memoryBytes": 1276944384,
+    "totalTokens": 352872314,
+    "todayTokens": 11491403,
+    "activeAgents": 0,
+    "estimatedCostUsd": 153.5855225,
+    "agents": []
+  },
+  {
+    "timestamp": "2026-04-22T09:40:12.389Z",
+    "cpu": 4.08,
+    "memoryBytes": 1308475392,
+    "totalTokens": 352872314,
+    "todayTokens": 11491403,
+    "activeAgents": 0,
+    "estimatedCostUsd": 153.5855225,
+    "agents": []
+  },
+  {
+    "timestamp": "2026-04-22T09:45:12.421Z",
+    "cpu": 9.383333333333333,
+    "memoryBytes": 1278976000,
+    "totalTokens": 353203315,
+    "todayTokens": 11822404,
+    "activeAgents": 0,
+    "estimatedCostUsd": 153.692773,
+    "agents": []
+  },
+  {
+    "timestamp": "2026-04-22T09:50:13.213Z",
+    "cpu": 14.700000000000001,
+    "memoryBytes": 1447378944,
+    "totalTokens": 353203315,
+    "todayTokens": 11822404,
+    "activeAgents": 1,
+    "estimatedCostUsd": 153.692773,
+    "agents": [
+      {
+        "agentId": "e6b0072a25ef1183",
+        "processName": "codex.exe",
+        "status": "running",
+        "sessionId": "019db03d-b973-7c72-bc01-c6e5dac13c30",
+        "sessionTitle": "trader",
+        "workspaceLabel": "CodeXTrader",
+        "cpu": 0,
+        "memoryBytes": 160526336,
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-04-22T09:55:12.545Z",
+    "cpu": 3.9000000000000004,
+    "memoryBytes": 1293692928,
+    "totalTokens": 353539382,
+    "todayTokens": 12158471,
+    "activeAgents": 0,
+    "estimatedCostUsd": 153.79890049999997,
+    "agents": []
+  },
+  {
+    "timestamp": "2026-04-22T10:00:12.867Z",
+    "cpu": 12.82,
+    "memoryBytes": 1281560576,
+    "totalTokens": 353539382,
+    "todayTokens": 12158471,
+    "activeAgents": 0,
+    "estimatedCostUsd": 153.79890049999997,
+    "agents": []
+  },
+  {
+    "timestamp": "2026-04-22T10:05:12.687Z",
+    "cpu": 13.55,
+    "memoryBytes": 1315414016,
+    "totalTokens": 353880670,
+    "todayTokens": 12499759,
+    "activeAgents": 0,
+    "estimatedCostUsd": 153.9112165,
+    "agents": []
+  },
+  {
+    "timestamp": "2026-04-22T10:10:12.542Z",
+    "cpu": 4.933333333333334,
+    "memoryBytes": 1291968512,
+    "totalTokens": 353880670,
+    "todayTokens": 12499759,
+    "activeAgents": 0,
+    "estimatedCostUsd": 153.9112165,
+    "agents": []
+  },
+  {
+    "timestamp": "2026-04-22T10:15:12.458Z",
+    "cpu": 15.116666666666667,
+    "memoryBytes": 1295925248,
+    "totalTokens": 354226929,
+    "todayTokens": 12846018,
+    "activeAgents": 1,
+    "estimatedCostUsd": 154.02392749999999,
+    "agents": [
+      {
+        "agentId": "e6b0072a25ef1183",
+        "processName": "codex.exe",
+        "status": "idle",
+        "sessionId": "019db03d-b973-7c72-bc01-c6e5dac13c30",
+        "sessionTitle": "trader",
+        "workspaceLabel": "CodeXTrader",
+        "cpu": 0,
+        "memoryBytes": 162349056,
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-04-22T10:20:12.434Z",
+    "cpu": 6,
+    "memoryBytes": 1288015872,
+    "totalTokens": 354226929,
+    "todayTokens": 12846018,
+    "activeAgents": 0,
+    "estimatedCostUsd": 154.02392749999999,
+    "agents": []
+  },
+  {
+    "timestamp": "2026-04-22T10:25:12.684Z",
+    "cpu": 5.75,
+    "memoryBytes": 1298063360,
+    "totalTokens": 354578062,
+    "todayTokens": 13197151,
+    "activeAgents": 1,
+    "estimatedCostUsd": 154.3854475,
+    "agents": [
+      {
+        "agentId": "e6b0072a25ef1183",
+        "processName": "codex.exe",
+        "status": "idle",
+        "sessionId": "019db03d-b973-7c72-bc01-c6e5dac13c30",
+        "sessionTitle": "trader",
+        "workspaceLabel": "CodeXTrader",
+        "cpu": 0,
+        "memoryBytes": 160948224,
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-04-22T10:30:12.583Z",
+    "cpu": 14.833333333333334,
+    "memoryBytes": 1285447680,
+    "totalTokens": 354578062,
+    "todayTokens": 13197151,
+    "activeAgents": 0,
+    "estimatedCostUsd": 154.3854475,
+    "agents": []
+  },
+  {
+    "timestamp": "2026-04-22T10:35:13.354Z",
+    "cpu": 8.760000000000002,
+    "memoryBytes": 1317703680,
+    "totalTokens": 354934162,
+    "todayTokens": 13553251,
+    "activeAgents": 1,
+    "estimatedCostUsd": 154.500598,
+    "agents": [
+      {
+        "agentId": "e6b0072a25ef1183",
+        "processName": "codex.exe",
+        "status": "running",
+        "sessionId": "019db03d-b973-7c72-bc01-c6e5dac13c30",
+        "sessionTitle": "trader",
+        "workspaceLabel": "CodeXTrader",
+        "cpu": 0,
+        "memoryBytes": 162111488,
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-04-22T10:40:13.606Z",
+    "cpu": 6.516666666666667,
+    "memoryBytes": 1269448704,
+    "totalTokens": 354934162,
+    "todayTokens": 13553251,
+    "activeAgents": 0,
+    "estimatedCostUsd": 154.500598,
+    "agents": []
+  },
+  {
+    "timestamp": "2026-04-22T10:45:13.260Z",
+    "cpu": 25.3,
+    "memoryBytes": 1458446336,
+    "totalTokens": 355174014,
+    "todayTokens": 13793103,
+    "activeAgents": 1,
+    "estimatedCostUsd": 154.5811995,
+    "agents": [
+      {
+        "agentId": "e6b0072a25ef1183",
+        "processName": "codex.exe",
+        "status": "running",
+        "sessionId": "019db03d-b973-7c72-bc01-c6e5dac13c30",
+        "sessionTitle": "trader",
+        "workspaceLabel": "CodeXTrader",
+        "cpu": 0.62,
+        "memoryBytes": 166477824,
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-04-22T10:50:13.132Z",
+    "cpu": 29.680000000000007,
+    "memoryBytes": 1463877632,
+    "totalTokens": 355295292,
+    "todayTokens": 13914381,
+    "activeAgents": 1,
+    "estimatedCostUsd": 154.6174165,
+    "agents": [
+      {
+        "agentId": "e6b0072a25ef1183",
+        "processName": "codex.exe",
+        "status": "running",
+        "sessionId": "019db03d-b973-7c72-bc01-c6e5dac13c30",
+        "sessionTitle": "trader",
+        "workspaceLabel": "CodeXTrader",
+        "cpu": 0.3,
+        "memoryBytes": 171593728,
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-04-22T10:55:12.442Z",
+    "cpu": 13.799999999999999,
+    "memoryBytes": 1276518400,
+    "totalTokens": 355295292,
+    "todayTokens": 13914381,
+    "activeAgents": 0,
+    "estimatedCostUsd": 154.6174165,
+    "agents": []
+  },
+  {
+    "timestamp": "2026-04-22T11:00:12.825Z",
+    "cpu": 9.340000000000002,
+    "memoryBytes": 1282703360,
+    "totalTokens": 355661148,
+    "todayTokens": 14280237,
+    "activeAgents": 0,
+    "estimatedCostUsd": 154.7334685,
+    "agents": []
+  },
+  {
+    "timestamp": "2026-04-22T11:05:12.466Z",
+    "cpu": 6,
+    "memoryBytes": 1317588992,
+    "totalTokens": 355661148,
+    "todayTokens": 14280237,
+    "activeAgents": 0,
+    "estimatedCostUsd": 154.7334685,
+    "agents": []
+  },
+  {
+    "timestamp": "2026-04-22T11:10:12.683Z",
+    "cpu": 16.416666666666664,
+    "memoryBytes": 1314439168,
+    "totalTokens": 356157630,
+    "todayTokens": 14776719,
+    "activeAgents": 0,
+    "estimatedCostUsd": 154.88946349999998,
+    "agents": []
+  },
+  {
+    "timestamp": "2026-04-22T11:15:13.799Z",
+    "cpu": 13.100000000000001,
+    "memoryBytes": 1274871808,
+    "totalTokens": 356157630,
+    "todayTokens": 14776719,
+    "activeAgents": 0,
+    "estimatedCostUsd": 154.88946349999998,
+    "agents": []
+  },
+  {
+    "timestamp": "2026-04-22T11:20:13.409Z",
+    "cpu": 5.639999999999999,
+    "memoryBytes": 1275572224,
+    "totalTokens": 356157630,
+    "todayTokens": 14776719,
+    "activeAgents": 0,
+    "estimatedCostUsd": 154.88946349999998,
+    "agents": []
+  },
+  {
+    "timestamp": "2026-04-22T11:25:12.687Z",
+    "cpu": 13.283333333333333,
+    "memoryBytes": 1253871616,
+    "totalTokens": 356157630,
+    "todayTokens": 14776719,
+    "activeAgents": 0,
+    "estimatedCostUsd": 154.88946349999998,
+    "agents": []
+  },
+  {
+    "timestamp": "2026-04-22T11:30:12.797Z",
+    "cpu": 5.039999999999999,
+    "memoryBytes": 1248546816,
+    "totalTokens": 356157630,
+    "todayTokens": 14776719,
+    "activeAgents": 0,
+    "estimatedCostUsd": 154.88946349999998,
+    "agents": []
+  },
+  {
+    "timestamp": "2026-04-22T11:35:12.828Z",
+    "cpu": 9.36,
+    "memoryBytes": 1248014336,
+    "totalTokens": 356157630,
+    "todayTokens": 14776719,
+    "activeAgents": 0,
+    "estimatedCostUsd": 154.88946349999998,
+    "agents": []
+  },
+  {
+    "timestamp": "2026-04-22T11:40:12.939Z",
+    "cpu": 11.58,
+    "memoryBytes": 1252368384,
+    "totalTokens": 356157630,
+    "todayTokens": 14776719,
+    "activeAgents": 0,
+    "estimatedCostUsd": 154.88946349999998,
+    "agents": []
+  },
+  {
+    "timestamp": "2026-04-22T11:45:12.525Z",
+    "cpu": 6.516666666666667,
+    "memoryBytes": 1245843456,
+    "totalTokens": 356157630,
+    "todayTokens": 14776719,
+    "activeAgents": 0,
+    "estimatedCostUsd": 154.88946349999998,
+    "agents": []
+  },
+  {
+    "timestamp": "2026-04-22T11:50:12.479Z",
+    "cpu": 14.3,
+    "memoryBytes": 1266606080,
+    "totalTokens": 356157630,
+    "todayTokens": 14776719,
+    "activeAgents": 0,
+    "estimatedCostUsd": 154.88946349999998,
+    "agents": []
+  },
+  {
+    "timestamp": "2026-04-22T11:55:13.980Z",
+    "cpu": 13.740000000000002,
+    "memoryBytes": 1254121472,
+    "totalTokens": 356157630,
+    "todayTokens": 14776719,
+    "activeAgents": 0,
+    "estimatedCostUsd": 154.88946349999998,
+    "agents": []
+  },
+  {
+    "timestamp": "2026-04-22T12:00:13.415Z",
+    "cpu": 8.420000000000002,
+    "memoryBytes": 1245392896,
+    "totalTokens": 356157630,
+    "todayTokens": 14776719,
+    "activeAgents": 0,
+    "estimatedCostUsd": 154.88946349999998,
+    "agents": []
+  },
+  {
+    "timestamp": "2026-04-22T12:05:12.681Z",
+    "cpu": 16.15,
+    "memoryBytes": 1278074880,
+    "totalTokens": 356157630,
+    "todayTokens": 14776719,
+    "activeAgents": 0,
+    "estimatedCostUsd": 154.88946349999998,
+    "agents": []
+  },
+  {
+    "timestamp": "2026-04-22T12:10:12.667Z",
+    "cpu": 5.2,
+    "memoryBytes": 1273782272,
+    "totalTokens": 356157630,
+    "todayTokens": 14776719,
+    "activeAgents": 0,
+    "estimatedCostUsd": 154.88946349999998,
+    "agents": []
+  },
+  {
+    "timestamp": "2026-04-22T12:15:12.787Z",
+    "cpu": 13.76,
+    "memoryBytes": 1251090432,
+    "totalTokens": 356157630,
+    "todayTokens": 14776719,
+    "activeAgents": 0,
+    "estimatedCostUsd": 154.88946349999998,
+    "agents": []
+  },
+  {
+    "timestamp": "2026-04-22T12:20:13.006Z",
+    "cpu": 17.84,
+    "memoryBytes": 1335267328,
+    "totalTokens": 356157630,
+    "todayTokens": 14776719,
+    "activeAgents": 1,
+    "estimatedCostUsd": 154.88946349999998,
+    "agents": [
+      {
+        "agentId": "e6b0072a25ef1183",
+        "processName": "codex.exe",
+        "status": "running",
+        "sessionId": "019db03d-b973-7c72-bc01-c6e5dac13c30",
+        "sessionTitle": "trader",
+        "workspaceLabel": "CodeXTrader",
+        "cpu": 0,
+        "memoryBytes": 145899520,
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-04-22T12:25:13.632Z",
+    "cpu": 50.266666666666666,
+    "memoryBytes": 1427300352,
+    "totalTokens": 356344911,
+    "todayTokens": 15157181,
+    "activeAgents": 1,
+    "estimatedCostUsd": 154.9499055,
+    "agents": [
+      {
+        "agentId": "b26705b79e8232c7",
+        "processName": "codex.exe",
+        "status": "idle",
+        "sessionId": "019dafde-c7db-7c30-a013-6d2ef46c687f",
+        "sessionTitle": "telegram-codex",
+        "workspaceLabel": "CodeXProject",
+        "cpu": 0.5333333333333333,
+        "memoryBytes": 178290688,
+        "confidence": "medium"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-04-22T12:30:25.721Z",
+    "cpu": 84.64999999999999,
+    "memoryBytes": 1392066560,
+    "totalTokens": 358559497,
+    "todayTokens": 17371767,
+    "activeAgents": 1,
+    "estimatedCostUsd": 155.7919925,
+    "agents": [
+      {
+        "agentId": "e6b0072a25ef1183",
+        "processName": "codex.exe",
+        "status": "running",
+        "sessionId": "019db03d-b973-7c72-bc01-c6e5dac13c30",
+        "sessionTitle": "trader",
+        "workspaceLabel": "CodeXTrader",
+        "cpu": 0,
+        "memoryBytes": 187527168,
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-04-22T12:35:16.653Z",
+    "cpu": 63.016666666666666,
+    "memoryBytes": 1607974912,
+    "totalTokens": 360971354,
+    "todayTokens": 19783624,
+    "activeAgents": 1,
+    "estimatedCostUsd": 156.6510395,
+    "agents": [
+      {
+        "agentId": "e6b0072a25ef1183",
+        "processName": "codex.exe",
+        "status": "running",
+        "sessionId": "019db03d-b973-7c72-bc01-c6e5dac13c30",
+        "sessionTitle": "trader",
+        "workspaceLabel": "CodeXTrader",
+        "cpu": 0.5166666666666666,
+        "memoryBytes": 190066688,
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-04-22T12:40:13.311Z",
+    "cpu": 41.879999999999995,
+    "memoryBytes": 1486860288,
+    "totalTokens": 361169604,
+    "todayTokens": 19981874,
+    "activeAgents": 0,
+    "estimatedCostUsd": 156.7215015,
+    "agents": []
+  },
+  {
+    "timestamp": "2026-04-22T12:45:12.819Z",
+    "cpu": 17.500000000000004,
+    "memoryBytes": 1373663232,
+    "totalTokens": 361745715,
+    "todayTokens": 20557985,
+    "activeAgents": 0,
+    "estimatedCostUsd": 157.0457805,
+    "agents": []
+  },
+  {
+    "timestamp": "2026-04-22T12:50:14.849Z",
+    "cpu": 116.28,
+    "memoryBytes": 1401389056,
+    "totalTokens": 362955361,
+    "todayTokens": 21767631,
+    "activeAgents": 2,
+    "estimatedCostUsd": 157.981517,
+    "agents": [
+      {
+        "agentId": "e6b0072a25ef1183",
+        "processName": "codex.exe",
+        "status": "running",
+        "sessionId": "019db03d-b973-7c72-bc01-c6e5dac13c30",
+        "sessionTitle": "trader",
+        "workspaceLabel": "CodeXTrader",
+        "cpu": 28.74,
+        "memoryBytes": 206647296,
+        "confidence": "high"
+      },
+      {
+        "agentId": "92148dbce83d5985",
+        "processName": "codex.exe",
+        "status": "idle",
+        "sessionId": null,
+        "sessionTitle": null,
+        "workspaceLabel": null,
+        "cpu": 0,
+        "memoryBytes": 0,
+        "confidence": "low"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-04-22T12:55:13.404Z",
+    "cpu": 90.94,
+    "memoryBytes": 1474736128,
+    "totalTokens": 365049558,
+    "todayTokens": 23861828,
+    "activeAgents": 1,
+    "estimatedCostUsd": 158.978009,
+    "agents": [
+      {
+        "agentId": "e6b0072a25ef1183",
+        "processName": "codex.exe",
+        "status": "running",
+        "sessionId": "019db03d-b973-7c72-bc01-c6e5dac13c30",
+        "sessionTitle": "trader",
+        "workspaceLabel": "CodeXTrader",
+        "cpu": 4.68,
+        "memoryBytes": 197591040,
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-04-22T13:00:12.773Z",
+    "cpu": 85.93333333333334,
+    "memoryBytes": 1486467072,
+    "totalTokens": 367085875,
+    "todayTokens": 25898145,
+    "activeAgents": 1,
+    "estimatedCostUsd": 159.699558,
+    "agents": [
+      {
+        "agentId": "e6b0072a25ef1183",
+        "processName": "codex.exe",
+        "status": "running",
+        "sessionId": "019db03d-b973-7c72-bc01-c6e5dac13c30",
+        "sessionTitle": "trader",
+        "workspaceLabel": "CodeXTrader",
+        "cpu": 5.466666666666667,
+        "memoryBytes": 195178496,
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-04-22T13:05:13.892Z",
+    "cpu": 9.36,
+    "memoryBytes": 1297747968,
+    "totalTokens": 368328535,
+    "todayTokens": 27140805,
+    "activeAgents": 1,
+    "estimatedCostUsd": 160.126172,
+    "agents": [
+      {
+        "agentId": "e6b0072a25ef1183",
+        "processName": "codex.exe",
+        "status": "idle",
+        "sessionId": "019db03d-b973-7c72-bc01-c6e5dac13c30",
+        "sessionTitle": "trader",
+        "workspaceLabel": "CodeXTrader",
+        "cpu": 0.62,
+        "memoryBytes": 186339328,
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-04-22T13:10:12.691Z",
+    "cpu": 59.099999999999994,
+    "memoryBytes": 1389670400,
+    "totalTokens": 368791422,
+    "todayTokens": 27603692,
+    "activeAgents": 1,
+    "estimatedCostUsd": 160.457494,
+    "agents": [
+      {
+        "agentId": "e6b0072a25ef1183",
+        "processName": "codex.exe",
+        "status": "running",
+        "sessionId": "019db03d-b973-7c72-bc01-c6e5dac13c30",
+        "sessionTitle": "trader",
+        "workspaceLabel": "CodeXTrader",
+        "cpu": 0.5166666666666666,
+        "memoryBytes": 190267392,
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-04-22T13:15:11.898Z",
+    "cpu": 8.76,
+    "memoryBytes": 1411833856,
+    "totalTokens": 370747417,
+    "todayTokens": 29559687,
+    "activeAgents": 1,
+    "estimatedCostUsd": 161.169544,
+    "agents": [
+      {
+        "agentId": "e6b0072a25ef1183",
+        "processName": "codex.exe",
+        "status": "idle",
+        "sessionId": "019db03d-b973-7c72-bc01-c6e5dac13c30",
+        "sessionTitle": "trader",
+        "workspaceLabel": "CodeXTrader",
+        "cpu": 0.9400000000000001,
+        "memoryBytes": 183234560,
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-04-22T13:20:12.516Z",
+    "cpu": 63.533333333333346,
+    "memoryBytes": 1389789184,
+    "totalTokens": 371110192,
+    "todayTokens": 29922462,
+    "activeAgents": 1,
+    "estimatedCostUsd": 161.343452,
+    "agents": [
+      {
+        "agentId": "e6b0072a25ef1183",
+        "processName": "codex.exe",
+        "status": "running",
+        "sessionId": "019db03d-b973-7c72-bc01-c6e5dac13c30",
+        "sessionTitle": "trader",
+        "workspaceLabel": "CodeXTrader",
+        "cpu": 22.133333333333336,
+        "memoryBytes": 196263936,
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-04-22T13:25:12.305Z",
+    "cpu": 84.08000000000001,
+    "memoryBytes": 1489661952,
+    "totalTokens": 373006659,
+    "todayTokens": 31818929,
+    "activeAgents": 1,
+    "estimatedCostUsd": 162.0277315,
+    "agents": [
+      {
+        "agentId": "e6b0072a25ef1183",
+        "processName": "codex.exe",
+        "status": "running",
+        "sessionId": "019db03d-b973-7c72-bc01-c6e5dac13c30",
+        "sessionTitle": "trader",
+        "workspaceLabel": "CodeXTrader",
+        "cpu": 24.68,
+        "memoryBytes": 191045632,
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-04-22T13:30:12.653Z",
+    "cpu": 50.016666666666666,
+    "memoryBytes": 1517297664,
+    "totalTokens": 376507366,
+    "todayTokens": 35319636,
+    "activeAgents": 1,
+    "estimatedCostUsd": 163.6294495,
+    "agents": [
+      {
+        "agentId": "b26705b79e8232c7",
+        "processName": "codex.exe",
+        "status": "running",
+        "sessionId": "019db03d-b973-7c72-bc01-c6e5dac13c30",
+        "sessionTitle": "trader",
+        "workspaceLabel": "CodeXTrader",
+        "cpu": 0.26666666666666666,
+        "memoryBytes": 207204352,
+        "confidence": "medium"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-04-22T13:40:13.616Z",
+    "cpu": 62.24999999999999,
+    "memoryBytes": 1372606464,
+    "totalTokens": 380776386,
+    "todayTokens": 39588656,
+    "activeAgents": 1,
+    "estimatedCostUsd": 165.3482985,
+    "agents": [
+      {
+        "agentId": "e6b0072a25ef1183",
+        "processName": "codex.exe",
+        "status": "running",
+        "sessionId": "019db03d-b973-7c72-bc01-c6e5dac13c30",
+        "sessionTitle": "trader",
+        "workspaceLabel": "CodeXTrader",
+        "cpu": 0.7666666666666666,
+        "memoryBytes": 189812736,
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-04-22T13:45:11.900Z",
+    "cpu": 6.540000000000001,
+    "memoryBytes": 1371631616,
+    "totalTokens": 382705375,
+    "todayTokens": 41517645,
+    "activeAgents": 1,
+    "estimatedCostUsd": 165.943616,
+    "agents": [
+      {
+        "agentId": "e6b0072a25ef1183",
+        "processName": "codex.exe",
+        "status": "idle",
+        "sessionId": "019db03d-b973-7c72-bc01-c6e5dac13c30",
+        "sessionTitle": "trader",
+        "workspaceLabel": "CodeXTrader",
+        "cpu": 0,
+        "memoryBytes": 179175424,
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-04-22T13:50:14.447Z",
+    "cpu": 109.65,
+    "memoryBytes": 1364631552,
+    "totalTokens": 382848472,
+    "todayTokens": 41660742,
+    "activeAgents": 1,
+    "estimatedCostUsd": 165.991675,
+    "agents": [
+      {
+        "agentId": "e6b0072a25ef1183",
+        "processName": "codex.exe",
+        "status": "running",
+        "sessionId": "019db03d-b973-7c72-bc01-c6e5dac13c30",
+        "sessionTitle": "trader",
+        "workspaceLabel": "CodeXTrader",
+        "cpu": 16.666666666666664,
+        "memoryBytes": 191451136,
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-04-22T13:55:15.135Z",
+    "cpu": 17.54,
+    "memoryBytes": 1313882112,
+    "totalTokens": 384130898,
+    "todayTokens": 42943168,
+    "activeAgents": 1,
+    "estimatedCostUsd": 166.601403,
+    "agents": [
+      {
+        "agentId": "b26705b79e8232c7",
+        "processName": "codex.exe",
+        "status": "running",
+        "sessionId": "019db03d-b973-7c72-bc01-c6e5dac13c30",
+        "sessionTitle": "trader",
+        "workspaceLabel": "CodeXTrader",
+        "cpu": 0.32,
+        "memoryBytes": 170672128,
+        "confidence": "medium"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-04-22T14:00:12.768Z",
+    "cpu": 6.879999999999999,
+    "memoryBytes": 1260978176,
+    "totalTokens": 384130898,
+    "todayTokens": 42943168,
+    "activeAgents": 0,
+    "estimatedCostUsd": 166.601403,
+    "agents": []
+  },
+  {
+    "timestamp": "2026-04-22T14:05:12.935Z",
+    "cpu": 90.6,
+    "memoryBytes": 1377435648,
+    "totalTokens": 386079282,
+    "todayTokens": 44891552,
+    "activeAgents": 1,
+    "estimatedCostUsd": 167.373527,
+    "agents": [
+      {
+        "agentId": "e6b0072a25ef1183",
+        "processName": "codex.exe",
+        "status": "running",
+        "sessionId": "019db03d-b973-7c72-bc01-c6e5dac13c30",
+        "sessionTitle": "trader",
+        "workspaceLabel": "CodeXTrader",
+        "cpu": 18.42,
+        "memoryBytes": 180682752,
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-04-22T14:10:12.971Z",
+    "cpu": 108.08000000000001,
+    "memoryBytes": 1361698816,
+    "totalTokens": 387331696,
+    "todayTokens": 46143966,
+    "activeAgents": 1,
+    "estimatedCostUsd": 167.7679745,
+    "agents": [
+      {
+        "agentId": "e6b0072a25ef1183",
+        "processName": "codex.exe",
+        "status": "running",
+        "sessionId": "019db03d-b973-7c72-bc01-c6e5dac13c30",
+        "sessionTitle": "trader",
+        "workspaceLabel": "CodeXTrader",
+        "cpu": 17.82,
+        "memoryBytes": 185368576,
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-04-22T14:15:12.642Z",
+    "cpu": 7.033333333333333,
+    "memoryBytes": 1276997632,
+    "totalTokens": 387703984,
+    "todayTokens": 46516254,
+    "activeAgents": 0,
+    "estimatedCostUsd": 167.8806305,
+    "agents": []
+  },
+  {
+    "timestamp": "2026-04-22T14:20:12.360Z",
+    "cpu": 14.96,
+    "memoryBytes": 1364283392,
+    "totalTokens": 391155223,
+    "todayTokens": 49967493,
+    "activeAgents": 1,
+    "estimatedCostUsd": 169.0377925,
+    "agents": [
+      {
+        "agentId": "e6b0072a25ef1183",
+        "processName": "codex.exe",
+        "status": "running",
+        "sessionId": "019db03d-b973-7c72-bc01-c6e5dac13c30",
+        "sessionTitle": "trader",
+        "workspaceLabel": "CodeXTrader",
+        "cpu": 0,
+        "memoryBytes": 175075328,
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-04-22T14:25:12.859Z",
+    "cpu": 60.61999999999999,
+    "memoryBytes": 1257254912,
+    "totalTokens": 391354941,
+    "todayTokens": 50167211,
+    "activeAgents": 1,
+    "estimatedCostUsd": 169.092762,
+    "agents": [
+      {
+        "agentId": "e6b0072a25ef1183",
+        "processName": "codex.exe",
+        "status": "running",
+        "sessionId": "019db03d-b973-7c72-bc01-c6e5dac13c30",
+        "sessionTitle": "trader",
+        "workspaceLabel": "CodeXTrader",
+        "cpu": 0.3,
+        "memoryBytes": 174678016,
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-04-22T14:30:12.815Z",
+    "cpu": 9.98,
+    "memoryBytes": 1294790656,
+    "totalTokens": 392764444,
+    "todayTokens": 51576714,
+    "activeAgents": 0,
+    "estimatedCostUsd": 169.5694095,
+    "agents": []
+  },
+  {
+    "timestamp": "2026-04-22T14:35:12.875Z",
+    "cpu": 83.75999999999999,
+    "memoryBytes": 1349902336,
+    "totalTokens": 393878674,
+    "todayTokens": 52690944,
+    "activeAgents": 1,
+    "estimatedCostUsd": 170.14430099999998,
+    "agents": [
+      {
+        "agentId": "e6b0072a25ef1183",
+        "processName": "codex.exe",
+        "status": "running",
+        "sessionId": "019db03d-b973-7c72-bc01-c6e5dac13c30",
+        "sessionTitle": "trader",
+        "workspaceLabel": "CodeXTrader",
+        "cpu": 6.88,
+        "memoryBytes": 178241536,
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-04-22T14:40:14.536Z",
+    "cpu": 50.25000000000001,
+    "memoryBytes": 1281146880,
+    "totalTokens": 395358214,
+    "todayTokens": 54170484,
+    "activeAgents": 1,
+    "estimatedCostUsd": 170.74896,
+    "agents": [
+      {
+        "agentId": "e6b0072a25ef1183",
+        "processName": "codex.exe",
+        "status": "running",
+        "sessionId": "019db03d-b973-7c72-bc01-c6e5dac13c30",
+        "sessionTitle": "trader",
+        "workspaceLabel": "CodeXTrader",
+        "cpu": 2.3499999999999996,
+        "memoryBytes": 181153792,
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-04-22T14:45:13.191Z",
+    "cpu": 69.36,
+    "memoryBytes": 1383522304,
+    "totalTokens": 397113037,
+    "todayTokens": 55925307,
+    "activeAgents": 1,
+    "estimatedCostUsd": 171.397482,
+    "agents": [
+      {
+        "agentId": "e6b0072a25ef1183",
+        "processName": "codex.exe",
+        "status": "running",
+        "sessionId": "019db03d-b973-7c72-bc01-c6e5dac13c30",
+        "sessionTitle": "trader",
+        "workspaceLabel": "CodeXTrader",
+        "cpu": 5,
+        "memoryBytes": 188624896,
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-04-22T14:50:12.810Z",
+    "cpu": 11.260000000000002,
+    "memoryBytes": 1314213888,
+    "totalTokens": 398294992,
+    "todayTokens": 57107262,
+    "activeAgents": 0,
+    "estimatedCostUsd": 171.80569,
+    "agents": []
+  },
+  {
+    "timestamp": "2026-04-22T14:55:13.175Z",
+    "cpu": 84.08,
+    "memoryBytes": 1308606464,
+    "totalTokens": 399348901,
+    "todayTokens": 58161171,
+    "activeAgents": 1,
+    "estimatedCostUsd": 172.345702,
+    "agents": [
+      {
+        "agentId": "e6b0072a25ef1183",
+        "processName": "codex.exe",
+        "status": "running",
+        "sessionId": "019db03d-b973-7c72-bc01-c6e5dac13c30",
+        "sessionTitle": "trader",
+        "workspaceLabel": "CodeXTrader",
+        "cpu": 14.06,
+        "memoryBytes": 192311296,
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-04-22T15:00:12.567Z",
+    "cpu": 14.316666666666666,
+    "memoryBytes": 1292189696,
+    "totalTokens": 400030136,
+    "todayTokens": 58842406,
+    "activeAgents": 0,
+    "estimatedCostUsd": 172.606355,
+    "agents": []
+  },
+  {
+    "timestamp": "2026-04-22T15:05:12.494Z",
+    "cpu": 7.549999999999999,
+    "memoryBytes": 1341562880,
+    "totalTokens": 401927713,
+    "todayTokens": 60739983,
+    "activeAgents": 1,
+    "estimatedCostUsd": 173.3099985,
+    "agents": [
+      {
+        "agentId": "e6b0072a25ef1183",
+        "processName": "codex.exe",
+        "status": "running",
+        "sessionId": "019db03d-b973-7c72-bc01-c6e5dac13c30",
+        "sessionTitle": "trader",
+        "workspaceLabel": "CodeXTrader",
+        "cpu": 0,
+        "memoryBytes": 173699072,
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-04-22T15:10:12.594Z",
+    "cpu": 10.166666666666668,
+    "memoryBytes": 1246920704,
+    "totalTokens": 401927713,
+    "todayTokens": 60739983,
+    "activeAgents": 0,
+    "estimatedCostUsd": 173.3099985,
+    "agents": []
+  },
+  {
+    "timestamp": "2026-04-22T15:15:12.790Z",
+    "cpu": 79.68333333333334,
+    "memoryBytes": 1327403008,
+    "totalTokens": 403905378,
+    "todayTokens": 62717648,
+    "activeAgents": 1,
+    "estimatedCostUsd": 174.328193,
+    "agents": [
+      {
+        "agentId": "e6b0072a25ef1183",
+        "processName": "codex.exe",
+        "status": "running",
+        "sessionId": "019db03d-b973-7c72-bc01-c6e5dac13c30",
+        "sessionTitle": "trader",
+        "workspaceLabel": "CodeXTrader",
+        "cpu": 26.033333333333335,
+        "memoryBytes": 189177856,
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-04-22T15:20:12.228Z",
+    "cpu": 4.08,
+    "memoryBytes": 1305972736,
+    "totalTokens": 405284296,
+    "todayTokens": 64096566,
+    "activeAgents": 0,
+    "estimatedCostUsd": 174.828088,
+    "agents": []
+  },
+  {
+    "timestamp": "2026-04-22T15:25:12.787Z",
+    "cpu": 70.31666666666668,
+    "memoryBytes": 1362141184,
+    "totalTokens": 406461437,
+    "todayTokens": 65273707,
+    "activeAgents": 1,
+    "estimatedCostUsd": 175.430701,
+    "agents": [
+      {
+        "agentId": "e6b0072a25ef1183",
+        "processName": "codex.exe",
+        "status": "running",
+        "sessionId": "019db03d-b973-7c72-bc01-c6e5dac13c30",
+        "sessionTitle": "trader",
+        "workspaceLabel": "CodeXTrader",
+        "cpu": 4.416666666666667,
+        "memoryBytes": 191619072,
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-04-22T15:30:13.133Z",
+    "cpu": 58.120000000000005,
+    "memoryBytes": 1368342528,
+    "totalTokens": 407987895,
+    "todayTokens": 66800165,
+    "activeAgents": 1,
+    "estimatedCostUsd": 176.0063625,
+    "agents": [
+      {
+        "agentId": "e6b0072a25ef1183",
+        "processName": "codex.exe",
+        "status": "running",
+        "sessionId": "019db03d-b973-7c72-bc01-c6e5dac13c30",
+        "sessionTitle": "trader",
+        "workspaceLabel": "CodeXTrader",
+        "cpu": 0.32,
+        "memoryBytes": 184958976,
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-04-22T15:35:13.467Z",
+    "cpu": 2.3666666666666667,
+    "memoryBytes": 1505275904,
+    "totalTokens": 409879106,
+    "todayTokens": 68691376,
+    "activeAgents": 1,
+    "estimatedCostUsd": 176.6830865,
+    "agents": [
+      {
+        "agentId": "e6b0072a25ef1183",
+        "processName": "codex.exe",
+        "status": "running",
+        "sessionId": "019db03d-b973-7c72-bc01-c6e5dac13c30",
+        "sessionTitle": "trader",
+        "workspaceLabel": "CodeXTrader",
+        "cpu": 0,
+        "memoryBytes": 176099328,
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-04-22T15:40:12.591Z",
+    "cpu": 12.75,
+    "memoryBytes": 1263099904,
+    "totalTokens": 409879106,
+    "todayTokens": 68691376,
+    "activeAgents": 0,
+    "estimatedCostUsd": 176.6830865,
+    "agents": []
+  },
+  {
+    "timestamp": "2026-04-22T15:45:13.218Z",
+    "cpu": 107.22000000000001,
+    "memoryBytes": 1438547968,
+    "totalTokens": 411518382,
+    "todayTokens": 70330652,
+    "activeAgents": 1,
+    "estimatedCostUsd": 177.8294545,
+    "agents": [
+      {
+        "agentId": "e6b0072a25ef1183",
+        "processName": "codex.exe",
+        "status": "running",
+        "sessionId": "019db03d-b973-7c72-bc01-c6e5dac13c30",
+        "sessionTitle": "trader",
+        "workspaceLabel": "CodeXTrader",
+        "cpu": 18.14,
+        "memoryBytes": 193835008,
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-04-22T15:50:13.083Z",
+    "cpu": 59.02,
+    "memoryBytes": 1391140864,
+    "totalTokens": 413385541,
+    "todayTokens": 72197811,
+    "activeAgents": 1,
+    "estimatedCostUsd": 178.4622755,
+    "agents": [
+      {
+        "agentId": "e6b0072a25ef1183",
+        "processName": "codex.exe",
+        "status": "running",
+        "sessionId": "019db03d-b973-7c72-bc01-c6e5dac13c30",
+        "sessionTitle": "trader",
+        "workspaceLabel": "CodeXTrader",
+        "cpu": 3.74,
+        "memoryBytes": 194428928,
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-04-22T15:55:13.321Z",
+    "cpu": 79.69999999999999,
+    "memoryBytes": 1289035776,
+    "totalTokens": 415647759,
+    "todayTokens": 74460029,
+    "activeAgents": 1,
+    "estimatedCostUsd": 179.197087,
+    "agents": [
+      {
+        "agentId": "e6b0072a25ef1183",
+        "processName": "codex.exe",
+        "status": "running",
+        "sessionId": "019db03d-b973-7c72-bc01-c6e5dac13c30",
+        "sessionTitle": "trader",
+        "workspaceLabel": "CodeXTrader",
+        "cpu": 0.9400000000000001,
+        "memoryBytes": 196026368,
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-04-22T16:00:12.813Z",
+    "cpu": 57.519999999999996,
+    "memoryBytes": 1357467648,
+    "totalTokens": 416591934,
+    "todayTokens": 75404204,
+    "activeAgents": 1,
+    "estimatedCostUsd": 179.5318365,
+    "agents": [
+      {
+        "agentId": "e6b0072a25ef1183",
+        "processName": "codex.exe",
+        "status": "running",
+        "sessionId": "019db03d-b973-7c72-bc01-c6e5dac13c30",
+        "sessionTitle": "trader",
+        "workspaceLabel": "CodeXTrader",
+        "cpu": 6.260000000000001,
+        "memoryBytes": 191594496,
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-04-22T16:05:12.408Z",
+    "cpu": 12.82,
+    "memoryBytes": 1374883840,
+    "totalTokens": 417599754,
+    "todayTokens": 76412024,
+    "activeAgents": 0,
+    "estimatedCostUsd": 179.8556225,
+    "agents": []
+  },
+  {
+    "timestamp": "2026-04-22T16:10:12.677Z",
+    "cpu": 53.65,
+    "memoryBytes": 1340026880,
+    "totalTokens": 418649136,
+    "todayTokens": 77461406,
+    "activeAgents": 1,
+    "estimatedCostUsd": 180.4197495,
+    "agents": [
+      {
+        "agentId": "e6b0072a25ef1183",
+        "processName": "codex.exe",
+        "status": "running",
+        "sessionId": "019db03d-b973-7c72-bc01-c6e5dac13c30",
+        "sessionTitle": "trader",
+        "workspaceLabel": "CodeXTrader",
+        "cpu": 0.26666666666666666,
+        "memoryBytes": 184766464,
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-04-22T16:15:14.829Z",
+    "cpu": 61.28000000000001,
+    "memoryBytes": 1306935296,
+    "totalTokens": 419928432,
+    "todayTokens": 78740702,
+    "activeAgents": 1,
+    "estimatedCostUsd": 180.8494165,
+    "agents": [
+      {
+        "agentId": "e6b0072a25ef1183",
+        "processName": "codex.exe",
+        "status": "running",
+        "sessionId": "019db03d-b973-7c72-bc01-c6e5dac13c30",
+        "sessionTitle": "trader",
+        "workspaceLabel": "CodeXTrader",
+        "cpu": 0.9600000000000001,
+        "memoryBytes": 192708608,
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-04-22T16:20:12.302Z",
+    "cpu": 19.060000000000002,
+    "memoryBytes": 1323618304,
+    "totalTokens": 420765443,
+    "todayTokens": 79577713,
+    "activeAgents": 0,
+    "estimatedCostUsd": 181.101464,
+    "agents": []
+  },
+  {
+    "timestamp": "2026-04-22T16:25:12.821Z",
+    "cpu": 63.78,
+    "memoryBytes": 1281884160,
+    "totalTokens": 422638986,
+    "todayTokens": 81451256,
+    "activeAgents": 1,
+    "estimatedCostUsd": 181.783232,
+    "agents": [
+      {
+        "agentId": "e6b0072a25ef1183",
+        "processName": "codex.exe",
+        "status": "running",
+        "sessionId": "019db03d-b973-7c72-bc01-c6e5dac13c30",
+        "sessionTitle": "trader",
+        "workspaceLabel": "CodeXTrader",
+        "cpu": 0,
+        "memoryBytes": 192757760,
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-04-22T16:30:12.743Z",
+    "cpu": 48.71666666666666,
+    "memoryBytes": 1365139456,
+    "totalTokens": 424978188,
+    "todayTokens": 83790458,
+    "activeAgents": 1,
+    "estimatedCostUsd": 182.5400415,
+    "agents": [
+      {
+        "agentId": "e6b0072a25ef1183",
+        "processName": "codex.exe",
+        "status": "running",
+        "sessionId": "019db03d-b973-7c72-bc01-c6e5dac13c30",
+        "sessionTitle": "trader",
+        "workspaceLabel": "CodeXTrader",
+        "cpu": 1.0333333333333332,
+        "memoryBytes": 188915712,
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-04-22T16:35:13.249Z",
+    "cpu": 101.24000000000001,
+    "memoryBytes": 1533022208,
+    "totalTokens": 426124138,
+    "todayTokens": 84936408,
+    "activeAgents": 1,
+    "estimatedCostUsd": 182.899472,
+    "agents": [
+      {
+        "agentId": "e6b0072a25ef1183",
+        "processName": "codex.exe",
+        "status": "running",
+        "sessionId": "019db03d-b973-7c72-bc01-c6e5dac13c30",
+        "sessionTitle": "trader",
+        "workspaceLabel": "CodeXTrader",
+        "cpu": 0.3,
+        "memoryBytes": 194936832,
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-04-22T16:40:13.378Z",
+    "cpu": 89.4,
+    "memoryBytes": 1454706688,
+    "totalTokens": 428386830,
+    "todayTokens": 87199100,
+    "activeAgents": 1,
+    "estimatedCostUsd": 183.648238,
+    "agents": [
+      {
+        "agentId": "e6b0072a25ef1183",
+        "processName": "codex.exe",
+        "status": "running",
+        "sessionId": "019db03d-b973-7c72-bc01-c6e5dac13c30",
+        "sessionTitle": "trader",
+        "workspaceLabel": "CodeXTrader",
+        "cpu": 15.940000000000001,
+        "memoryBytes": 192630784,
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-04-22T16:45:13.098Z",
+    "cpu": 152.82,
+    "memoryBytes": 1533317120,
+    "totalTokens": 430980324,
+    "todayTokens": 89792594,
+    "activeAgents": 1,
+    "estimatedCostUsd": 184.664096,
+    "agents": [
+      {
+        "agentId": "e6b0072a25ef1183",
+        "processName": "codex.exe",
+        "status": "running",
+        "sessionId": "019db03d-b973-7c72-bc01-c6e5dac13c30",
+        "sessionTitle": "trader",
+        "workspaceLabel": "CodeXTrader",
+        "cpu": 18.44,
+        "memoryBytes": 190083072,
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-04-22T16:50:13.279Z",
+    "cpu": 87.17999999999999,
+    "memoryBytes": 1425809408,
+    "totalTokens": 432383212,
+    "todayTokens": 91195482,
+    "activeAgents": 1,
+    "estimatedCostUsd": 185.3177865,
+    "agents": [
+      {
+        "agentId": "e6b0072a25ef1183",
+        "processName": "codex.exe",
+        "status": "running",
+        "sessionId": "019db03d-b973-7c72-bc01-c6e5dac13c30",
+        "sessionTitle": "trader",
+        "workspaceLabel": "CodeXTrader",
+        "cpu": 15.6,
+        "memoryBytes": 196530176,
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-04-22T16:55:12.770Z",
+    "cpu": 6.24,
+    "memoryBytes": 1470177280,
+    "totalTokens": 434409245,
+    "todayTokens": 93221515,
+    "activeAgents": 1,
+    "estimatedCostUsd": 186.015342,
+    "agents": [
+      {
+        "agentId": "e6b0072a25ef1183",
+        "processName": "codex.exe",
+        "status": "running",
+        "sessionId": "019db03d-b973-7c72-bc01-c6e5dac13c30",
+        "sessionTitle": "trader",
+        "workspaceLabel": "CodeXTrader",
+        "cpu": 0.64,
+        "memoryBytes": 186589184,
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-04-22T17:00:13.412Z",
+    "cpu": 151.54,
+    "memoryBytes": 1507794944,
+    "totalTokens": 434709694,
+    "todayTokens": 93521964,
+    "activeAgents": 1,
+    "estimatedCostUsd": 186.268569,
+    "agents": [
+      {
+        "agentId": "e6b0072a25ef1183",
+        "processName": "codex.exe",
+        "status": "running",
+        "sessionId": "019db03d-b973-7c72-bc01-c6e5dac13c30",
+        "sessionTitle": "trader",
+        "workspaceLabel": "CodeXTrader",
+        "cpu": 13.120000000000001,
+        "memoryBytes": 189280256,
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-04-22T17:05:13.481Z",
+    "cpu": 119.53333333333335,
+    "memoryBytes": 1449189376,
+    "totalTokens": 436672915,
+    "todayTokens": 95485185,
+    "activeAgents": 1,
+    "estimatedCostUsd": 186.9929355,
+    "agents": [
+      {
+        "agentId": "e6b0072a25ef1183",
+        "processName": "codex.exe",
+        "status": "running",
+        "sessionId": "019db03d-b973-7c72-bc01-c6e5dac13c30",
+        "sessionTitle": "trader",
+        "workspaceLabel": "CodeXTrader",
+        "cpu": 17.45,
+        "memoryBytes": 199094272,
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-04-22T17:10:12.946Z",
+    "cpu": 4.72,
+    "memoryBytes": 1408270336,
+    "totalTokens": 436843608,
+    "todayTokens": 95655878,
+    "activeAgents": 0,
+    "estimatedCostUsd": 187.0417565,
+    "agents": []
+  },
+  {
+    "timestamp": "2026-04-22T17:15:12.796Z",
+    "cpu": 14.06,
+    "memoryBytes": 1459650560,
+    "totalTokens": 439013746,
+    "todayTokens": 97826016,
+    "activeAgents": 1,
+    "estimatedCostUsd": 188.1456925,
+    "agents": [
+      {
+        "agentId": "e6b0072a25ef1183",
+        "processName": "codex.exe",
+        "status": "running",
+        "sessionId": "019db03d-b973-7c72-bc01-c6e5dac13c30",
+        "sessionTitle": "trader",
+        "workspaceLabel": "CodeXTrader",
+        "cpu": 0.3,
+        "memoryBytes": 179675136,
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-04-22T17:20:13.220Z",
+    "cpu": 71.56,
+    "memoryBytes": 1394233344,
+    "totalTokens": 439387441,
+    "todayTokens": 98199711,
+    "activeAgents": 1,
+    "estimatedCostUsd": 188.300024,
+    "agents": [
+      {
+        "agentId": "e6b0072a25ef1183",
+        "processName": "codex.exe",
+        "status": "running",
+        "sessionId": "019db03d-b973-7c72-bc01-c6e5dac13c30",
+        "sessionTitle": "trader",
+        "workspaceLabel": "CodeXTrader",
+        "cpu": 0.62,
+        "memoryBytes": 190468096,
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-04-22T17:25:14.505Z",
+    "cpu": 4.95,
+    "memoryBytes": 1453797376,
+    "totalTokens": 440930576,
+    "todayTokens": 99742846,
+    "activeAgents": 0,
+    "estimatedCostUsd": 188.801556,
+    "agents": []
+  },
+  {
+    "timestamp": "2026-04-22T17:30:13.427Z",
+    "cpu": 82.29999999999998,
+    "memoryBytes": 1450549248,
+    "totalTokens": 441723484,
+    "todayTokens": 100535754,
+    "activeAgents": 1,
+    "estimatedCostUsd": 189.0879675,
+    "agents": [
+      {
+        "agentId": "e6b0072a25ef1183",
+        "processName": "codex.exe",
+        "status": "running",
+        "sessionId": "019db03d-b973-7c72-bc01-c6e5dac13c30",
+        "sessionTitle": "trader",
+        "workspaceLabel": "CodeXTrader",
+        "cpu": 19.53333333333333,
+        "memoryBytes": 193351680,
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-04-22T17:35:13.429Z",
+    "cpu": 48.42,
+    "memoryBytes": 1415303168,
+    "totalTokens": 443283893,
+    "todayTokens": 102096163,
+    "activeAgents": 1,
+    "estimatedCostUsd": 189.9040755,
+    "agents": [
+      {
+        "agentId": "e6b0072a25ef1183",
+        "processName": "codex.exe",
+        "status": "running",
+        "sessionId": "019db03d-b973-7c72-bc01-c6e5dac13c30",
+        "sessionTitle": "trader",
+        "workspaceLabel": "CodeXTrader",
+        "cpu": 0,
+        "memoryBytes": 190509056,
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-04-22T17:40:13.502Z",
+    "cpu": 4.116666666666667,
+    "memoryBytes": 1633402880,
+    "totalTokens": 445317094,
+    "todayTokens": 104129364,
+    "activeAgents": 1,
+    "estimatedCostUsd": 190.587022,
+    "agents": [
+      {
+        "agentId": "e6b0072a25ef1183",
+        "processName": "codex.exe",
+        "status": "running",
+        "sessionId": "019db03d-b973-7c72-bc01-c6e5dac13c30",
+        "sessionTitle": "trader",
+        "workspaceLabel": "CodeXTrader",
+        "cpu": 0,
+        "memoryBytes": 183152640,
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-04-22T17:45:14.475Z",
+    "cpu": 10.149999999999999,
+    "memoryBytes": 1486749696,
+    "totalTokens": 445317094,
+    "todayTokens": 104129364,
+    "activeAgents": 0,
+    "estimatedCostUsd": 190.587022,
+    "agents": []
+  },
+  {
+    "timestamp": "2026-04-22T17:50:13.345Z",
+    "cpu": 91.86000000000001,
+    "memoryBytes": 1395654656,
+    "totalTokens": 446513105,
+    "todayTokens": 105325375,
+    "activeAgents": 1,
+    "estimatedCostUsd": 191.186804,
+    "agents": [
+      {
+        "agentId": "e6b0072a25ef1183",
+        "processName": "codex.exe",
+        "status": "running",
+        "sessionId": "019db03d-b973-7c72-bc01-c6e5dac13c30",
+        "sessionTitle": "trader",
+        "workspaceLabel": "CodeXTrader",
+        "cpu": 4.38,
+        "memoryBytes": 190734336,
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-04-22T17:55:13.254Z",
+    "cpu": 78.44,
+    "memoryBytes": 1527451648,
+    "totalTokens": 448487441,
+    "todayTokens": 107299711,
+    "activeAgents": 1,
+    "estimatedCostUsd": 191.8180125,
+    "agents": [
+      {
+        "agentId": "e6b0072a25ef1183",
+        "processName": "codex.exe",
+        "status": "running",
+        "sessionId": "019db03d-b973-7c72-bc01-c6e5dac13c30",
+        "sessionTitle": "trader",
+        "workspaceLabel": "CodeXTrader",
+        "cpu": 0,
+        "memoryBytes": 189308928,
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-04-22T18:00:13.250Z",
+    "cpu": 85.62,
+    "memoryBytes": 1584508928,
+    "totalTokens": 450102468,
+    "todayTokens": 108914738,
+    "activeAgents": 1,
+    "estimatedCostUsd": 192.334772,
+    "agents": [
+      {
+        "agentId": "e6b0072a25ef1183",
+        "processName": "codex.exe",
+        "status": "running",
+        "sessionId": "019db03d-b973-7c72-bc01-c6e5dac13c30",
+        "sessionTitle": "trader",
+        "workspaceLabel": "CodeXTrader",
+        "cpu": 7.180000000000001,
+        "memoryBytes": 202407936,
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-04-22T18:05:12.651Z",
+    "cpu": 4.699999999999999,
+    "memoryBytes": 1533472768,
+    "totalTokens": 450668234,
+    "todayTokens": 109480504,
+    "activeAgents": 0,
+    "estimatedCostUsd": 192.5226485,
+    "agents": []
+  },
+  {
+    "timestamp": "2026-04-22T18:10:16.067Z",
+    "cpu": 97.8,
+    "memoryBytes": 1547984896,
+    "totalTokens": 452729565,
+    "todayTokens": 111541835,
+    "activeAgents": 1,
+    "estimatedCostUsd": 193.579291,
+    "agents": [
+      {
+        "agentId": "e6b0072a25ef1183",
+        "processName": "codex.exe",
+        "status": "running",
+        "sessionId": "019db03d-b973-7c72-bc01-c6e5dac13c30",
+        "sessionTitle": "trader",
+        "workspaceLabel": "CodeXTrader",
+        "cpu": 10.3,
+        "memoryBytes": 181944320,
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-04-22T18:15:12.990Z",
+    "cpu": 10.28,
+    "memoryBytes": 1421287424,
+    "totalTokens": 453522560,
+    "todayTokens": 112334830,
+    "activeAgents": 0,
+    "estimatedCostUsd": 193.8456175,
+    "agents": []
+  },
+  {
+    "timestamp": "2026-04-22T18:20:14.670Z",
+    "cpu": 53.916666666666664,
+    "memoryBytes": 1504366592,
+    "totalTokens": 455359998,
+    "todayTokens": 114172268,
+    "activeAgents": 1,
+    "estimatedCostUsd": 194.463339,
+    "agents": [
+      {
+        "agentId": "e6b0072a25ef1183",
+        "processName": "codex.exe",
+        "status": "running",
+        "sessionId": "019db03d-b973-7c72-bc01-c6e5dac13c30",
+        "sessionTitle": "trader",
+        "workspaceLabel": "CodeXTrader",
+        "cpu": 1.8166666666666669,
+        "memoryBytes": 176074752,
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-04-22T18:25:12.698Z",
+    "cpu": 14.833333333333334,
+    "memoryBytes": 1420623872,
+    "totalTokens": 456740523,
+    "todayTokens": 115552793,
+    "activeAgents": 1,
+    "estimatedCostUsd": 195.0913885,
+    "agents": [
+      {
+        "agentId": "e6b0072a25ef1183",
+        "processName": "codex.exe",
+        "status": "idle",
+        "sessionId": "019db03d-b973-7c72-bc01-c6e5dac13c30",
+        "sessionTitle": "trader",
+        "workspaceLabel": "CodeXTrader",
+        "cpu": 0,
+        "memoryBytes": 164937728,
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-04-22T18:30:13.604Z",
+    "cpu": 52.38333333333334,
+    "memoryBytes": 1495482368,
+    "totalTokens": 457238182,
+    "todayTokens": 116050452,
+    "activeAgents": 1,
+    "estimatedCostUsd": 195.34499649999998,
+    "agents": [
+      {
+        "agentId": "e6b0072a25ef1183",
+        "processName": "codex.exe",
+        "status": "running",
+        "sessionId": "019db03d-b973-7c72-bc01-c6e5dac13c30",
+        "sessionTitle": "trader",
+        "workspaceLabel": "CodeXTrader",
+        "cpu": 0.26666666666666666,
+        "memoryBytes": 172670976,
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-04-22T18:35:13.587Z",
+    "cpu": 70.55,
+    "memoryBytes": 1539424256,
+    "totalTokens": 459462892,
+    "todayTokens": 118275162,
+    "activeAgents": 1,
+    "estimatedCostUsd": 196.1247255,
+    "agents": [
+      {
+        "agentId": "e6b0072a25ef1183",
+        "processName": "codex.exe",
+        "status": "running",
+        "sessionId": "019db03d-b973-7c72-bc01-c6e5dac13c30",
+        "sessionTitle": "trader",
+        "workspaceLabel": "CodeXTrader",
+        "cpu": 0.5166666666666666,
+        "memoryBytes": 177844224,
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-04-22T18:40:13.469Z",
+    "cpu": 13.533333333333333,
+    "memoryBytes": 1459924992,
+    "totalTokens": 460778585,
+    "todayTokens": 119590855,
+    "activeAgents": 0,
+    "estimatedCostUsd": 196.5764085,
+    "agents": []
+  },
+  {
+    "timestamp": "2026-04-22T18:45:13.738Z",
+    "cpu": 62.233333333333334,
+    "memoryBytes": 1513558016,
+    "totalTokens": 461388495,
+    "todayTokens": 120200765,
+    "activeAgents": 1,
+    "estimatedCostUsd": 196.9486335,
+    "agents": [
+      {
+        "agentId": "e6b0072a25ef1183",
+        "processName": "codex.exe",
+        "status": "running",
+        "sessionId": "019db03d-b973-7c72-bc01-c6e5dac13c30",
+        "sessionTitle": "trader",
+        "workspaceLabel": "CodeXTrader",
+        "cpu": 4.699999999999999,
+        "memoryBytes": 185745408,
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-04-22T18:50:13.193Z",
+    "cpu": 14.079999999999998,
+    "memoryBytes": 1508372480,
+    "totalTokens": 464173757,
+    "todayTokens": 122986027,
+    "activeAgents": 1,
+    "estimatedCostUsd": 197.8697085,
+    "agents": [
+      {
+        "agentId": "e6b0072a25ef1183",
+        "processName": "codex.exe",
+        "status": "running",
+        "sessionId": "019db03d-b973-7c72-bc01-c6e5dac13c30",
+        "sessionTitle": "trader",
+        "workspaceLabel": "CodeXTrader",
+        "cpu": 0.9400000000000001,
+        "memoryBytes": 165937152,
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-04-22T18:55:13.453Z",
+    "cpu": 93.25,
+    "memoryBytes": 1452580864,
+    "totalTokens": 464355246,
+    "todayTokens": 123167516,
+    "activeAgents": 1,
+    "estimatedCostUsd": 197.926074,
+    "agents": [
+      {
+        "agentId": "e6b0072a25ef1183",
+        "processName": "codex.exe",
+        "status": "running",
+        "sessionId": "019db03d-b973-7c72-bc01-c6e5dac13c30",
+        "sessionTitle": "trader",
+        "workspaceLabel": "CodeXTrader",
+        "cpu": 9.649999999999999,
+        "memoryBytes": 192618496,
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-04-22T19:00:14.078Z",
+    "cpu": 4.680000000000001,
+    "memoryBytes": 1445855232,
+    "totalTokens": 466910811,
+    "todayTokens": 125723081,
+    "activeAgents": 1,
+    "estimatedCostUsd": 198.803022,
+    "agents": [
+      {
+        "agentId": "e6b0072a25ef1183",
+        "processName": "codex.exe",
+        "status": "idle",
+        "sessionId": "019db03d-b973-7c72-bc01-c6e5dac13c30",
+        "sessionTitle": "trader",
+        "workspaceLabel": "CodeXTrader",
+        "cpu": 0,
+        "memoryBytes": 169234432,
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-04-22T19:05:13.519Z",
+    "cpu": 69.55000000000001,
+    "memoryBytes": 1469186048,
+    "totalTokens": 467099558,
+    "todayTokens": 125911828,
+    "activeAgents": 1,
+    "estimatedCostUsd": 198.857735,
+    "agents": [
+      {
+        "agentId": "e6b0072a25ef1183",
+        "processName": "codex.exe",
+        "status": "running",
+        "sessionId": "019db03d-b973-7c72-bc01-c6e5dac13c30",
+        "sessionTitle": "trader",
+        "workspaceLabel": "CodeXTrader",
+        "cpu": 21.366666666666667,
+        "memoryBytes": 177631232,
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-04-22T19:10:13.442Z",
+    "cpu": 60.95000000000001,
+    "memoryBytes": 1479069696,
+    "totalTokens": 470054472,
+    "todayTokens": 128866742,
+    "activeAgents": 1,
+    "estimatedCostUsd": 199.856393,
+    "agents": [
+      {
+        "agentId": "e6b0072a25ef1183",
+        "processName": "codex.exe",
+        "status": "running",
+        "sessionId": "019db03d-b973-7c72-bc01-c6e5dac13c30",
+        "sessionTitle": "trader",
+        "workspaceLabel": "CodeXTrader",
+        "cpu": 3.9,
+        "memoryBytes": 183373824,
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-04-22T19:15:14.265Z",
+    "cpu": 152.54000000000002,
+    "memoryBytes": 1603133440,
+    "totalTokens": 472651573,
+    "todayTokens": 131463843,
+    "activeAgents": 1,
+    "estimatedCostUsd": 200.782616,
+    "agents": [
+      {
+        "agentId": "e6b0072a25ef1183",
+        "processName": "codex.exe",
+        "status": "running",
+        "sessionId": "019db03d-b973-7c72-bc01-c6e5dac13c30",
+        "sessionTitle": "trader",
+        "workspaceLabel": "CodeXTrader",
+        "cpu": 14.379999999999999,
+        "memoryBytes": 180154368,
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-04-22T19:25:15.553Z",
+    "cpu": 86.46666666666667,
+    "memoryBytes": 1486331904,
+    "totalTokens": 474494997,
+    "todayTokens": 133307267,
+    "activeAgents": 1,
+    "estimatedCostUsd": 201.8821025,
+    "agents": [
+      {
+        "agentId": "e6b0072a25ef1183",
+        "processName": "codex.exe",
+        "status": "running",
+        "sessionId": "019db03d-b973-7c72-bc01-c6e5dac13c30",
+        "sessionTitle": "trader",
+        "workspaceLabel": "CodeXTrader",
+        "cpu": 17.200000000000003,
+        "memoryBytes": 179105792,
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-04-22T19:30:13.112Z",
+    "cpu": 13.44,
+    "memoryBytes": 1358745600,
+    "totalTokens": 475611062,
+    "todayTokens": 134423332,
+    "activeAgents": 0,
+    "estimatedCostUsd": 202.26844599999998,
+    "agents": []
+  },
+  {
+    "timestamp": "2026-04-22T19:35:13.189Z",
+    "cpu": 13.120000000000001,
+    "memoryBytes": 1352249344,
+    "totalTokens": 477104110,
+    "todayTokens": 135916380,
+    "activeAgents": 1,
+    "estimatedCostUsd": 202.8630995,
+    "agents": [
+      {
+        "agentId": "e6b0072a25ef1183",
+        "processName": "codex.exe",
+        "status": "running",
+        "sessionId": "019db03d-b973-7c72-bc01-c6e5dac13c30",
+        "sessionTitle": "trader",
+        "workspaceLabel": "CodeXTrader",
+        "cpu": 0,
+        "memoryBytes": 163262464,
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-04-22T19:40:16.821Z",
+    "cpu": 145.62,
+    "memoryBytes": 1443131392,
+    "totalTokens": 477259861,
+    "todayTokens": 136072131,
+    "activeAgents": 1,
+    "estimatedCostUsd": 202.9058845,
+    "agents": [
+      {
+        "agentId": "e6b0072a25ef1183",
+        "processName": "codex.exe",
+        "status": "running",
+        "sessionId": "019db03d-b973-7c72-bc01-c6e5dac13c30",
+        "sessionTitle": "trader",
+        "workspaceLabel": "CodeXTrader",
+        "cpu": 17.5,
+        "memoryBytes": 176758784,
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-04-22T19:45:13.700Z",
+    "cpu": 89.58333333333334,
+    "memoryBytes": 1576148992,
+    "totalTokens": 479779838,
+    "todayTokens": 138592108,
+    "activeAgents": 1,
+    "estimatedCostUsd": 203.8137515,
+    "agents": [
+      {
+        "agentId": "e6b0072a25ef1183",
+        "processName": "codex.exe",
+        "status": "running",
+        "sessionId": "019db03d-b973-7c72-bc01-c6e5dac13c30",
+        "sessionTitle": "trader",
+        "workspaceLabel": "CodeXTrader",
+        "cpu": 16.150000000000002,
+        "memoryBytes": 183308288,
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-04-22T19:50:12.859Z",
+    "cpu": 9.36,
+    "memoryBytes": 1487847424,
+    "totalTokens": 480193197,
+    "todayTokens": 139005467,
+    "activeAgents": 0,
+    "estimatedCostUsd": 203.9447305,
+    "agents": []
+  },
+  {
+    "timestamp": "2026-04-22T19:55:13.803Z",
+    "cpu": 109.68,
+    "memoryBytes": 1518354432,
+    "totalTokens": 481900167,
+    "todayTokens": 140712437,
+    "activeAgents": 1,
+    "estimatedCostUsd": 204.5693475,
+    "agents": [
+      {
+        "agentId": "e6b0072a25ef1183",
+        "processName": "codex.exe",
+        "status": "running",
+        "sessionId": "019db03d-b973-7c72-bc01-c6e5dac13c30",
+        "sessionTitle": "trader",
+        "workspaceLabel": "CodeXTrader",
+        "cpu": 4.0600000000000005,
+        "memoryBytes": 179539968,
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-04-22T20:00:13.195Z",
+    "cpu": 18.160000000000004,
+    "memoryBytes": 1363570688,
+    "totalTokens": 483559368,
+    "todayTokens": 142371638,
+    "activeAgents": 1,
+    "estimatedCostUsd": 205.289248,
+    "agents": [
+      {
+        "agentId": "e6b0072a25ef1183",
+        "processName": "codex.exe",
+        "status": "idle",
+        "sessionId": "019db03d-b973-7c72-bc01-c6e5dac13c30",
+        "sessionTitle": "trader",
+        "workspaceLabel": "CodeXTrader",
+        "cpu": 0.62,
+        "memoryBytes": 167096320,
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-04-22T20:05:14.011Z",
+    "cpu": 131.84,
+    "memoryBytes": 1526960128,
+    "totalTokens": 483749789,
+    "todayTokens": 142562059,
+    "activeAgents": 1,
+    "estimatedCostUsd": 205.4114245,
+    "agents": [
+      {
+        "agentId": "e6b0072a25ef1183",
+        "processName": "codex.exe",
+        "status": "running",
+        "sessionId": "019db03d-b973-7c72-bc01-c6e5dac13c30",
+        "sessionTitle": "trader",
+        "workspaceLabel": "CodeXTrader",
+        "cpu": 15.620000000000001,
+        "memoryBytes": 172326912,
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-04-22T20:10:13.532Z",
+    "cpu": 68.5,
+    "memoryBytes": 1403588608,
+    "totalTokens": 486295917,
+    "todayTokens": 145108187,
+    "activeAgents": 1,
+    "estimatedCostUsd": 206.27459149999999,
+    "agents": [
+      {
+        "agentId": "e6b0072a25ef1183",
+        "processName": "codex.exe",
+        "status": "idle",
+        "sessionId": "019db03d-b973-7c72-bc01-c6e5dac13c30",
+        "sessionTitle": "trader",
+        "workspaceLabel": "CodeXTrader",
+        "cpu": 0,
+        "memoryBytes": 172830720,
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-04-22T20:15:13.281Z",
+    "cpu": 14.66,
+    "memoryBytes": 1453899776,
+    "totalTokens": 487315399,
+    "todayTokens": 146127669,
+    "activeAgents": 1,
+    "estimatedCostUsd": 206.6574515,
+    "agents": [
+      {
+        "agentId": "e6b0072a25ef1183",
+        "processName": "codex.exe",
+        "status": "idle",
+        "sessionId": "019db03d-b973-7c72-bc01-c6e5dac13c30",
+        "sessionTitle": "trader",
+        "workspaceLabel": "CodeXTrader",
+        "cpu": 0,
+        "memoryBytes": 168378368,
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-04-22T20:20:14.406Z",
+    "cpu": 75.64000000000001,
+    "memoryBytes": 1607778304,
+    "totalTokens": 487779371,
+    "todayTokens": 146591641,
+    "activeAgents": 1,
+    "estimatedCostUsd": 206.9993475,
+    "agents": [
+      {
+        "agentId": "e6b0072a25ef1183",
+        "processName": "codex.exe",
+        "status": "running",
+        "sessionId": "019db03d-b973-7c72-bc01-c6e5dac13c30",
+        "sessionTitle": "trader",
+        "workspaceLabel": "CodeXTrader",
+        "cpu": 0.62,
+        "memoryBytes": 182026240,
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-04-22T20:25:13.389Z",
+    "cpu": 15.3,
+    "memoryBytes": 1436266496,
+    "totalTokens": 490127302,
+    "todayTokens": 148939572,
+    "activeAgents": 0,
+    "estimatedCostUsd": 207.7484665,
+    "agents": []
+  },
+  {
+    "timestamp": "2026-04-22T20:30:13.928Z",
+    "cpu": 95.32000000000001,
+    "memoryBytes": 1472356352,
+    "totalTokens": 490499989,
+    "todayTokens": 149312259,
+    "activeAgents": 1,
+    "estimatedCostUsd": 207.950641,
+    "agents": [
+      {
+        "agentId": "e6b0072a25ef1183",
+        "processName": "codex.exe",
+        "status": "running",
+        "sessionId": "019db03d-b973-7c72-bc01-c6e5dac13c30",
+        "sessionTitle": "trader",
+        "workspaceLabel": "CodeXTrader",
+        "cpu": 22.200000000000003,
+        "memoryBytes": 181346304,
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-04-22T20:35:13.742Z",
+    "cpu": 58.61666666666667,
+    "memoryBytes": 1427062784,
+    "totalTokens": 491693984,
+    "todayTokens": 150506254,
+    "activeAgents": 0,
+    "estimatedCostUsd": 208.398661,
+    "agents": []
+  },
+  {
+    "timestamp": "2026-04-22T20:40:13.357Z",
+    "cpu": 20.28,
+    "memoryBytes": 1440456704,
+    "totalTokens": 493170352,
+    "todayTokens": 151982622,
+    "activeAgents": 1,
+    "estimatedCostUsd": 208.8809905,
+    "agents": [
+      {
+        "agentId": "e6b0072a25ef1183",
+        "processName": "codex.exe",
+        "status": "idle",
+        "sessionId": "019db03d-b973-7c72-bc01-c6e5dac13c30",
+        "sessionTitle": "trader",
+        "workspaceLabel": "CodeXTrader",
+        "cpu": 0.9400000000000001,
+        "memoryBytes": 164589568,
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-04-22T20:45:14.425Z",
+    "cpu": 86.98333333333333,
+    "memoryBytes": 1579393024,
+    "totalTokens": 493673939,
+    "todayTokens": 152486209,
+    "activeAgents": 1,
+    "estimatedCostUsd": 209.252521,
+    "agents": [
+      {
+        "agentId": "e6b0072a25ef1183",
+        "processName": "codex.exe",
+        "status": "running",
+        "sessionId": "019db03d-b973-7c72-bc01-c6e5dac13c30",
+        "sessionTitle": "trader",
+        "workspaceLabel": "CodeXTrader",
+        "cpu": 4.433333333333334,
+        "memoryBytes": 173264896,
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-04-22T20:50:14.126Z",
+    "cpu": 122.47999999999998,
+    "memoryBytes": 1572769792,
+    "totalTokens": 495585351,
+    "todayTokens": 154397621,
+    "activeAgents": 1,
+    "estimatedCostUsd": 210.0233485,
+    "agents": [
+      {
+        "agentId": "e6b0072a25ef1183",
+        "processName": "codex.exe",
+        "status": "running",
+        "sessionId": "019db03d-b973-7c72-bc01-c6e5dac13c30",
+        "sessionTitle": "trader",
+        "workspaceLabel": "CodeXTrader",
+        "cpu": 8.74,
+        "memoryBytes": 181919744,
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-04-22T20:55:14.070Z",
+    "cpu": 82.49999999999999,
+    "memoryBytes": 1840181248,
+    "totalTokens": 497396850,
+    "todayTokens": 156209120,
+    "activeAgents": 1,
+    "estimatedCostUsd": 210.7014535,
+    "agents": [
+      {
+        "agentId": "e6b0072a25ef1183",
+        "processName": "codex.exe",
+        "status": "idle",
+        "sessionId": "019db03d-b973-7c72-bc01-c6e5dac13c30",
+        "sessionTitle": "trader",
+        "workspaceLabel": "CodeXTrader",
+        "cpu": 0.3,
+        "memoryBytes": 173223936,
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-04-22T21:00:13.147Z",
+    "cpu": 4.68,
+    "memoryBytes": 1434419200,
+    "totalTokens": 499257652,
+    "todayTokens": 158069922,
+    "activeAgents": 1,
+    "estimatedCostUsd": 211.28937000000002,
+    "agents": [
+      {
+        "agentId": "e6b0072a25ef1183",
+        "processName": "codex.exe",
+        "status": "idle",
+        "sessionId": "019db03d-b973-7c72-bc01-c6e5dac13c30",
+        "sessionTitle": "trader",
+        "workspaceLabel": "CodeXTrader",
+        "cpu": 0.32,
+        "memoryBytes": 168214528,
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-04-22T21:05:13.702Z",
+    "cpu": 56,
+    "memoryBytes": 1533419520,
+    "totalTokens": 499776506,
+    "todayTokens": 158588776,
+    "activeAgents": 1,
+    "estimatedCostUsd": 211.69741349999998,
+    "agents": [
+      {
+        "agentId": "e6b0072a25ef1183",
+        "processName": "codex.exe",
+        "status": "running",
+        "sessionId": "019db03d-b973-7c72-bc01-c6e5dac13c30",
+        "sessionTitle": "trader",
+        "workspaceLabel": "CodeXTrader",
+        "cpu": 0.26666666666666666,
+        "memoryBytes": 178249728,
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-04-22T21:10:14.106Z",
+    "cpu": 124.37999999999998,
+    "memoryBytes": 1557004288,
+    "totalTokens": 501703977,
+    "todayTokens": 160516247,
+    "activeAgents": 1,
+    "estimatedCostUsd": 212.4220315,
+    "agents": [
+      {
+        "agentId": "e6b0072a25ef1183",
+        "processName": "codex.exe",
+        "status": "running",
+        "sessionId": "019db03d-b973-7c72-bc01-c6e5dac13c30",
+        "sessionTitle": "trader",
+        "workspaceLabel": "CodeXTrader",
+        "cpu": 14.379999999999999,
+        "memoryBytes": 178216960,
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-04-22T21:15:13.078Z",
+    "cpu": 4.0600000000000005,
+    "memoryBytes": 1445584896,
+    "totalTokens": 503962752,
+    "todayTokens": 162775022,
+    "activeAgents": 0,
+    "estimatedCostUsd": 213.081507,
+    "agents": []
+  },
+  {
+    "timestamp": "2026-04-22T21:20:14.473Z",
+    "cpu": 90.10000000000001,
+    "memoryBytes": 1570643968,
+    "totalTokens": 505156250,
+    "todayTokens": 163968520,
+    "activeAgents": 1,
+    "estimatedCostUsd": 213.7547505,
+    "agents": [
+      {
+        "agentId": "e6b0072a25ef1183",
+        "processName": "codex.exe",
+        "status": "running",
+        "sessionId": "019db03d-b973-7c72-bc01-c6e5dac13c30",
+        "sessionTitle": "trader",
+        "workspaceLabel": "CodeXTrader",
+        "cpu": 6.766666666666667,
+        "memoryBytes": 178450432,
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-04-22T21:25:13.222Z",
+    "cpu": 9.680000000000001,
+    "memoryBytes": 1405677568,
+    "totalTokens": 506903261,
+    "todayTokens": 165715531,
+    "activeAgents": 1,
+    "estimatedCostUsd": 214.3571925,
+    "agents": [
+      {
+        "agentId": "e6b0072a25ef1183",
+        "processName": "codex.exe",
+        "status": "idle",
+        "sessionId": "019db03d-b973-7c72-bc01-c6e5dac13c30",
+        "sessionTitle": "trader",
+        "workspaceLabel": "CodeXTrader",
+        "cpu": 0.32,
+        "memoryBytes": 162537472,
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-04-22T21:30:13.937Z",
+    "cpu": 135.94,
+    "memoryBytes": 1535795200,
+    "totalTokens": 507512537,
+    "todayTokens": 166324807,
+    "activeAgents": 1,
+    "estimatedCostUsd": 214.636952,
+    "agents": [
+      {
+        "agentId": "e6b0072a25ef1183",
+        "processName": "codex.exe",
+        "status": "running",
+        "sessionId": "019db03d-b973-7c72-bc01-c6e5dac13c30",
+        "sessionTitle": "trader",
+        "workspaceLabel": "CodeXTrader",
+        "cpu": 13.440000000000001,
+        "memoryBytes": 177119232,
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-04-22T21:35:13.394Z",
+    "cpu": 15,
+    "memoryBytes": 1446440960,
+    "totalTokens": 508044217,
+    "todayTokens": 166856487,
+    "activeAgents": 0,
+    "estimatedCostUsd": 214.8195045,
+    "agents": []
+  },
+  {
+    "timestamp": "2026-04-22T21:40:14.223Z",
+    "cpu": 75.3,
+    "memoryBytes": 1514741760,
+    "totalTokens": 509781113,
+    "todayTokens": 168593383,
+    "activeAgents": 1,
+    "estimatedCostUsd": 215.4505245,
+    "agents": [
+      {
+        "agentId": "e6b0072a25ef1183",
+        "processName": "codex.exe",
+        "status": "running",
+        "sessionId": "019db03d-b973-7c72-bc01-c6e5dac13c30",
+        "sessionTitle": "trader",
+        "workspaceLabel": "CodeXTrader",
+        "cpu": 5.300000000000001,
+        "memoryBytes": 176488448,
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-04-22T21:45:13.483Z",
+    "cpu": 8.333333333333332,
+    "memoryBytes": 1455419392,
+    "totalTokens": 510030403,
+    "todayTokens": 168842673,
+    "activeAgents": 0,
+    "estimatedCostUsd": 215.5360205,
+    "agents": []
+  },
+  {
+    "timestamp": "2026-04-22T21:50:14.365Z",
+    "cpu": 96.24000000000001,
+    "memoryBytes": 1553080320,
+    "totalTokens": 511789244,
+    "todayTokens": 170601514,
+    "activeAgents": 1,
+    "estimatedCostUsd": 216.2152395,
+    "agents": [
+      {
+        "agentId": "e6b0072a25ef1183",
+        "processName": "codex.exe",
+        "status": "running",
+        "sessionId": "019db03d-b973-7c72-bc01-c6e5dac13c30",
+        "sessionTitle": "trader",
+        "workspaceLabel": "CodeXTrader",
+        "cpu": 18.42,
+        "memoryBytes": 185614336,
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-04-22T21:55:13.763Z",
+    "cpu": 3.1199999999999997,
+    "memoryBytes": 1371037696,
+    "totalTokens": 512089378,
+    "todayTokens": 170901648,
+    "activeAgents": 0,
+    "estimatedCostUsd": 216.3123825,
+    "agents": []
+  },
+  {
+    "timestamp": "2026-04-22T22:00:14.553Z",
+    "cpu": 74.2,
+    "memoryBytes": 1551749120,
+    "totalTokens": 515781275,
+    "todayTokens": 174593545,
+    "activeAgents": 1,
+    "estimatedCostUsd": 217.4999575,
+    "agents": [
+      {
+        "agentId": "e6b0072a25ef1183",
+        "processName": "codex.exe",
+        "status": "running",
+        "sessionId": "019db03d-b973-7c72-bc01-c6e5dac13c30",
+        "sessionTitle": "trader",
+        "workspaceLabel": "CodeXTrader",
+        "cpu": 7.033333333333333,
+        "memoryBytes": 196636672,
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-04-22T22:05:13.502Z",
+    "cpu": 8.833333333333332,
+    "memoryBytes": 1543278592,
+    "totalTokens": 519459832,
+    "todayTokens": 178272102,
+    "activeAgents": 1,
+    "estimatedCostUsd": 218.5824965,
+    "agents": [
+      {
+        "agentId": "e6b0072a25ef1183",
+        "processName": "codex.exe",
+        "status": "running",
+        "sessionId": "019db03d-b973-7c72-bc01-c6e5dac13c30",
+        "sessionTitle": "trader",
+        "workspaceLabel": "CodeXTrader",
+        "cpu": 0,
+        "memoryBytes": 173522944,
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-04-22T22:10:14.171Z",
+    "cpu": 279.06,
+    "memoryBytes": 1717080064,
+    "totalTokens": 519459832,
+    "todayTokens": 178272102,
+    "activeAgents": 1,
+    "estimatedCostUsd": 218.5824965,
+    "agents": [
+      {
+        "agentId": "e6b0072a25ef1183",
+        "processName": "codex.exe",
+        "status": "running",
+        "sessionId": "019db03d-b973-7c72-bc01-c6e5dac13c30",
+        "sessionTitle": "trader",
+        "workspaceLabel": "CodeXTrader",
+        "cpu": 5,
+        "memoryBytes": 172331008,
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-04-22T22:15:14.112Z",
+    "cpu": 105.62,
+    "memoryBytes": 1566511104,
+    "totalTokens": 522640522,
+    "todayTokens": 181452792,
+    "activeAgents": 1,
+    "estimatedCostUsd": 219.643046,
+    "agents": [
+      {
+        "agentId": "e6b0072a25ef1183",
+        "processName": "codex.exe",
+        "status": "running",
+        "sessionId": "019db03d-b973-7c72-bc01-c6e5dac13c30",
+        "sessionTitle": "trader",
+        "workspaceLabel": "CodeXTrader",
+        "cpu": 6.5600000000000005,
+        "memoryBytes": 182300672,
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-04-22T22:20:13.541Z",
+    "cpu": 7.5666666666666655,
+    "memoryBytes": 1448161280,
+    "totalTokens": 523269320,
+    "todayTokens": 182081590,
+    "activeAgents": 0,
+    "estimatedCostUsd": 219.8400335,
+    "agents": []
+  },
+  {
+    "timestamp": "2026-04-22T22:25:14.057Z",
+    "cpu": 105.3,
+    "memoryBytes": 1549844480,
+    "totalTokens": 524423761,
+    "todayTokens": 183236031,
+    "activeAgents": 1,
+    "estimatedCostUsd": 220.5942185,
+    "agents": [
+      {
+        "agentId": "e6b0072a25ef1183",
+        "processName": "codex.exe",
+        "status": "running",
+        "sessionId": "019db03d-b973-7c72-bc01-c6e5dac13c30",
+        "sessionTitle": "trader",
+        "workspaceLabel": "CodeXTrader",
+        "cpu": 9.700000000000001,
+        "memoryBytes": 180420608,
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-04-22T22:30:17.952Z",
+    "cpu": 158.85,
+    "memoryBytes": 1576710144,
+    "totalTokens": 526242400,
+    "todayTokens": 185054670,
+    "activeAgents": 1,
+    "estimatedCostUsd": 221.245219,
+    "agents": [
+      {
+        "agentId": "e6b0072a25ef1183",
+        "processName": "codex.exe",
+        "status": "running",
+        "sessionId": "019db03d-b973-7c72-bc01-c6e5dac13c30",
+        "sessionTitle": "trader",
+        "workspaceLabel": "CodeXTrader",
+        "cpu": 8.083333333333332,
+        "memoryBytes": 180953088,
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-04-22T22:40:14.261Z",
+    "cpu": 99.04,
+    "memoryBytes": 1515315200,
+    "totalTokens": 528717187,
+    "todayTokens": 187529457,
+    "activeAgents": 1,
+    "estimatedCostUsd": 222.257196,
+    "agents": [
+      {
+        "agentId": "e6b0072a25ef1183",
+        "processName": "codex.exe",
+        "status": "running",
+        "sessionId": "019db03d-b973-7c72-bc01-c6e5dac13c30",
+        "sessionTitle": "trader",
+        "workspaceLabel": "CodeXTrader",
+        "cpu": 3.42,
+        "memoryBytes": 182087680,
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-04-22T22:45:13.810Z",
+    "cpu": 90.6,
+    "memoryBytes": 1538744320,
+    "totalTokens": 531105023,
+    "todayTokens": 189917293,
+    "activeAgents": 1,
+    "estimatedCostUsd": 222.988327,
+    "agents": [
+      {
+        "agentId": "e6b0072a25ef1183",
+        "processName": "codex.exe",
+        "status": "running",
+        "sessionId": "019db03d-b973-7c72-bc01-c6e5dac13c30",
+        "sessionTitle": "trader",
+        "workspaceLabel": "CodeXTrader",
+        "cpu": 0,
+        "memoryBytes": 177795072,
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-04-22T22:50:13.522Z",
+    "cpu": 3.6333333333333333,
+    "memoryBytes": 1459822592,
+    "totalTokens": 532080141,
+    "todayTokens": 190892411,
+    "activeAgents": 0,
+    "estimatedCostUsd": 223.270357,
+    "agents": []
+  },
+  {
+    "timestamp": "2026-04-22T22:55:14.535Z",
+    "cpu": 77.1,
+    "memoryBytes": 1536335872,
+    "totalTokens": 533925926,
+    "todayTokens": 192738196,
+    "activeAgents": 1,
+    "estimatedCostUsd": 223.960415,
+    "agents": [
+      {
+        "agentId": "e6b0072a25ef1183",
+        "processName": "codex.exe",
+        "status": "running",
+        "sessionId": "019db03d-b973-7c72-bc01-c6e5dac13c30",
+        "sessionTitle": "trader",
+        "workspaceLabel": "CodeXTrader",
+        "cpu": 9.383333333333333,
+        "memoryBytes": 185450496,
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-04-22T23:00:14.736Z",
+    "cpu": 81.26666666666667,
+    "memoryBytes": 1579720704,
+    "totalTokens": 536848661,
+    "todayTokens": 195660931,
+    "activeAgents": 1,
+    "estimatedCostUsd": 225.259129,
+    "agents": [
+      {
+        "agentId": "e6b0072a25ef1183",
+        "processName": "codex.exe",
+        "status": "running",
+        "sessionId": "019db03d-b973-7c72-bc01-c6e5dac13c30",
+        "sessionTitle": "trader",
+        "workspaceLabel": "CodeXTrader",
+        "cpu": 2.8666666666666663,
+        "memoryBytes": 178184192,
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-04-22T23:05:13.789Z",
+    "cpu": 4.04,
+    "memoryBytes": 1484931072,
+    "totalTokens": 537318117,
+    "todayTokens": 196130387,
+    "activeAgents": 0,
+    "estimatedCostUsd": 225.468822,
+    "agents": []
+  },
+  {
+    "timestamp": "2026-04-22T23:10:13.781Z",
+    "cpu": 20.32,
+    "memoryBytes": 1419116544,
+    "totalTokens": 538501661,
+    "todayTokens": 197313931,
+    "activeAgents": 1,
+    "estimatedCostUsd": 226.00737800000002,
+    "agents": [
+      {
+        "agentId": "e6b0072a25ef1183",
+        "processName": "codex.exe",
+        "status": "idle",
+        "sessionId": "019db03d-b973-7c72-bc01-c6e5dac13c30",
+        "sessionTitle": "trader",
+        "workspaceLabel": "CodeXTrader",
+        "cpu": 0,
+        "memoryBytes": 169095168,
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-04-22T23:15:14.674Z",
+    "cpu": 78.63333333333334,
+    "memoryBytes": 1517879296,
+    "totalTokens": 539382918,
+    "todayTokens": 198195188,
+    "activeAgents": 1,
+    "estimatedCostUsd": 226.373694,
+    "agents": [
+      {
+        "agentId": "e6b0072a25ef1183",
+        "processName": "codex.exe",
+        "status": "running",
+        "sessionId": "019db03d-b973-7c72-bc01-c6e5dac13c30",
+        "sessionTitle": "trader",
+        "workspaceLabel": "CodeXTrader",
+        "cpu": 12.233333333333334,
+        "memoryBytes": 175456256,
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-04-22T23:20:13.686Z",
+    "cpu": 8.583333333333332,
+    "memoryBytes": 1404010496,
+    "totalTokens": 540715011,
+    "todayTokens": 199527281,
+    "activeAgents": 0,
+    "estimatedCostUsd": 226.779045,
+    "agents": []
+  },
+  {
+    "timestamp": "2026-04-22T23:25:13.781Z",
+    "cpu": 15,
+    "memoryBytes": 1482391552,
+    "totalTokens": 542713639,
+    "todayTokens": 201525909,
+    "activeAgents": 1,
+    "estimatedCostUsd": 227.4855015,
+    "agents": [
+      {
+        "agentId": "e6b0072a25ef1183",
+        "processName": "codex.exe",
+        "status": "running",
+        "sessionId": "019db03d-b973-7c72-bc01-c6e5dac13c30",
+        "sessionTitle": "trader",
+        "workspaceLabel": "CodeXTrader",
+        "cpu": 0,
+        "memoryBytes": 169160704,
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-04-22T23:30:14.334Z",
+    "cpu": 93.42,
+    "memoryBytes": 1510735872,
+    "totalTokens": 542902864,
+    "todayTokens": 201715134,
+    "activeAgents": 1,
+    "estimatedCostUsd": 227.5363035,
+    "agents": [
+      {
+        "agentId": "e6b0072a25ef1183",
+        "processName": "codex.exe",
+        "status": "running",
+        "sessionId": "019db03d-b973-7c72-bc01-c6e5dac13c30",
+        "sessionTitle": "trader",
+        "workspaceLabel": "CodeXTrader",
+        "cpu": 14.06,
+        "memoryBytes": 173502464,
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-04-22T23:35:13.652Z",
+    "cpu": 9.116666666666667,
+    "memoryBytes": 1434677248,
+    "totalTokens": 545325899,
+    "todayTokens": 204138169,
+    "activeAgents": 0,
+    "estimatedCostUsd": 228.32502899999997,
+    "agents": []
+  },
+  {
+    "timestamp": "2026-04-22T23:40:15.765Z",
+    "cpu": 10.959999999999999,
+    "memoryBytes": 1665130496,
+    "totalTokens": 547018960,
+    "todayTokens": 205831230,
+    "activeAgents": 1,
+    "estimatedCostUsd": 229.2917755,
+    "agents": [
+      {
+        "agentId": "e6b0072a25ef1183",
+        "processName": "codex.exe",
+        "status": "running",
+        "sessionId": "019db03d-b973-7c72-bc01-c6e5dac13c30",
+        "sessionTitle": "trader",
+        "workspaceLabel": "CodeXTrader",
+        "cpu": 0,
+        "memoryBytes": 170295296,
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-04-22T23:45:13.743Z",
+    "cpu": 3.633333333333333,
+    "memoryBytes": 1409286144,
+    "totalTokens": 547018960,
+    "todayTokens": 205831230,
+    "activeAgents": 0,
+    "estimatedCostUsd": 229.2917755,
+    "agents": []
+  },
+  {
+    "timestamp": "2026-04-22T23:50:13.947Z",
+    "cpu": 12.8,
+    "memoryBytes": 1433415680,
+    "totalTokens": 549875375,
+    "todayTokens": 208687645,
+    "activeAgents": 1,
+    "estimatedCostUsd": 230.153954,
+    "agents": [
+      {
+        "agentId": "e6b0072a25ef1183",
+        "processName": "codex.exe",
+        "status": "idle",
+        "sessionId": "019db03d-b973-7c72-bc01-c6e5dac13c30",
+        "sessionTitle": "trader",
+        "workspaceLabel": "CodeXTrader",
+        "cpu": 0.3,
+        "memoryBytes": 167501824,
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-04-22T23:55:14.433Z",
+    "cpu": 80.63999999999999,
+    "memoryBytes": 1560444928,
+    "totalTokens": 550546982,
+    "todayTokens": 209359252,
+    "activeAgents": 1,
+    "estimatedCostUsd": 230.37255449999998,
+    "agents": [
+      {
+        "agentId": "e6b0072a25ef1183",
+        "processName": "codex.exe",
+        "status": "running",
+        "sessionId": "019db03d-b973-7c72-bc01-c6e5dac13c30",
+        "sessionTitle": "trader",
+        "workspaceLabel": "CodeXTrader",
+        "cpu": 0,
+        "memoryBytes": 186044416,
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-04-23T00:00:15.078Z",
+    "cpu": 4.0600000000000005,
+    "memoryBytes": 1709633536,
+    "totalTokens": 552346415,
+    "todayTokens": 211158685,
+    "activeAgents": 1,
+    "estimatedCostUsd": 231.2344215,
+    "agents": [
+      {
+        "agentId": "e6b0072a25ef1183",
+        "processName": "codex.exe",
+        "status": "running",
+        "sessionId": "019db03d-b973-7c72-bc01-c6e5dac13c30",
+        "sessionTitle": "trader",
+        "workspaceLabel": "CodeXTrader",
+        "cpu": 0.32,
+        "memoryBytes": 162377728,
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-04-23T00:05:13.863Z",
+    "cpu": 21.240000000000002,
+    "memoryBytes": 1434824704,
+    "totalTokens": 552346415,
+    "todayTokens": 211158685,
+    "activeAgents": 0,
+    "estimatedCostUsd": 231.2344215,
+    "agents": []
+  },
+  {
+    "timestamp": "2026-04-23T00:10:16.361Z",
+    "cpu": 25.340000000000003,
+    "memoryBytes": 1527988224,
+    "totalTokens": 554145282,
+    "todayTokens": 212957552,
+    "activeAgents": 1,
+    "estimatedCostUsd": 232.0248365,
+    "agents": [
+      {
+        "agentId": "e6b0072a25ef1183",
+        "processName": "codex.exe",
+        "status": "running",
+        "sessionId": "019db03d-b973-7c72-bc01-c6e5dac13c30",
+        "sessionTitle": "trader",
+        "workspaceLabel": "CodeXTrader",
+        "cpu": 0,
+        "memoryBytes": 168108032,
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-04-23T00:15:12.902Z",
+    "cpu": 11.56,
+    "memoryBytes": 1417981952,
+    "totalTokens": 554145282,
+    "todayTokens": 212957552,
+    "activeAgents": 0,
+    "estimatedCostUsd": 232.0248365,
+    "agents": []
+  },
+  {
+    "timestamp": "2026-04-23T00:20:12.994Z",
+    "cpu": 12.800000000000002,
+    "memoryBytes": 1452306432,
+    "totalTokens": 555416433,
+    "todayTokens": 214228703,
+    "activeAgents": 0,
+    "estimatedCostUsd": 232.528893,
+    "agents": []
+  },
+  {
+    "timestamp": "2026-04-23T00:25:13.552Z",
+    "cpu": 60.16666666666667,
+    "memoryBytes": 1485508608,
+    "totalTokens": 555862133,
+    "todayTokens": 214674403,
+    "activeAgents": 1,
+    "estimatedCostUsd": 232.75800750000002,
+    "agents": [
+      {
+        "agentId": "e6b0072a25ef1183",
+        "processName": "codex.exe",
+        "status": "running",
+        "sessionId": "019db03d-b973-7c72-bc01-c6e5dac13c30",
+        "sessionTitle": "trader",
+        "workspaceLabel": "CodeXTrader",
+        "cpu": 5.2,
+        "memoryBytes": 176455680,
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-04-23T00:30:12.919Z",
+    "cpu": 16.86,
+    "memoryBytes": 1432207360,
+    "totalTokens": 557900129,
+    "todayTokens": 216712399,
+    "activeAgents": 0,
+    "estimatedCostUsd": 233.4507865,
+    "agents": []
+  },
+  {
+    "timestamp": "2026-04-23T00:35:13.992Z",
+    "cpu": 111.85999999999999,
+    "memoryBytes": 1567584256,
+    "totalTokens": 559312184,
+    "todayTokens": 218124454,
+    "activeAgents": 1,
+    "estimatedCostUsd": 234.01907649999998,
+    "agents": [
+      {
+        "agentId": "e6b0072a25ef1183",
+        "processName": "codex.exe",
+        "status": "running",
+        "sessionId": "019db03d-b973-7c72-bc01-c6e5dac13c30",
+        "sessionTitle": "trader",
+        "workspaceLabel": "CodeXTrader",
+        "cpu": 4.68,
+        "memoryBytes": 185810944,
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-04-23T00:40:12.727Z",
+    "cpu": 6.266666666666667,
+    "memoryBytes": 1383690240,
+    "totalTokens": 559941905,
+    "todayTokens": 218754175,
+    "activeAgents": 0,
+    "estimatedCostUsd": 234.2256675,
+    "agents": []
+  },
+  {
+    "timestamp": "2026-04-23T00:45:13.342Z",
+    "cpu": 64.1,
+    "memoryBytes": 1528700928,
+    "totalTokens": 560615472,
+    "todayTokens": 219427742,
+    "activeAgents": 1,
+    "estimatedCostUsd": 234.720716,
+    "agents": [
+      {
+        "agentId": "e6b0072a25ef1183",
+        "processName": "codex.exe",
+        "status": "running",
+        "sessionId": "019db03d-b973-7c72-bc01-c6e5dac13c30",
+        "sessionTitle": "trader",
+        "workspaceLabel": "CodeXTrader",
+        "cpu": 0,
+        "memoryBytes": 170618880,
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-04-23T00:50:19.259Z",
+    "cpu": 149.7,
+    "memoryBytes": 1601839104,
+    "totalTokens": 562179678,
+    "todayTokens": 220991948,
+    "activeAgents": 1,
+    "estimatedCostUsd": 235.383794,
+    "agents": [
+      {
+        "agentId": "e6b0072a25ef1183",
+        "processName": "codex.exe",
+        "status": "running",
+        "sessionId": "019db03d-b973-7c72-bc01-c6e5dac13c30",
+        "sessionTitle": "trader",
+        "workspaceLabel": "CodeXTrader",
+        "cpu": 15.920000000000002,
+        "memoryBytes": 176267264,
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-04-23T00:55:12.915Z",
+    "cpu": 9.379999999999999,
+    "memoryBytes": 1428119552,
+    "totalTokens": 563622178,
+    "todayTokens": 222434448,
+    "activeAgents": 0,
+    "estimatedCostUsd": 235.89586200000002,
+    "agents": []
+  },
+  {
+    "timestamp": "2026-04-23T01:00:13.749Z",
+    "cpu": 63.56666666666667,
+    "memoryBytes": 1548210176,
+    "totalTokens": 564975763,
+    "todayTokens": 223788033,
+    "activeAgents": 1,
+    "estimatedCostUsd": 236.7894025,
+    "agents": [
+      {
+        "agentId": "e6b0072a25ef1183",
+        "processName": "codex.exe",
+        "status": "running",
+        "sessionId": "019db03d-b973-7c72-bc01-c6e5dac13c30",
+        "sessionTitle": "trader",
+        "workspaceLabel": "CodeXTrader",
+        "cpu": 0.5166666666666666,
+        "memoryBytes": 179793920,
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-04-23T01:05:14.083Z",
+    "cpu": 57.18,
+    "memoryBytes": 1660563456,
+    "totalTokens": 567507109,
+    "todayTokens": 226319379,
+    "activeAgents": 1,
+    "estimatedCostUsd": 237.62037099999998,
+    "agents": [
+      {
+        "agentId": "e6b0072a25ef1183",
+        "processName": "codex.exe",
+        "status": "running",
+        "sessionId": "019db03d-b973-7c72-bc01-c6e5dac13c30",
+        "sessionTitle": "trader",
+        "workspaceLabel": "CodeXTrader",
+        "cpu": 0.3,
+        "memoryBytes": 184172544,
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-04-23T01:10:12.839Z",
+    "cpu": 15.920000000000002,
+    "memoryBytes": 1415016448,
+    "totalTokens": 568242922,
+    "todayTokens": 227055192,
+    "activeAgents": 0,
+    "estimatedCostUsd": 237.870442,
+    "agents": []
+  },
+  {
+    "timestamp": "2026-04-23T01:15:13.886Z",
+    "cpu": 63.72,
+    "memoryBytes": 1548734464,
+    "totalTokens": 570361861,
+    "todayTokens": 229174131,
+    "activeAgents": 1,
+    "estimatedCostUsd": 238.7044015,
+    "agents": [
+      {
+        "agentId": "e6b0072a25ef1183",
+        "processName": "codex.exe",
+        "status": "running",
+        "sessionId": "019db03d-b973-7c72-bc01-c6e5dac13c30",
+        "sessionTitle": "trader",
+        "workspaceLabel": "CodeXTrader",
+        "cpu": 0,
+        "memoryBytes": 182730752,
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-04-23T01:20:12.754Z",
+    "cpu": 4.166666666666667,
+    "memoryBytes": 1461583872,
+    "totalTokens": 571599207,
+    "todayTokens": 230411477,
+    "activeAgents": 0,
+    "estimatedCostUsd": 239.07000349999998,
+    "agents": []
+  },
+  {
+    "timestamp": "2026-04-23T01:25:14.340Z",
+    "cpu": 137.78,
+    "memoryBytes": 1583251456,
+    "totalTokens": 572855324,
+    "todayTokens": 231667594,
+    "activeAgents": 1,
+    "estimatedCostUsd": 239.52884799999998,
+    "agents": [
+      {
+        "agentId": "e6b0072a25ef1183",
+        "processName": "codex.exe",
+        "status": "running",
+        "sessionId": "019db03d-b973-7c72-bc01-c6e5dac13c30",
+        "sessionTitle": "trader",
+        "workspaceLabel": "CodeXTrader",
+        "cpu": 10.600000000000001,
+        "memoryBytes": 180719616,
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-04-23T01:30:13.779Z",
+    "cpu": 53.650000000000006,
+    "memoryBytes": 1591283712,
+    "totalTokens": 573999249,
+    "todayTokens": 232811519,
+    "activeAgents": 1,
+    "estimatedCostUsd": 240.2324295,
+    "agents": [
+      {
+        "agentId": "e6b0072a25ef1183",
+        "processName": "codex.exe",
+        "status": "running",
+        "sessionId": "019db03d-b973-7c72-bc01-c6e5dac13c30",
+        "sessionTitle": "trader",
+        "workspaceLabel": "CodeXTrader",
+        "cpu": 5.716666666666667,
+        "memoryBytes": 180858880,
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-04-23T01:35:12.781Z",
+    "cpu": 8.100000000000001,
+    "memoryBytes": 1532493824,
+    "totalTokens": 575652561,
+    "todayTokens": 234464831,
+    "activeAgents": 1,
+    "estimatedCostUsd": 240.8251865,
+    "agents": [
+      {
+        "agentId": "e6b0072a25ef1183",
+        "processName": "codex.exe",
+        "status": "idle",
+        "sessionId": "019db03d-b973-7c72-bc01-c6e5dac13c30",
+        "sessionTitle": "trader",
+        "workspaceLabel": "CodeXTrader",
+        "cpu": 0.3,
+        "memoryBytes": 169578496,
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-04-23T01:40:13.609Z",
+    "cpu": 63.81666666666667,
+    "memoryBytes": 1512112128,
+    "totalTokens": 576348303,
+    "todayTokens": 235160573,
+    "activeAgents": 1,
+    "estimatedCostUsd": 241.196987,
+    "agents": [
+      {
+        "agentId": "e6b0072a25ef1183",
+        "processName": "codex.exe",
+        "status": "running",
+        "sessionId": "019db03d-b973-7c72-bc01-c6e5dac13c30",
+        "sessionTitle": "trader",
+        "workspaceLabel": "CodeXTrader",
+        "cpu": 0,
+        "memoryBytes": 177868800,
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-04-23T01:45:13.082Z",
+    "cpu": 3.1399999999999997,
+    "memoryBytes": 1576808448,
+    "totalTokens": 578795861,
+    "todayTokens": 237608131,
+    "activeAgents": 1,
+    "estimatedCostUsd": 241.987898,
+    "agents": [
+      {
+        "agentId": "e6b0072a25ef1183",
+        "processName": "codex.exe",
+        "status": "running",
+        "sessionId": "019db03d-b973-7c72-bc01-c6e5dac13c30",
+        "sessionTitle": "trader",
+        "workspaceLabel": "CodeXTrader",
+        "cpu": 0.32,
+        "memoryBytes": 168017920,
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-04-23T01:50:13.492Z",
+    "cpu": 103.91666666666666,
+    "memoryBytes": 1552285696,
+    "totalTokens": 578959413,
+    "todayTokens": 237771683,
+    "activeAgents": 1,
+    "estimatedCostUsd": 242.034921,
+    "agents": [
+      {
+        "agentId": "e6b0072a25ef1183",
+        "processName": "codex.exe",
+        "status": "running",
+        "sessionId": "019db03d-b973-7c72-bc01-c6e5dac13c30",
+        "sessionTitle": "trader",
+        "workspaceLabel": "CodeXTrader",
+        "cpu": 7.3,
+        "memoryBytes": 175665152,
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-04-23T01:55:13.836Z",
+    "cpu": 70.62,
+    "memoryBytes": 1585680384,
+    "totalTokens": 582053287,
+    "todayTokens": 240865557,
+    "activeAgents": 1,
+    "estimatedCostUsd": 243.095194,
+    "agents": [
+      {
+        "agentId": "e6b0072a25ef1183",
+        "processName": "codex.exe",
+        "status": "running",
+        "sessionId": "019db03d-b973-7c72-bc01-c6e5dac13c30",
+        "sessionTitle": "trader",
+        "workspaceLabel": "CodeXTrader",
+        "cpu": 0,
+        "memoryBytes": 173846528,
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-04-23T02:00:13.425Z",
+    "cpu": 4.7,
+    "memoryBytes": 1481867264,
+    "totalTokens": 583161200,
+    "todayTokens": 241973470,
+    "activeAgents": 0,
+    "estimatedCostUsd": 243.4185185,
+    "agents": []
+  },
+  {
+    "timestamp": "2026-04-23T02:05:13.367Z",
+    "cpu": 87.22,
+    "memoryBytes": 1561116672,
+    "totalTokens": 585269943,
+    "todayTokens": 244082213,
+    "activeAgents": 1,
+    "estimatedCostUsd": 244.130274,
+    "agents": [
+      {
+        "agentId": "e6b0072a25ef1183",
+        "processName": "codex.exe",
+        "status": "running",
+        "sessionId": "019db03d-b973-7c72-bc01-c6e5dac13c30",
+        "sessionTitle": "trader",
+        "workspaceLabel": "CodeXTrader",
+        "cpu": 5.34,
+        "memoryBytes": 184254464,
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-04-23T02:10:13.129Z",
+    "cpu": 13.459999999999999,
+    "memoryBytes": 1453932544,
+    "totalTokens": 587082868,
+    "todayTokens": 245895138,
+    "activeAgents": 0,
+    "estimatedCostUsd": 244.68816400000003,
+    "agents": []
+  },
+  {
+    "timestamp": "2026-04-23T02:15:14.227Z",
+    "cpu": 77.22,
+    "memoryBytes": 1546960896,
+    "totalTokens": 588772549,
+    "todayTokens": 247584819,
+    "activeAgents": 1,
+    "estimatedCostUsd": 245.25667850000002,
+    "agents": [
+      {
+        "agentId": "e6b0072a25ef1183",
+        "processName": "codex.exe",
+        "status": "running",
+        "sessionId": "019db03d-b973-7c72-bc01-c6e5dac13c30",
+        "sessionTitle": "trader",
+        "workspaceLabel": "CodeXTrader",
+        "cpu": 7.5,
+        "memoryBytes": 178184192,
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-04-23T02:20:13.055Z",
+    "cpu": 16.880000000000003,
+    "memoryBytes": 1467150336,
+    "totalTokens": 590402839,
+    "todayTokens": 249215109,
+    "activeAgents": 1,
+    "estimatedCostUsd": 245.9946825,
+    "agents": [
+      {
+        "agentId": "e6b0072a25ef1183",
+        "processName": "codex.exe",
+        "status": "running",
+        "sessionId": "019db03d-b973-7c72-bc01-c6e5dac13c30",
+        "sessionTitle": "trader",
+        "workspaceLabel": "CodeXTrader",
+        "cpu": 0.32,
+        "memoryBytes": 154136576,
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-04-23T02:25:18.889Z",
+    "cpu": 134.02,
+    "memoryBytes": 1663504384,
+    "totalTokens": 590507666,
+    "todayTokens": 249319936,
+    "activeAgents": 1,
+    "estimatedCostUsd": 246.0625405,
+    "agents": [
+      {
+        "agentId": "e6b0072a25ef1183",
+        "processName": "codex.exe",
+        "status": "running",
+        "sessionId": "019db03d-b973-7c72-bc01-c6e5dac13c30",
+        "sessionTitle": "trader",
+        "workspaceLabel": "CodeXTrader",
+        "cpu": 9.379999999999999,
+        "memoryBytes": 163737600,
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-04-23T02:30:13.664Z",
+    "cpu": 104.74999999999999,
+    "memoryBytes": 1574965248,
+    "totalTokens": 592921210,
+    "todayTokens": 251733480,
+    "activeAgents": 1,
+    "estimatedCostUsd": 246.95074400000001,
+    "agents": [
+      {
+        "agentId": "e6b0072a25ef1183",
+        "processName": "codex.exe",
+        "status": "running",
+        "sessionId": "019db03d-b973-7c72-bc01-c6e5dac13c30",
+        "sessionTitle": "trader",
+        "workspaceLabel": "CodeXTrader",
+        "cpu": 17.200000000000003,
+        "memoryBytes": 175149056,
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-04-23T02:35:12.944Z",
+    "cpu": 16.540000000000003,
+    "memoryBytes": 1435439104,
+    "totalTokens": 593194321,
+    "todayTokens": 252006591,
+    "activeAgents": 0,
+    "estimatedCostUsd": 247.03306750000002,
+    "agents": []
+  },
+  {
+    "timestamp": "2026-04-23T02:40:14.390Z",
+    "cpu": 76.58,
+    "memoryBytes": 1576632320,
+    "totalTokens": 595673358,
+    "todayTokens": 254485628,
+    "activeAgents": 1,
+    "estimatedCostUsd": 247.896543,
+    "agents": [
+      {
+        "agentId": "e6b0072a25ef1183",
+        "processName": "codex.exe",
+        "status": "running",
+        "sessionId": "019db03d-b973-7c72-bc01-c6e5dac13c30",
+        "sessionTitle": "trader",
+        "workspaceLabel": "CodeXTrader",
+        "cpu": 27.52,
+        "memoryBytes": 182059008,
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-04-23T02:45:13.872Z",
+    "cpu": 11.58,
+    "memoryBytes": 1488687104,
+    "totalTokens": 596151327,
+    "todayTokens": 254963597,
+    "activeAgents": 0,
+    "estimatedCostUsd": 248.0542755,
+    "agents": []
+  },
+  {
+    "timestamp": "2026-04-23T02:50:14.451Z",
+    "cpu": 115.10000000000001,
+    "memoryBytes": 1583419392,
+    "totalTokens": 598518177,
+    "todayTokens": 257330447,
+    "activeAgents": 1,
+    "estimatedCostUsd": 248.868476,
+    "agents": [
+      {
+        "agentId": "e6b0072a25ef1183",
+        "processName": "codex.exe",
+        "status": "running",
+        "sessionId": "019db03d-b973-7c72-bc01-c6e5dac13c30",
+        "sessionTitle": "trader",
+        "workspaceLabel": "CodeXTrader",
+        "cpu": 11.450000000000001,
+        "memoryBytes": 179838976,
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-04-23T02:55:13.350Z",
+    "cpu": 4.36,
+    "memoryBytes": 1435906048,
+    "totalTokens": 599969583,
+    "todayTokens": 258781853,
+    "activeAgents": 0,
+    "estimatedCostUsd": 249.3186965,
+    "agents": []
+  },
+  {
+    "timestamp": "2026-04-23T03:00:14.433Z",
+    "cpu": 74.46666666666667,
+    "memoryBytes": 1545121792,
+    "totalTokens": 601686456,
+    "todayTokens": 260498726,
+    "activeAgents": 1,
+    "estimatedCostUsd": 249.904192,
+    "agents": [
+      {
+        "agentId": "e6b0072a25ef1183",
+        "processName": "codex.exe",
+        "status": "running",
+        "sessionId": "019db03d-b973-7c72-bc01-c6e5dac13c30",
+        "sessionTitle": "trader",
+        "workspaceLabel": "CodeXTrader",
+        "cpu": 7.033333333333333,
+        "memoryBytes": 175239168,
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-04-23T03:05:14.808Z",
+    "cpu": 70.32,
+    "memoryBytes": 1604562944,
+    "totalTokens": 604737039,
+    "todayTokens": 263549309,
+    "activeAgents": 1,
+    "estimatedCostUsd": 250.8356255,
+    "agents": [
+      {
+        "agentId": "e6b0072a25ef1183",
+        "processName": "codex.exe",
+        "status": "running",
+        "sessionId": "019db03d-b973-7c72-bc01-c6e5dac13c30",
+        "sessionTitle": "trader",
+        "workspaceLabel": "CodeXTrader",
+        "cpu": 0.32,
+        "memoryBytes": 178524160,
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-04-23T03:10:13.146Z",
+    "cpu": 8.760000000000002,
+    "memoryBytes": 1387016192,
+    "totalTokens": 605399744,
+    "todayTokens": 264212014,
+    "activeAgents": 0,
+    "estimatedCostUsd": 251.04051750000002,
+    "agents": []
+  },
+  {
+    "timestamp": "2026-04-23T03:15:14.260Z",
+    "cpu": 181.56,
+    "memoryBytes": 1639493632,
+    "totalTokens": 607137939,
+    "todayTokens": 265950209,
+    "activeAgents": 1,
+    "estimatedCostUsd": 251.8826515,
+    "agents": [
+      {
+        "agentId": "e6b0072a25ef1183",
+        "processName": "codex.exe",
+        "status": "running",
+        "sessionId": "019db03d-b973-7c72-bc01-c6e5dac13c30",
+        "sessionTitle": "trader",
+        "workspaceLabel": "CodeXTrader",
+        "cpu": 17.48,
+        "memoryBytes": 176795648,
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-04-23T03:20:14.239Z",
+    "cpu": 101.26,
+    "memoryBytes": 1623613440,
+    "totalTokens": 609664171,
+    "todayTokens": 268476441,
+    "activeAgents": 1,
+    "estimatedCostUsd": 252.7356345,
+    "agents": [
+      {
+        "agentId": "e6b0072a25ef1183",
+        "processName": "codex.exe",
+        "status": "running",
+        "sessionId": "019db03d-b973-7c72-bc01-c6e5dac13c30",
+        "sessionTitle": "trader",
+        "workspaceLabel": "CodeXTrader",
+        "cpu": 13.440000000000001,
+        "memoryBytes": 179306496,
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-04-23T03:25:13.149Z",
+    "cpu": 15.94,
+    "memoryBytes": 1401462784,
+    "totalTokens": 610720587,
+    "todayTokens": 269532857,
+    "activeAgents": 0,
+    "estimatedCostUsd": 253.08569749999998,
+    "agents": []
+  },
+  {
+    "timestamp": "2026-04-23T03:30:14.198Z",
+    "cpu": 92.54,
+    "memoryBytes": 1559330816,
+    "totalTokens": 612796230,
+    "todayTokens": 271608500,
+    "activeAgents": 1,
+    "estimatedCostUsd": 254.1381315,
+    "agents": [
+      {
+        "agentId": "e6b0072a25ef1183",
+        "processName": "codex.exe",
+        "status": "running",
+        "sessionId": "019db03d-b973-7c72-bc01-c6e5dac13c30",
+        "sessionTitle": "trader",
+        "workspaceLabel": "CodeXTrader",
+        "cpu": 5.639999999999999,
+        "memoryBytes": 179122176,
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-04-23T03:35:14.059Z",
+    "cpu": 52.8,
+    "memoryBytes": 1625178112,
+    "totalTokens": 613808798,
+    "todayTokens": 272621068,
+    "activeAgents": 1,
+    "estimatedCostUsd": 254.4637985,
+    "agents": [
+      {
+        "agentId": "e6b0072a25ef1183",
+        "processName": "codex.exe",
+        "status": "running",
+        "sessionId": "019db03d-b973-7c72-bc01-c6e5dac13c30",
+        "sessionTitle": "trader",
+        "workspaceLabel": "CodeXTrader",
+        "cpu": 0.3,
+        "memoryBytes": 176209920,
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-04-23T03:40:13.283Z",
+    "cpu": 12.82,
+    "memoryBytes": 1475358720,
+    "totalTokens": 616030465,
+    "todayTokens": 274842735,
+    "activeAgents": 0,
+    "estimatedCostUsd": 255.2089885,
+    "agents": []
+  },
+  {
+    "timestamp": "2026-04-23T03:45:14.645Z",
+    "cpu": 78.4,
+    "memoryBytes": 1641467904,
+    "totalTokens": 616626617,
+    "todayTokens": 275438887,
+    "activeAgents": 1,
+    "estimatedCostUsd": 255.64669099999998,
+    "agents": [
+      {
+        "agentId": "e6b0072a25ef1183",
+        "processName": "codex.exe",
+        "status": "running",
+        "sessionId": "019db03d-b973-7c72-bc01-c6e5dac13c30",
+        "sessionTitle": "trader",
+        "workspaceLabel": "CodeXTrader",
+        "cpu": 2.6333333333333333,
+        "memoryBytes": 175665152,
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-04-23T03:50:13.919Z",
+    "cpu": 98.41999999999999,
+    "memoryBytes": 1617797120,
+    "totalTokens": 618079265,
+    "todayTokens": 276891535,
+    "activeAgents": 1,
+    "estimatedCostUsd": 256.152272,
+    "agents": [
+      {
+        "agentId": "e6b0072a25ef1183",
+        "processName": "codex.exe",
+        "status": "running",
+        "sessionId": "019db03d-b973-7c72-bc01-c6e5dac13c30",
+        "sessionTitle": "trader",
+        "workspaceLabel": "CodeXTrader",
+        "cpu": 9.06,
+        "memoryBytes": 172888064,
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-04-23T03:55:13.408Z",
+    "cpu": 16.599999999999998,
+    "memoryBytes": 1546555392,
+    "totalTokens": 619882813,
+    "todayTokens": 278695083,
+    "activeAgents": 1,
+    "estimatedCostUsd": 256.802143,
+    "agents": [
+      {
+        "agentId": "e6b0072a25ef1183",
+        "processName": "codex.exe",
+        "status": "idle",
+        "sessionId": "019db03d-b973-7c72-bc01-c6e5dac13c30",
+        "sessionTitle": "trader",
+        "workspaceLabel": "CodeXTrader",
+        "cpu": 0,
+        "memoryBytes": 165580800,
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-04-23T04:00:15.293Z",
+    "cpu": 104.67999999999999,
+    "memoryBytes": 1561960448,
+    "totalTokens": 620509952,
+    "todayTokens": 126998,
+    "activeAgents": 1,
+    "estimatedCostUsd": 257.11969799999997,
+    "agents": [
+      {
+        "agentId": "e6b0072a25ef1183",
+        "processName": "codex.exe",
+        "status": "running",
+        "sessionId": "019db03d-b973-7c72-bc01-c6e5dac13c30",
+        "sessionTitle": "trader",
+        "workspaceLabel": "CodeXTrader",
+        "cpu": 9.379999999999999,
+        "memoryBytes": 172630016,
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-04-23T04:05:13.515Z",
+    "cpu": 6.283333333333333,
+    "memoryBytes": 1532977152,
+    "totalTokens": 623616924,
+    "todayTokens": 3233970,
+    "activeAgents": 1,
+    "estimatedCostUsd": 258.123387,
+    "agents": [
+      {
+        "agentId": "e6b0072a25ef1183",
+        "processName": "codex.exe",
+        "status": "running",
+        "sessionId": "019db03d-b973-7c72-bc01-c6e5dac13c30",
+        "sessionTitle": "trader",
+        "workspaceLabel": "CodeXTrader",
+        "cpu": 0,
+        "memoryBytes": 166178816,
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-04-23T04:10:16.267Z",
+    "cpu": 174.04000000000002,
+    "memoryBytes": 1581150208,
+    "totalTokens": 623775037,
+    "todayTokens": 3392083,
+    "activeAgents": 1,
+    "estimatedCostUsd": 258.175329,
+    "agents": [
+      {
+        "agentId": "e6b0072a25ef1183",
+        "processName": "codex.exe",
+        "status": "running",
+        "sessionId": "019db03d-b973-7c72-bc01-c6e5dac13c30",
+        "sessionTitle": "trader",
+        "workspaceLabel": "CodeXTrader",
+        "cpu": 21.240000000000002,
+        "memoryBytes": 176648192,
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-04-23T04:15:13.843Z",
+    "cpu": 5.0200000000000005,
+    "memoryBytes": 1560776704,
+    "totalTokens": 626425970,
+    "todayTokens": 6043016,
+    "activeAgents": 1,
+    "estimatedCostUsd": 259.1140015,
+    "agents": [
+      {
+        "agentId": "e6b0072a25ef1183",
+        "processName": "codex.exe",
+        "status": "idle",
+        "sessionId": "019db03d-b973-7c72-bc01-c6e5dac13c30",
+        "sessionTitle": "trader",
+        "workspaceLabel": "CodeXTrader",
+        "cpu": 0.32,
+        "memoryBytes": 171122688,
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-04-23T04:20:14.401Z",
+    "cpu": 143.74,
+    "memoryBytes": 1594859520,
+    "totalTokens": 626778373,
+    "todayTokens": 6395419,
+    "activeAgents": 1,
+    "estimatedCostUsd": 259.26644699999997,
+    "agents": [
+      {
+        "agentId": "e6b0072a25ef1183",
+        "processName": "codex.exe",
+        "status": "running",
+        "sessionId": "019db03d-b973-7c72-bc01-c6e5dac13c30",
+        "sessionTitle": "trader",
+        "workspaceLabel": "CodeXTrader",
+        "cpu": 13.120000000000001,
+        "memoryBytes": 172695552,
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-04-23T04:25:13.683Z",
+    "cpu": 11.716666666666667,
+    "memoryBytes": 1476648960,
+    "totalTokens": 628994426,
+    "todayTokens": 8611472,
+    "activeAgents": 0,
+    "estimatedCostUsd": 259.97061649999995,
+    "agents": []
+  },
+  {
+    "timestamp": "2026-04-23T04:30:14.590Z",
+    "cpu": 89.3,
+    "memoryBytes": 1579487232,
+    "totalTokens": 630354024,
+    "todayTokens": 9971070,
+    "activeAgents": 1,
+    "estimatedCostUsd": 260.4156215,
+    "agents": [
+      {
+        "agentId": "e6b0072a25ef1183",
+        "processName": "codex.exe",
+        "status": "running",
+        "sessionId": "019db03d-b973-7c72-bc01-c6e5dac13c30",
+        "sessionTitle": "trader",
+        "workspaceLabel": "CodeXTrader",
+        "cpu": 8.066666666666666,
+        "memoryBytes": 175964160,
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-04-23T04:35:13.452Z",
+    "cpu": 15.883333333333335,
+    "memoryBytes": 1461231616,
+    "totalTokens": 631151383,
+    "todayTokens": 10768429,
+    "activeAgents": 0,
+    "estimatedCostUsd": 260.66626449999995,
+    "agents": []
+  },
+  {
+    "timestamp": "2026-04-23T04:40:14.696Z",
+    "cpu": 124.46666666666665,
+    "memoryBytes": 1636491264,
+    "totalTokens": 633546694,
+    "todayTokens": 13163740,
+    "activeAgents": 1,
+    "estimatedCostUsd": 261.56481799999995,
+    "agents": [
+      {
+        "agentId": "e6b0072a25ef1183",
+        "processName": "codex.exe",
+        "status": "running",
+        "sessionId": "019db03d-b973-7c72-bc01-c6e5dac13c30",
+        "sessionTitle": "trader",
+        "workspaceLabel": "CodeXTrader",
+        "cpu": 8.333333333333332,
+        "memoryBytes": 170848256,
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-04-23T04:45:13.460Z",
+    "cpu": 4.683333333333334,
+    "memoryBytes": 1491406848,
+    "totalTokens": 634941762,
+    "todayTokens": 14558808,
+    "activeAgents": 1,
+    "estimatedCostUsd": 262.13479699999993,
+    "agents": [
+      {
+        "agentId": "e6b0072a25ef1183",
+        "processName": "codex.exe",
+        "status": "idle",
+        "sessionId": "019db03d-b973-7c72-bc01-c6e5dac13c30",
+        "sessionTitle": "trader",
+        "workspaceLabel": "CodeXTrader",
+        "cpu": 0,
+        "memoryBytes": 166481920,
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-04-23T04:50:14.473Z",
+    "cpu": 186.45,
+    "memoryBytes": 1692020736,
+    "totalTokens": 635530388,
+    "todayTokens": 15147434,
+    "activeAgents": 1,
+    "estimatedCostUsd": 262.44923249999994,
+    "agents": [
+      {
+        "agentId": "e6b0072a25ef1183",
+        "processName": "codex.exe",
+        "status": "running",
+        "sessionId": "019db03d-b973-7c72-bc01-c6e5dac13c30",
+        "sessionTitle": "trader",
+        "workspaceLabel": "CodeXTrader",
+        "cpu": 22.133333333333336,
+        "memoryBytes": 173244416,
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-04-23T04:55:13.441Z",
+    "cpu": 3.9,
+    "memoryBytes": 1483399168,
+    "totalTokens": 637857075,
+    "todayTokens": 17474121,
+    "activeAgents": 1,
+    "estimatedCostUsd": 263.28732599999995,
+    "agents": [
+      {
+        "agentId": "e6b0072a25ef1183",
+        "processName": "codex.exe",
+        "status": "idle",
+        "sessionId": "019db03d-b973-7c72-bc01-c6e5dac13c30",
+        "sessionTitle": "trader",
+        "workspaceLabel": "CodeXTrader",
+        "cpu": 0.26666666666666666,
+        "memoryBytes": 164487168,
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-04-23T05:00:14.408Z",
+    "cpu": 61.839999999999996,
+    "memoryBytes": 1592438784,
+    "totalTokens": 638616782,
+    "todayTokens": 18233828,
+    "activeAgents": 1,
+    "estimatedCostUsd": 263.72256699999997,
+    "agents": [
+      {
+        "agentId": "e6b0072a25ef1183",
+        "processName": "codex.exe",
+        "status": "running",
+        "sessionId": "019db03d-b973-7c72-bc01-c6e5dac13c30",
+        "sessionTitle": "trader",
+        "workspaceLabel": "CodeXTrader",
+        "cpu": 0.3,
+        "memoryBytes": 169791488,
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-04-23T05:05:15.104Z",
+    "cpu": 192.17999999999998,
+    "memoryBytes": 1893167104,
+    "totalTokens": 642086850,
+    "todayTokens": 21703896,
+    "activeAgents": 1,
+    "estimatedCostUsd": 264.85372399999994,
+    "agents": [
+      {
+        "agentId": "e6b0072a25ef1183",
+        "processName": "codex.exe",
+        "status": "running",
+        "sessionId": "019db03d-b973-7c72-bc01-c6e5dac13c30",
+        "sessionTitle": "trader",
+        "workspaceLabel": "CodeXTrader",
+        "cpu": 1.58,
+        "memoryBytes": 171294720,
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-04-23T05:10:13.473Z",
+    "cpu": 2.0666666666666664,
+    "memoryBytes": 1410547712,
+    "totalTokens": 642086850,
+    "todayTokens": 21703896,
+    "activeAgents": 0,
+    "estimatedCostUsd": 264.85372399999994,
+    "agents": []
+  },
+  {
+    "timestamp": "2026-04-23T05:15:13.856Z",
+    "cpu": 14.04,
+    "memoryBytes": 1515356160,
+    "totalTokens": 643255484,
+    "todayTokens": 22872530,
+    "activeAgents": 1,
+    "estimatedCostUsd": 265.5373605,
+    "agents": [
+      {
+        "agentId": "e6b0072a25ef1183",
+        "processName": "codex.exe",
+        "status": "idle",
+        "sessionId": "019db03d-b973-7c72-bc01-c6e5dac13c30",
+        "sessionTitle": "trader",
+        "workspaceLabel": "CodeXTrader",
+        "cpu": 0.32,
+        "memoryBytes": 164548608,
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-04-23T05:20:16.199Z",
+    "cpu": 133.76,
+    "memoryBytes": 1603919872,
+    "totalTokens": 643516348,
+    "todayTokens": 23133394,
+    "activeAgents": 1,
+    "estimatedCostUsd": 265.69176699999997,
+    "agents": [
+      {
+        "agentId": "e6b0072a25ef1183",
+        "processName": "codex.exe",
+        "status": "running",
+        "sessionId": "019db03d-b973-7c72-bc01-c6e5dac13c30",
+        "sessionTitle": "trader",
+        "workspaceLabel": "CodeXTrader",
+        "cpu": 13.140000000000002,
+        "memoryBytes": 169529344,
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-04-23T05:25:13.721Z",
+    "cpu": 2.883333333333333,
+    "memoryBytes": 1532960768,
+    "totalTokens": 646241556,
+    "todayTokens": 25858602,
+    "activeAgents": 1,
+    "estimatedCostUsd": 266.64492449999995,
+    "agents": [
+      {
+        "agentId": "e6b0072a25ef1183",
+        "processName": "codex.exe",
+        "status": "running",
+        "sessionId": "019db03d-b973-7c72-bc01-c6e5dac13c30",
+        "sessionTitle": "trader",
+        "workspaceLabel": "CodeXTrader",
+        "cpu": 0,
+        "memoryBytes": 165691392,
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-04-23T05:30:20.854Z",
+    "cpu": 166.54000000000002,
+    "memoryBytes": 1626968064,
+    "totalTokens": 646388697,
+    "todayTokens": 26005743,
+    "activeAgents": 1,
+    "estimatedCostUsd": 266.69601349999994,
+    "agents": [
+      {
+        "agentId": "e6b0072a25ef1183",
+        "processName": "codex.exe",
+        "status": "running",
+        "sessionId": "019db03d-b973-7c72-bc01-c6e5dac13c30",
+        "sessionTitle": "trader",
+        "workspaceLabel": "CodeXTrader",
+        "cpu": 12.18,
+        "memoryBytes": 170967040,
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-04-23T05:35:13.801Z",
+    "cpu": 8.739999999999998,
+    "memoryBytes": 1593327616,
+    "totalTokens": 648992536,
+    "todayTokens": 28609582,
+    "activeAgents": 1,
+    "estimatedCostUsd": 267.7088955,
+    "agents": [
+      {
+        "agentId": "e6b0072a25ef1183",
+        "processName": "codex.exe",
+        "status": "idle",
+        "sessionId": "019db03d-b973-7c72-bc01-c6e5dac13c30",
+        "sessionTitle": "trader",
+        "workspaceLabel": "CodeXTrader",
+        "cpu": 0,
+        "memoryBytes": 163143680,
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-04-23T05:40:15.113Z",
+    "cpu": 109.7,
+    "memoryBytes": 1571713024,
+    "totalTokens": 649554250,
+    "todayTokens": 29171296,
+    "activeAgents": 1,
+    "estimatedCostUsd": 267.9867725,
+    "agents": [
+      {
+        "agentId": "e6b0072a25ef1183",
+        "processName": "codex.exe",
+        "status": "running",
+        "sessionId": "019db03d-b973-7c72-bc01-c6e5dac13c30",
+        "sessionTitle": "trader",
+        "workspaceLabel": "CodeXTrader",
+        "cpu": 5.620000000000001,
+        "memoryBytes": 177795072,
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-04-23T05:45:13.771Z",
+    "cpu": 13.700000000000003,
+    "memoryBytes": 1468133376,
+    "totalTokens": 651626380,
+    "todayTokens": 31243426,
+    "activeAgents": 0,
+    "estimatedCostUsd": 268.69718299999994,
+    "agents": []
+  },
+  {
+    "timestamp": "2026-04-23T05:50:19.914Z",
+    "cpu": 71.36666666666667,
+    "memoryBytes": 1606942720,
+    "totalTokens": 652202141,
+    "todayTokens": 31819187,
+    "activeAgents": 1,
+    "estimatedCostUsd": 269.09713899999997,
+    "agents": [
+      {
+        "agentId": "e6b0072a25ef1183",
+        "processName": "codex.exe",
+        "status": "running",
+        "sessionId": "019db03d-b973-7c72-bc01-c6e5dac13c30",
+        "sessionTitle": "trader",
+        "workspaceLabel": "CodeXTrader",
+        "cpu": 5.216666666666667,
+        "memoryBytes": 167354368,
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-04-23T05:55:14.777Z",
+    "cpu": 74.5,
+    "memoryBytes": 1619378176,
+    "totalTokens": 654278201,
+    "todayTokens": 33895247,
+    "activeAgents": 1,
+    "estimatedCostUsd": 269.83626599999997,
+    "agents": [
+      {
+        "agentId": "e6b0072a25ef1183",
+        "processName": "codex.exe",
+        "status": "running",
+        "sessionId": "019db03d-b973-7c72-bc01-c6e5dac13c30",
+        "sessionTitle": "trader",
+        "workspaceLabel": "CodeXTrader",
+        "cpu": 17.45,
+        "memoryBytes": 175894528,
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-04-23T06:00:18.691Z",
+    "cpu": 2.6,
+    "memoryBytes": 1518026752,
+    "totalTokens": 656000920,
+    "todayTokens": 35617966,
+    "activeAgents": 0,
+    "estimatedCostUsd": 270.475509,
+    "agents": []
+  },
+  {
+    "timestamp": "2026-04-23T06:05:15.107Z",
+    "cpu": 68.76,
+    "memoryBytes": 1618096128,
+    "totalTokens": 656808966,
+    "todayTokens": 36426012,
+    "activeAgents": 1,
+    "estimatedCostUsd": 270.96614999999997,
+    "agents": [
+      {
+        "agentId": "e6b0072a25ef1183",
+        "processName": "codex.exe",
+        "status": "running",
+        "sessionId": "019db03d-b973-7c72-bc01-c6e5dac13c30",
+        "sessionTitle": "trader",
+        "workspaceLabel": "CodeXTrader",
+        "cpu": 1.5599999999999998,
+        "memoryBytes": 171053056,
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-04-23T06:10:14.389Z",
+    "cpu": 75.62,
+    "memoryBytes": 1570275328,
+    "totalTokens": 661126021,
+    "todayTokens": 40743067,
+    "activeAgents": 1,
+    "estimatedCostUsd": 272.23292,
+    "agents": [
+      {
+        "agentId": "e6b0072a25ef1183",
+        "processName": "codex.exe",
+        "status": "running",
+        "sessionId": "019db03d-b973-7c72-bc01-c6e5dac13c30",
+        "sessionTitle": "trader",
+        "workspaceLabel": "CodeXTrader",
+        "cpu": 0,
+        "memoryBytes": 173731840,
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-04-23T06:15:14.782Z",
+    "cpu": 95.3,
+    "memoryBytes": 1646387200,
+    "totalTokens": 663981082,
+    "todayTokens": 43598128,
+    "activeAgents": 1,
+    "estimatedCostUsd": 273.27564649999994,
+    "agents": [
+      {
+        "agentId": "e6b0072a25ef1183",
+        "processName": "codex.exe",
+        "status": "running",
+        "sessionId": "019db03d-b973-7c72-bc01-c6e5dac13c30",
+        "sessionTitle": "trader",
+        "workspaceLabel": "CodeXTrader",
+        "cpu": 1.8166666666666669,
+        "memoryBytes": 175120384,
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-04-23T06:20:13.986Z",
+    "cpu": 4.659999999999999,
+    "memoryBytes": 1522216960,
+    "totalTokens": 664275565,
+    "todayTokens": 43892611,
+    "activeAgents": 0,
+    "estimatedCostUsd": 273.37861449999997,
+    "agents": []
+  },
+  {
+    "timestamp": "2026-04-23T06:25:16.019Z",
+    "cpu": 81.25999999999999,
+    "memoryBytes": 1604653056,
+    "totalTokens": 665328041,
+    "todayTokens": 44945087,
+    "activeAgents": 1,
+    "estimatedCostUsd": 273.88694649999996,
+    "agents": [
+      {
+        "agentId": "e6b0072a25ef1183",
+        "processName": "codex.exe",
+        "status": "running",
+        "sessionId": "019db03d-b973-7c72-bc01-c6e5dac13c30",
+        "sessionTitle": "trader",
+        "workspaceLabel": "CodeXTrader",
+        "cpu": 0,
+        "memoryBytes": 171118592,
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-04-23T06:30:13.819Z",
+    "cpu": 7.52,
+    "memoryBytes": 1535291392,
+    "totalTokens": 666049728,
+    "todayTokens": 45666774,
+    "activeAgents": 0,
+    "estimatedCostUsd": 274.162587,
+    "agents": []
+  },
+  {
+    "timestamp": "2026-04-23T06:35:15.393Z",
+    "cpu": 74.68,
+    "memoryBytes": 1646710784,
+    "totalTokens": 666881552,
+    "todayTokens": 46498598,
+    "activeAgents": 1,
+    "estimatedCostUsd": 274.61346,
+    "agents": [
+      {
+        "agentId": "e6b0072a25ef1183",
+        "processName": "codex.exe",
+        "status": "running",
+        "sessionId": "019db03d-b973-7c72-bc01-c6e5dac13c30",
+        "sessionTitle": "trader",
+        "workspaceLabel": "CodeXTrader",
+        "cpu": 0,
+        "memoryBytes": 167956480,
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-04-23T06:40:14.382Z",
+    "cpu": 77.47999999999999,
+    "memoryBytes": 1600483328,
+    "totalTokens": 667520301,
+    "todayTokens": 47137347,
+    "activeAgents": 0,
+    "estimatedCostUsd": 274.84482249999996,
+    "agents": []
+  },
+  {
+    "timestamp": "2026-04-23T06:45:13.857Z",
+    "cpu": 4.36,
+    "memoryBytes": 1598636032,
+    "totalTokens": 668215313,
+    "todayTokens": 47832359,
+    "activeAgents": 0,
+    "estimatedCostUsd": 275.126204,
+    "agents": []
+  },
+  {
+    "timestamp": "2026-04-23T06:50:14.814Z",
+    "cpu": 73.73999999999998,
+    "memoryBytes": 1716592640,
+    "totalTokens": 670807247,
+    "todayTokens": 50424293,
+    "activeAgents": 1,
+    "estimatedCostUsd": 276.0134445,
+    "agents": [
+      {
+        "agentId": "e6b0072a25ef1183",
+        "processName": "codex.exe",
+        "status": "running",
+        "sessionId": "019db03d-b973-7c72-bc01-c6e5dac13c30",
+        "sessionTitle": "trader",
+        "workspaceLabel": "CodeXTrader",
+        "cpu": 0.32,
+        "memoryBytes": 178192384,
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-04-23T06:55:14.641Z",
+    "cpu": 76.05,
+    "memoryBytes": 1679646720,
+    "totalTokens": 672400382,
+    "todayTokens": 52017428,
+    "activeAgents": 1,
+    "estimatedCostUsd": 276.50895349999996,
+    "agents": [
+      {
+        "agentId": "e6b0072a25ef1183",
+        "processName": "codex.exe",
+        "status": "running",
+        "sessionId": "019db03d-b973-7c72-bc01-c6e5dac13c30",
+        "sessionTitle": "trader",
+        "workspaceLabel": "CodeXTrader",
+        "cpu": 18.500000000000004,
+        "memoryBytes": 189181952,
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-04-23T07:00:13.833Z",
+    "cpu": 9.360000000000001,
+    "memoryBytes": 1559105536,
+    "totalTokens": 673496994,
+    "todayTokens": 53114040,
+    "activeAgents": 0,
+    "estimatedCostUsd": 276.89930699999996,
+    "agents": []
+  },
+  {
+    "timestamp": "2026-04-23T07:05:14.418Z",
+    "cpu": 127.78,
+    "memoryBytes": 1670164480,
+    "totalTokens": 674060213,
+    "todayTokens": 53677259,
+    "activeAgents": 1,
+    "estimatedCostUsd": 277.31706699999995,
+    "agents": [
+      {
+        "agentId": "e6b0072a25ef1183",
+        "processName": "codex.exe",
+        "status": "running",
+        "sessionId": "019db03d-b973-7c72-bc01-c6e5dac13c30",
+        "sessionTitle": "trader",
+        "workspaceLabel": "CodeXTrader",
+        "cpu": 8.1,
+        "memoryBytes": 169005056,
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-04-23T07:10:14.819Z",
+    "cpu": 83.14,
+    "memoryBytes": 1708773376,
+    "totalTokens": 676083097,
+    "todayTokens": 55700143,
+    "activeAgents": 1,
+    "estimatedCostUsd": 278.02109449999995,
+    "agents": [
+      {
+        "agentId": "e6b0072a25ef1183",
+        "processName": "codex.exe",
+        "status": "running",
+        "sessionId": "019db03d-b973-7c72-bc01-c6e5dac13c30",
+        "sessionTitle": "trader",
+        "workspaceLabel": "CodeXTrader",
+        "cpu": 21.259999999999998,
+        "memoryBytes": 175153152,
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-04-23T07:15:14.660Z",
+    "cpu": 66.41666666666666,
+    "memoryBytes": 1698856960,
+    "totalTokens": 679039597,
+    "todayTokens": 58656643,
+    "activeAgents": 1,
+    "estimatedCostUsd": 278.98024399999997,
+    "agents": [
+      {
+        "agentId": "e6b0072a25ef1183",
+        "processName": "codex.exe",
+        "status": "running",
+        "sessionId": "019db03d-b973-7c72-bc01-c6e5dac13c30",
+        "sessionTitle": "trader",
+        "workspaceLabel": "CodeXTrader",
+        "cpu": 18.999999999999996,
+        "memoryBytes": 179286016,
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-04-23T07:20:13.835Z",
+    "cpu": 15.6,
+    "memoryBytes": 1540210688,
+    "totalTokens": 679589930,
+    "todayTokens": 59206976,
+    "activeAgents": 0,
+    "estimatedCostUsd": 279.18976549999996,
+    "agents": []
+  },
+  {
+    "timestamp": "2026-04-23T07:25:14.667Z",
+    "cpu": 67.44999999999999,
+    "memoryBytes": 1622007808,
+    "totalTokens": 681823056,
+    "todayTokens": 61440102,
+    "activeAgents": 1,
+    "estimatedCostUsd": 280.16203349999995,
+    "agents": [
+      {
+        "agentId": "e6b0072a25ef1183",
+        "processName": "codex.exe",
+        "status": "running",
+        "sessionId": "019db03d-b973-7c72-bc01-c6e5dac13c30",
+        "sessionTitle": "trader",
+        "workspaceLabel": "CodeXTrader",
+        "cpu": 20.31666666666667,
+        "memoryBytes": 176746496,
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-04-23T07:30:13.779Z",
+    "cpu": 12.52,
+    "memoryBytes": 1509253120,
+    "totalTokens": 682230101,
+    "todayTokens": 61847147,
+    "activeAgents": 0,
+    "estimatedCostUsd": 280.310747,
+    "agents": []
+  },
+  {
+    "timestamp": "2026-04-23T07:35:14.926Z",
+    "cpu": 70.62,
+    "memoryBytes": 1712730112,
+    "totalTokens": 684982087,
+    "todayTokens": 64599133,
+    "activeAgents": 1,
+    "estimatedCostUsd": 281.23115749999994,
+    "agents": [
+      {
+        "agentId": "e6b0072a25ef1183",
+        "processName": "codex.exe",
+        "status": "running",
+        "sessionId": "019db03d-b973-7c72-bc01-c6e5dac13c30",
+        "sessionTitle": "trader",
+        "workspaceLabel": "CodeXTrader",
+        "cpu": 0,
+        "memoryBytes": 177008640,
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-04-23T07:40:17.144Z",
+    "cpu": 110.32,
+    "memoryBytes": 1662754816,
+    "totalTokens": 686321310,
+    "todayTokens": 65938356,
+    "activeAgents": 1,
+    "estimatedCostUsd": 281.91977099999997,
+    "agents": [
+      {
+        "agentId": "e6b0072a25ef1183",
+        "processName": "codex.exe",
+        "status": "running",
+        "sessionId": "019db03d-b973-7c72-bc01-c6e5dac13c30",
+        "sessionTitle": "trader",
+        "workspaceLabel": "CodeXTrader",
+        "cpu": 0,
+        "memoryBytes": 167587840,
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-04-23T07:45:14.318Z",
+    "cpu": 14.340000000000003,
+    "memoryBytes": 1639202816,
+    "totalTokens": 687387418,
+    "todayTokens": 67004464,
+    "activeAgents": 1,
+    "estimatedCostUsd": 282.35356499999995,
+    "agents": [
+      {
+        "agentId": "e6b0072a25ef1183",
+        "processName": "codex.exe",
+        "status": "running",
+        "sessionId": "019db03d-b973-7c72-bc01-c6e5dac13c30",
+        "sessionTitle": "trader",
+        "workspaceLabel": "CodeXTrader",
+        "cpu": 0.3,
+        "memoryBytes": 165126144,
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-04-23T07:50:18.737Z",
+    "cpu": 173.43333333333334,
+    "memoryBytes": 1697456128,
+    "totalTokens": 687809012,
+    "todayTokens": 67426058,
+    "activeAgents": 1,
+    "estimatedCostUsd": 282.65169699999996,
+    "agents": [
+      {
+        "agentId": "e6b0072a25ef1183",
+        "processName": "codex.exe",
+        "status": "running",
+        "sessionId": "019db03d-b973-7c72-bc01-c6e5dac13c30",
+        "sessionTitle": "trader",
+        "workspaceLabel": "CodeXTrader",
+        "cpu": 20.05,
+        "memoryBytes": 175636480,
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-04-23T07:55:14.831Z",
+    "cpu": 189.28333333333336,
+    "memoryBytes": 2045722624,
+    "totalTokens": 689888919,
+    "todayTokens": 69505965,
+    "activeAgents": 1,
+    "estimatedCostUsd": 283.35301749999996,
+    "agents": [
+      {
+        "agentId": "e6b0072a25ef1183",
+        "processName": "codex.exe",
+        "status": "running",
+        "sessionId": "019db03d-b973-7c72-bc01-c6e5dac13c30",
+        "sessionTitle": "trader",
+        "workspaceLabel": "CodeXTrader",
+        "cpu": 14.566666666666666,
+        "memoryBytes": 166645760,
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-04-23T08:00:14.116Z",
+    "cpu": 17.200000000000003,
+    "memoryBytes": 1583239168,
+    "totalTokens": 690061749,
+    "todayTokens": 69678795,
+    "activeAgents": 0,
+    "estimatedCostUsd": 283.7735795,
+    "agents": []
+  },
+  {
+    "timestamp": "2026-04-23T08:05:14.661Z",
+    "cpu": 61.95,
+    "memoryBytes": 1689866240,
+    "totalTokens": 691182404,
+    "todayTokens": 70799450,
+    "activeAgents": 1,
+    "estimatedCostUsd": 284.75377249999997,
+    "agents": [
+      {
+        "agentId": "e6b0072a25ef1183",
+        "processName": "codex.exe",
+        "status": "running",
+        "sessionId": "019db03d-b973-7c72-bc01-c6e5dac13c30",
+        "sessionTitle": "trader",
+        "workspaceLabel": "CodeXTrader",
+        "cpu": 5.45,
+        "memoryBytes": 175276032,
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-04-23T08:10:19.246Z",
+    "cpu": 85,
+    "memoryBytes": 1611866112,
+    "totalTokens": 694183940,
+    "todayTokens": 73800986,
+    "activeAgents": 1,
+    "estimatedCostUsd": 285.8058185,
+    "agents": [
+      {
+        "agentId": "e6b0072a25ef1183",
+        "processName": "codex.exe",
+        "status": "running",
+        "sessionId": "019db03d-b973-7c72-bc01-c6e5dac13c30",
+        "sessionTitle": "trader",
+        "workspaceLabel": "CodeXTrader",
+        "cpu": 3.44,
+        "memoryBytes": 177422336,
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-04-23T08:15:14.380Z",
+    "cpu": 16.54,
+    "memoryBytes": 1651720192,
+    "totalTokens": 696552010,
+    "todayTokens": 76169056,
+    "activeAgents": 1,
+    "estimatedCostUsd": 286.5582535,
+    "agents": [
+      {
+        "agentId": "e6b0072a25ef1183",
+        "processName": "codex.exe",
+        "status": "running",
+        "sessionId": "019db03d-b973-7c72-bc01-c6e5dac13c30",
+        "sessionTitle": "trader",
+        "workspaceLabel": "CodeXTrader",
+        "cpu": 1.24,
+        "memoryBytes": 167108608,
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-04-23T08:20:14.890Z",
+    "cpu": 170.60000000000002,
+    "memoryBytes": 2090278912,
+    "totalTokens": 696552010,
+    "todayTokens": 76169056,
+    "activeAgents": 1,
+    "estimatedCostUsd": 286.5582535,
+    "agents": [
+      {
+        "agentId": "e6b0072a25ef1183",
+        "processName": "codex.exe",
+        "status": "running",
+        "sessionId": "019db03d-b973-7c72-bc01-c6e5dac13c30",
+        "sessionTitle": "trader",
+        "workspaceLabel": "CodeXTrader",
+        "cpu": 5.75,
+        "memoryBytes": 181514240,
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-04-23T08:25:19.183Z",
+    "cpu": 141.54000000000002,
+    "memoryBytes": 1671401472,
+    "totalTokens": 697898323,
+    "todayTokens": 77515369,
+    "activeAgents": 1,
+    "estimatedCostUsd": 287.3658235,
+    "agents": [
+      {
+        "agentId": "e6b0072a25ef1183",
+        "processName": "codex.exe",
+        "status": "running",
+        "sessionId": "019db03d-b973-7c72-bc01-c6e5dac13c30",
+        "sessionTitle": "trader",
+        "workspaceLabel": "CodeXTrader",
+        "cpu": 15.620000000000001,
+        "memoryBytes": 175529984,
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-04-23T08:30:17.736Z",
+    "cpu": 178.63333333333333,
+    "memoryBytes": 1677762560,
+    "totalTokens": 699445229,
+    "todayTokens": 79062275,
+    "activeAgents": 1,
+    "estimatedCostUsd": 287.962069,
+    "agents": [
+      {
+        "agentId": "e6b0072a25ef1183",
+        "processName": "codex.exe",
+        "status": "running",
+        "sessionId": "019db03d-b973-7c72-bc01-c6e5dac13c30",
+        "sessionTitle": "trader",
+        "workspaceLabel": "CodeXTrader",
+        "cpu": 12.75,
+        "memoryBytes": 177926144,
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-04-23T08:35:19.540Z",
+    "cpu": 124.48333333333333,
+    "memoryBytes": 1783721984,
+    "totalTokens": 701356852,
+    "todayTokens": 80973898,
+    "activeAgents": 1,
+    "estimatedCostUsd": 288.58244349999995,
+    "agents": [
+      {
+        "agentId": "e6b0072a25ef1183",
+        "processName": "codex.exe",
+        "status": "running",
+        "sessionId": "019db03d-b973-7c72-bc01-c6e5dac13c30",
+        "sessionTitle": "trader",
+        "workspaceLabel": "CodeXTrader",
+        "cpu": 0,
+        "memoryBytes": 170315776,
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-04-23T08:40:14.378Z",
+    "cpu": 13.44,
+    "memoryBytes": 1542410240,
+    "totalTokens": 702409960,
+    "todayTokens": 82027006,
+    "activeAgents": 0,
+    "estimatedCostUsd": 288.9501365,
+    "agents": []
+  },
+  {
+    "timestamp": "2026-04-23T08:45:15.391Z",
+    "cpu": 131.24,
+    "memoryBytes": 1659817984,
+    "totalTokens": 703326230,
+    "todayTokens": 82943276,
+    "activeAgents": 1,
+    "estimatedCostUsd": 289.67132899999996,
+    "agents": [
+      {
+        "agentId": "e6b0072a25ef1183",
+        "processName": "codex.exe",
+        "status": "running",
+        "sessionId": "019db03d-b973-7c72-bc01-c6e5dac13c30",
+        "sessionTitle": "trader",
+        "workspaceLabel": "CodeXTrader",
+        "cpu": 21.240000000000002,
+        "memoryBytes": 177758208,
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-04-23T08:50:14.646Z",
+    "cpu": 62.25,
+    "memoryBytes": 1631780864,
+    "totalTokens": 706086436,
+    "todayTokens": 85703482,
+    "activeAgents": 1,
+    "estimatedCostUsd": 290.56953849999996,
+    "agents": [
+      {
+        "agentId": "e6b0072a25ef1183",
+        "processName": "codex.exe",
+        "status": "running",
+        "sessionId": "019db03d-b973-7c72-bc01-c6e5dac13c30",
+        "sessionTitle": "trader",
+        "workspaceLabel": "CodeXTrader",
+        "cpu": 0,
+        "memoryBytes": 179773440,
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-04-23T08:55:18.846Z",
+    "cpu": 130.20000000000002,
+    "memoryBytes": 1639944192,
+    "totalTokens": 708027435,
+    "todayTokens": 87644481,
+    "activeAgents": 1,
+    "estimatedCostUsd": 291.38042099999996,
+    "agents": [
+      {
+        "agentId": "e6b0072a25ef1183",
+        "processName": "codex.exe",
+        "status": "running",
+        "sessionId": "019db03d-b973-7c72-bc01-c6e5dac13c30",
+        "sessionTitle": "trader",
+        "workspaceLabel": "CodeXTrader",
+        "cpu": 20.05,
+        "memoryBytes": 174596096,
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-04-23T09:00:15.458Z",
+    "cpu": 13.3,
+    "memoryBytes": 1671376896,
+    "totalTokens": 710237734,
+    "todayTokens": 89854780,
+    "activeAgents": 1,
+    "estimatedCostUsd": 292.15622099999996,
+    "agents": [
+      {
+        "agentId": "e6b0072a25ef1183",
+        "processName": "codex.exe",
+        "status": "running",
+        "sessionId": "019db03d-b973-7c72-bc01-c6e5dac13c30",
+        "sessionTitle": "trader",
+        "workspaceLabel": "CodeXTrader",
+        "cpu": 0.5166666666666666,
+        "memoryBytes": 165056512,
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-04-23T09:05:16.325Z",
+    "cpu": 125.30000000000001,
+    "memoryBytes": 1736118272,
+    "totalTokens": 710381716,
+    "todayTokens": 89998762,
+    "activeAgents": 1,
+    "estimatedCostUsd": 292.19821549999995,
+    "agents": [
+      {
+        "agentId": "e6b0072a25ef1183",
+        "processName": "codex.exe",
+        "status": "running",
+        "sessionId": "019db03d-b973-7c72-bc01-c6e5dac13c30",
+        "sessionTitle": "trader",
+        "workspaceLabel": "CodeXTrader",
+        "cpu": 12.8,
+        "memoryBytes": 167272448,
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-04-23T09:10:15.148Z",
+    "cpu": 99.69999999999999,
+    "memoryBytes": 1628418048,
+    "totalTokens": 712798060,
+    "todayTokens": 92415106,
+    "activeAgents": 1,
+    "estimatedCostUsd": 293.16774899999996,
+    "agents": [
+      {
+        "agentId": "e6b0072a25ef1183",
+        "processName": "codex.exe",
+        "status": "running",
+        "sessionId": "019db03d-b973-7c72-bc01-c6e5dac13c30",
+        "sessionTitle": "trader",
+        "workspaceLabel": "CodeXTrader",
+        "cpu": 17.18,
+        "memoryBytes": 175824896,
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-04-23T09:15:15.027Z",
+    "cpu": 59.66,
+    "memoryBytes": 1710026752,
+    "totalTokens": 715870241,
+    "todayTokens": 95487287,
+    "activeAgents": 1,
+    "estimatedCostUsd": 294.12635549999993,
+    "agents": [
+      {
+        "agentId": "e6b0072a25ef1183",
+        "processName": "codex.exe",
+        "status": "running",
+        "sessionId": "019db03d-b973-7c72-bc01-c6e5dac13c30",
+        "sessionTitle": "trader",
+        "workspaceLabel": "CodeXTrader",
+        "cpu": 0.3,
+        "memoryBytes": 173432832,
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-04-23T09:20:14.826Z",
+    "cpu": 123.47999999999999,
+    "memoryBytes": 1783738368,
+    "totalTokens": 717647930,
+    "todayTokens": 97264976,
+    "activeAgents": 1,
+    "estimatedCostUsd": 294.6685955,
+    "agents": [
+      {
+        "agentId": "e6b0072a25ef1183",
+        "processName": "codex.exe",
+        "status": "running",
+        "sessionId": "019db03d-b973-7c72-bc01-c6e5dac13c30",
+        "sessionTitle": "trader",
+        "workspaceLabel": "CodeXTrader",
+        "cpu": 9.719999999999999,
+        "memoryBytes": 179163136,
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-04-23T09:25:15.386Z",
+    "cpu": 79.04,
+    "memoryBytes": 1629868032,
+    "totalTokens": 719646418,
+    "todayTokens": 99263464,
+    "activeAgents": 1,
+    "estimatedCostUsd": 295.63722599999994,
+    "agents": [
+      {
+        "agentId": "e6b0072a25ef1183",
+        "processName": "codex.exe",
+        "status": "running",
+        "sessionId": "019db03d-b973-7c72-bc01-c6e5dac13c30",
+        "sessionTitle": "trader",
+        "workspaceLabel": "CodeXTrader",
+        "cpu": 22.18,
+        "memoryBytes": 174067712,
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-04-23T09:30:15.508Z",
+    "cpu": 101.06666666666666,
+    "memoryBytes": 1813417984,
+    "totalTokens": 722026745,
+    "todayTokens": 101643791,
+    "activeAgents": 1,
+    "estimatedCostUsd": 296.39491749999996,
+    "agents": [
+      {
+        "agentId": "e6b0072a25ef1183",
+        "processName": "codex.exe",
+        "status": "running",
+        "sessionId": "019db03d-b973-7c72-bc01-c6e5dac13c30",
+        "sessionTitle": "trader",
+        "workspaceLabel": "CodeXTrader",
+        "cpu": 8.616666666666667,
+        "memoryBytes": 177942528,
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-04-23T09:35:14.532Z",
+    "cpu": 15.633333333333333,
+    "memoryBytes": 1705291776,
+    "totalTokens": 722993546,
+    "todayTokens": 102610592,
+    "activeAgents": 0,
+    "estimatedCostUsd": 296.742604,
+    "agents": []
+  },
+  {
+    "timestamp": "2026-04-23T09:40:16.165Z",
+    "cpu": 80.91999999999999,
+    "memoryBytes": 1653862400,
+    "totalTokens": 725064623,
+    "todayTokens": 104681669,
+    "activeAgents": 1,
+    "estimatedCostUsd": 297.68920999999995,
+    "agents": [
+      {
+        "agentId": "e6b0072a25ef1183",
+        "processName": "codex.exe",
+        "status": "running",
+        "sessionId": "019db03d-b973-7c72-bc01-c6e5dac13c30",
+        "sessionTitle": "trader",
+        "workspaceLabel": "CodeXTrader",
+        "cpu": 0,
+        "memoryBytes": 168677376,
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-04-23T09:45:15.655Z",
+    "cpu": 49.98333333333333,
+    "memoryBytes": 1776689152,
+    "totalTokens": 725655205,
+    "todayTokens": 105272251,
+    "activeAgents": 1,
+    "estimatedCostUsd": 298.08582099999995,
+    "agents": [
+      {
+        "agentId": "e6b0072a25ef1183",
+        "processName": "codex.exe",
+        "status": "running",
+        "sessionId": "019db03d-b973-7c72-bc01-c6e5dac13c30",
+        "sessionTitle": "trader",
+        "workspaceLabel": "CodeXTrader",
+        "cpu": 0.7833333333333333,
+        "memoryBytes": 172969984,
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-04-23T09:50:14.686Z",
+    "cpu": 21.1,
+    "memoryBytes": 1737719808,
+    "totalTokens": 725820964,
+    "todayTokens": 105438010,
+    "activeAgents": 0,
+    "estimatedCostUsd": 298.319398,
+    "agents": []
+  },
+  {
+    "timestamp": "2026-04-23T09:55:15.273Z",
+    "cpu": 89.08,
+    "memoryBytes": 1620008960,
+    "totalTokens": 727165911,
+    "todayTokens": 106782957,
+    "activeAgents": 1,
+    "estimatedCostUsd": 299.04366699999997,
+    "agents": [
+      {
+        "agentId": "e6b0072a25ef1183",
+        "processName": "codex.exe",
+        "status": "running",
+        "sessionId": "019db03d-b973-7c72-bc01-c6e5dac13c30",
+        "sessionTitle": "trader",
+        "workspaceLabel": "CodeXTrader",
+        "cpu": 21.560000000000002,
+        "memoryBytes": 172302336,
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-04-23T10:00:15.166Z",
+    "cpu": 82.82,
+    "memoryBytes": 1777090560,
+    "totalTokens": 728999957,
+    "todayTokens": 108617003,
+    "activeAgents": 1,
+    "estimatedCostUsd": 299.58722549999993,
+    "agents": [
+      {
+        "agentId": "e6b0072a25ef1183",
+        "processName": "codex.exe",
+        "status": "running",
+        "sessionId": "019db03d-b973-7c72-bc01-c6e5dac13c30",
+        "sessionTitle": "trader",
+        "workspaceLabel": "CodeXTrader",
+        "cpu": 24.380000000000003,
+        "memoryBytes": 176947200,
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-04-23T10:05:14.452Z",
+    "cpu": 12.483333333333334,
+    "memoryBytes": 1713381376,
+    "totalTokens": 729554604,
+    "todayTokens": 109171650,
+    "activeAgents": 0,
+    "estimatedCostUsd": 299.82300349999997,
+    "agents": []
+  },
+  {
+    "timestamp": "2026-04-23T10:10:17.394Z",
+    "cpu": 98.46000000000001,
+    "memoryBytes": 1634078720,
+    "totalTokens": 732004416,
+    "todayTokens": 111621462,
+    "activeAgents": 1,
+    "estimatedCostUsd": 300.885701,
+    "agents": [
+      {
+        "agentId": "e6b0072a25ef1183",
+        "processName": "codex.exe",
+        "status": "running",
+        "sessionId": "019db03d-b973-7c72-bc01-c6e5dac13c30",
+        "sessionTitle": "trader",
+        "workspaceLabel": "CodeXTrader",
+        "cpu": 27.82,
+        "memoryBytes": 174280704,
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-04-23T10:15:16.084Z",
+    "cpu": 76.92,
+    "memoryBytes": 1772351488,
+    "totalTokens": 734466725,
+    "todayTokens": 114083771,
+    "activeAgents": 1,
+    "estimatedCostUsd": 301.63082099999997,
+    "agents": [
+      {
+        "agentId": "e6b0072a25ef1183",
+        "processName": "codex.exe",
+        "status": "running",
+        "sessionId": "019db03d-b973-7c72-bc01-c6e5dac13c30",
+        "sessionTitle": "trader",
+        "workspaceLabel": "CodeXTrader",
+        "cpu": 0.64,
+        "memoryBytes": 177311744,
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-04-23T10:20:14.794Z",
+    "cpu": 14.06,
+    "memoryBytes": 1833361408,
+    "totalTokens": 735947823,
+    "todayTokens": 115564869,
+    "activeAgents": 1,
+    "estimatedCostUsd": 302.55877449999997,
+    "agents": [
+      {
+        "agentId": "e6b0072a25ef1183",
+        "processName": "codex.exe",
+        "status": "running",
+        "sessionId": "019db03d-b973-7c72-bc01-c6e5dac13c30",
+        "sessionTitle": "trader",
+        "workspaceLabel": "CodeXTrader",
+        "cpu": 0.32,
+        "memoryBytes": 165310464,
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-04-23T10:25:16.031Z",
+    "cpu": 268.14,
+    "memoryBytes": 1785438208,
+    "totalTokens": 735947823,
+    "todayTokens": 115564869,
+    "activeAgents": 1,
+    "estimatedCostUsd": 302.55877449999997,
+    "agents": [
+      {
+        "agentId": "e6b0072a25ef1183",
+        "processName": "codex.exe",
+        "status": "running",
+        "sessionId": "019db03d-b973-7c72-bc01-c6e5dac13c30",
+        "sessionTitle": "trader",
+        "workspaceLabel": "CodeXTrader",
+        "cpu": 2.8199999999999994,
+        "memoryBytes": 162791424,
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-04-23T10:30:14.835Z",
+    "cpu": 77.19999999999999,
+    "memoryBytes": 1620094976,
+    "totalTokens": 738979257,
+    "todayTokens": 118596303,
+    "activeAgents": 1,
+    "estimatedCostUsd": 303.721301,
+    "agents": [
+      {
+        "agentId": "e6b0072a25ef1183",
+        "processName": "codex.exe",
+        "status": "running",
+        "sessionId": "019db03d-b973-7c72-bc01-c6e5dac13c30",
+        "sessionTitle": "trader",
+        "workspaceLabel": "CodeXTrader",
+        "cpu": 7.82,
+        "memoryBytes": 176250880,
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-04-23T10:35:13.406Z",
+    "cpu": 3.1399999999999997,
+    "memoryBytes": 1572544512,
+    "totalTokens": 740958946,
+    "todayTokens": 120575992,
+    "activeAgents": 0,
+    "estimatedCostUsd": 304.3698755,
+    "agents": []
+  },
+  {
+    "timestamp": "2026-04-23T10:40:14.737Z",
+    "cpu": 103.91666666666667,
+    "memoryBytes": 1675227136,
+    "totalTokens": 741755391,
+    "todayTokens": 121372437,
+    "activeAgents": 1,
+    "estimatedCostUsd": 304.772859,
+    "agents": [
+      {
+        "agentId": "e6b0072a25ef1183",
+        "processName": "codex.exe",
+        "status": "running",
+        "sessionId": "019db03d-b973-7c72-bc01-c6e5dac13c30",
+        "sessionTitle": "trader",
+        "workspaceLabel": "CodeXTrader",
+        "cpu": 6.266666666666667,
+        "memoryBytes": 180822016,
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-04-23T10:45:14.479Z",
+    "cpu": 67.18333333333332,
+    "memoryBytes": 1667158016,
+    "totalTokens": 746274116,
+    "todayTokens": 125891162,
+    "activeAgents": 1,
+    "estimatedCostUsd": 306.08843549999995,
+    "agents": [
+      {
+        "agentId": "e6b0072a25ef1183",
+        "processName": "codex.exe",
+        "status": "running",
+        "sessionId": "019db03d-b973-7c72-bc01-c6e5dac13c30",
+        "sessionTitle": "trader",
+        "workspaceLabel": "CodeXTrader",
+        "cpu": 0.26666666666666666,
+        "memoryBytes": 172699648,
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-04-23T10:50:15.675Z",
+    "cpu": 15.383333333333333,
+    "memoryBytes": 1811374080,
+    "totalTokens": 747198427,
+    "todayTokens": 126815473,
+    "activeAgents": 1,
+    "estimatedCostUsd": 306.59929049999994,
+    "agents": [
+      {
+        "agentId": "e6b0072a25ef1183",
+        "processName": "codex.exe",
+        "status": "running",
+        "sessionId": "019db03d-b973-7c72-bc01-c6e5dac13c30",
+        "sessionTitle": "trader",
+        "workspaceLabel": "CodeXTrader",
+        "cpu": 0,
+        "memoryBytes": 164921344,
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-04-23T10:55:14.101Z",
+    "cpu": 82.22,
+    "memoryBytes": 1934016512,
+    "totalTokens": 747198427,
+    "todayTokens": 126815473,
+    "activeAgents": 1,
+    "estimatedCostUsd": 306.59929049999994,
+    "agents": [
+      {
+        "agentId": "e6b0072a25ef1183",
+        "processName": "codex.exe",
+        "status": "running",
+        "sessionId": "019db03d-b973-7c72-bc01-c6e5dac13c30",
+        "sessionTitle": "trader",
+        "workspaceLabel": "CodeXTrader",
+        "cpu": 36.9,
+        "memoryBytes": 216305664,
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-04-23T11:00:15.383Z",
+    "cpu": 105.94,
+    "memoryBytes": 1706516480,
+    "totalTokens": 748974703,
+    "todayTokens": 128591749,
+    "activeAgents": 1,
+    "estimatedCostUsd": 307.40910349999996,
+    "agents": [
+      {
+        "agentId": "e6b0072a25ef1183",
+        "processName": "codex.exe",
+        "status": "running",
+        "sessionId": "019db03d-b973-7c72-bc01-c6e5dac13c30",
+        "sessionTitle": "trader",
+        "workspaceLabel": "CodeXTrader",
+        "cpu": 7.82,
+        "memoryBytes": 175620096,
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-04-23T11:05:14.551Z",
+    "cpu": 33.333333333333336,
+    "memoryBytes": 1738338304,
+    "totalTokens": 751985515,
+    "todayTokens": 131602561,
+    "activeAgents": 1,
+    "estimatedCostUsd": 308.35477699999996,
+    "agents": [
+      {
+        "agentId": "e6b0072a25ef1183",
+        "processName": "codex.exe",
+        "status": "running",
+        "sessionId": "019db03d-b973-7c72-bc01-c6e5dac13c30",
+        "sessionTitle": "trader",
+        "workspaceLabel": "CodeXTrader",
+        "cpu": 0,
+        "memoryBytes": 175255552,
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-04-23T11:10:13.699Z",
+    "cpu": 14.333333333333334,
+    "memoryBytes": 1525178368,
+    "totalTokens": 752745409,
+    "todayTokens": 132362455,
+    "activeAgents": 0,
+    "estimatedCostUsd": 308.638718,
+    "agents": []
+  },
+  {
+    "timestamp": "2026-04-23T11:15:15.016Z",
+    "cpu": 81.53999999999999,
+    "memoryBytes": 1637937152,
+    "totalTokens": 754324754,
+    "todayTokens": 133941800,
+    "activeAgents": 1,
+    "estimatedCostUsd": 309.36144549999995,
+    "agents": [
+      {
+        "agentId": "e6b0072a25ef1183",
+        "processName": "codex.exe",
+        "status": "running",
+        "sessionId": "019db03d-b973-7c72-bc01-c6e5dac13c30",
+        "sessionTitle": "trader",
+        "workspaceLabel": "CodeXTrader",
+        "cpu": 23.74,
+        "memoryBytes": 175742976,
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-04-23T11:20:13.768Z",
+    "cpu": 14.05,
+    "memoryBytes": 1764777984,
+    "totalTokens": 756010186,
+    "todayTokens": 135627232,
+    "activeAgents": 1,
+    "estimatedCostUsd": 309.884279,
+    "agents": [
+      {
+        "agentId": "e6b0072a25ef1183",
+        "processName": "codex.exe",
+        "status": "running",
+        "sessionId": "019db03d-b973-7c72-bc01-c6e5dac13c30",
+        "sessionTitle": "trader",
+        "workspaceLabel": "CodeXTrader",
+        "cpu": 0,
+        "memoryBytes": 166768640,
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-04-23T11:25:30.372Z",
+    "cpu": 88.11999999999999,
+    "memoryBytes": 1573306368,
+    "totalTokens": 756227093,
+    "todayTokens": 135844139,
+    "activeAgents": 1,
+    "estimatedCostUsd": 309.94307799999996,
+    "agents": [
+      {
+        "agentId": "e6b0072a25ef1183",
+        "processName": "codex.exe",
+        "status": "running",
+        "sessionId": "019db03d-b973-7c72-bc01-c6e5dac13c30",
+        "sessionTitle": "trader",
+        "workspaceLabel": "CodeXTrader",
+        "cpu": 2.8199999999999994,
+        "memoryBytes": 166932480,
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-04-23T11:30:14.041Z",
+    "cpu": 6.86,
+    "memoryBytes": 1481764864,
+    "totalTokens": 757104464,
+    "todayTokens": 136721510,
+    "activeAgents": 0,
+    "estimatedCostUsd": 310.2990625,
+    "agents": []
+  },
+  {
+    "timestamp": "2026-04-23T11:35:17.061Z",
+    "cpu": 124.06,
+    "memoryBytes": 1702653952,
+    "totalTokens": 758208178,
+    "todayTokens": 137825224,
+    "activeAgents": 1,
+    "estimatedCostUsd": 310.83929349999994,
+    "agents": [
+      {
+        "agentId": "e6b0072a25ef1183",
+        "processName": "codex.exe",
+        "status": "running",
+        "sessionId": "019db03d-b973-7c72-bc01-c6e5dac13c30",
+        "sessionTitle": "trader",
+        "workspaceLabel": "CodeXTrader",
+        "cpu": 9.06,
+        "memoryBytes": 169390080,
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-04-23T11:40:14.973Z",
+    "cpu": 79.06,
+    "memoryBytes": 1675464704,
+    "totalTokens": 759889158,
+    "todayTokens": 139506204,
+    "activeAgents": 1,
+    "estimatedCostUsd": 311.47979949999996,
+    "agents": [
+      {
+        "agentId": "e6b0072a25ef1183",
+        "processName": "codex.exe",
+        "status": "running",
+        "sessionId": "019db03d-b973-7c72-bc01-c6e5dac13c30",
+        "sessionTitle": "trader",
+        "workspaceLabel": "CodeXTrader",
+        "cpu": 0.62,
+        "memoryBytes": 170934272,
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-04-23T11:45:14.051Z",
+    "cpu": 5.3,
+    "memoryBytes": 1716084736,
+    "totalTokens": 760947437,
+    "todayTokens": 140564483,
+    "activeAgents": 1,
+    "estimatedCostUsd": 311.89820999999995,
+    "agents": [
+      {
+        "agentId": "e6b0072a25ef1183",
+        "processName": "codex.exe",
+        "status": "idle",
+        "sessionId": "019db03d-b973-7c72-bc01-c6e5dac13c30",
+        "sessionTitle": "trader",
+        "workspaceLabel": "CodeXTrader",
+        "cpu": 0.3,
+        "memoryBytes": 160468992,
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-04-23T11:50:14.618Z",
+    "cpu": 61.46666666666667,
+    "memoryBytes": 1734885376,
+    "totalTokens": 761227617,
+    "todayTokens": 140844663,
+    "activeAgents": 1,
+    "estimatedCostUsd": 312.148851,
+    "agents": [
+      {
+        "agentId": "e6b0072a25ef1183",
+        "processName": "codex.exe",
+        "status": "running",
+        "sessionId": "019db03d-b973-7c72-bc01-c6e5dac13c30",
+        "sessionTitle": "trader",
+        "workspaceLabel": "CodeXTrader",
+        "cpu": 0,
+        "memoryBytes": 169230336,
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-04-23T11:55:14.490Z",
+    "cpu": 73.18333333333334,
+    "memoryBytes": 1730568192,
+    "totalTokens": 762247934,
+    "todayTokens": 141864980,
+    "activeAgents": 1,
+    "estimatedCostUsd": 312.49547249999995,
+    "agents": [
+      {
+        "agentId": "e6b0072a25ef1183",
+        "processName": "codex.exe",
+        "status": "running",
+        "sessionId": "019db03d-b973-7c72-bc01-c6e5dac13c30",
+        "sessionTitle": "trader",
+        "workspaceLabel": "CodeXTrader",
+        "cpu": 18.233333333333334,
+        "memoryBytes": 175755264,
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-04-23T12:00:13.758Z",
+    "cpu": 5.466666666666666,
+    "memoryBytes": 1653231616,
+    "totalTokens": 762714095,
+    "todayTokens": 142331141,
+    "activeAgents": 0,
+    "estimatedCostUsd": 312.673394,
+    "agents": []
+  },
+  {
+    "timestamp": "2026-04-23T12:05:14.768Z",
+    "cpu": 70.28333333333333,
+    "memoryBytes": 1740161024,
+    "totalTokens": 764969617,
+    "todayTokens": 144586663,
+    "activeAgents": 1,
+    "estimatedCostUsd": 313.47837849999996,
+    "agents": [
+      {
+        "agentId": "e6b0072a25ef1183",
+        "processName": "codex.exe",
+        "status": "running",
+        "sessionId": "019db03d-b973-7c72-bc01-c6e5dac13c30",
+        "sessionTitle": "trader",
+        "workspaceLabel": "CodeXTrader",
+        "cpu": 17.95,
+        "memoryBytes": 175124480,
+        "confidence": "high"
+      }
+    ]
+  }
+]
